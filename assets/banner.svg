@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="240" viewBox="0 0 1100 240" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1100" y2="240" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="50%" stop-color="#1E1B4B"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1100" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#6366F1"/>
+      <stop offset="50%" stop-color="#EC4899"/>
+      <stop offset="100%" stop-color="#F59E0B"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="soft"><feGaussianBlur stdDeviation="18"/></filter>
+  </defs>
+
+  <rect width="1100" height="240" rx="20" fill="url(#bg)"/>
+  <circle cx="160" cy="120" r="140" fill="url(#glow)" filter="url(#soft)">
+    <animate attributeName="opacity" values="0.6;1;0.6" dur="6s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="940" cy="120" r="140" fill="url(#glow)" filter="url(#soft)">
+    <animate attributeName="opacity" values="1;0.6;1" dur="6s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Top accent line -->
+  <rect x="0" y="0" width="1100" height="6" fill="url(#accent)">
+    <animate attributeName="opacity" values="0.7;1;0.7" dur="4s" repeatCount="indefinite"/>
+  </rect>
+
+  <text x="550" y="108" text-anchor="middle" font-family="Inter, Arial, sans-serif"
+        font-size="58" font-weight="900" fill="#F8FAFC" letter-spacing="2">
+    Proxy-Collector
+  </text>
+  <text x="550" y="156" text-anchor="middle" font-family="Inter, Arial, sans-serif"
+        font-size="22" font-weight="600" fill="url(#accent)" letter-spacing="6">
+    MTProto · AUTO · VERIFIED
+  </text>
+  <text x="550" y="200" text-anchor="middle" font-family="Inter, Arial, sans-serif"
+        font-size="16" font-weight="500" fill="#94A3B8" letter-spacing="2">
+    by SeyedZellollahi — github.com/SeyedZellollahi
+  </text>
+
+  <!-- animated dots -->
+  <g fill="#EC4899">
+    <circle cx="80" cy="120" r="5">
+      <animate attributeName="cy" values="120;100;120" dur="3s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1020" cy="120" r="5">
+      <animate attributeName="cy" values="120;140;120" dur="3s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+</svg>
