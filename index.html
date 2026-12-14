@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Proxy-Collector — داشبورد پروکسی‌های MTProto</title>
+  <meta name="description" content="داشبورد جمع‌آوری و اعتبارسنجی پروکسی‌های MTProto تلگرام — ساخته‌شده توسط SeyedZellollahi" />
+  <link rel="icon" href="assets/logo.svg" type="image/svg+xml" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: { sans: ['Vazirmatn', 'Inter', 'system-ui', 'sans-serif'] },
+          colors: { brand: { 50:'#eef2ff',100:'#e0e7ff',400:'#818cf8',500:'#6366f1',600:'#4f46e5',700:'#4338ca' } }
+        }
+      }
+    }
+  </script>
+  <link href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css" rel="stylesheet" />
+  <style>
+    ::-webkit-scrollbar { width: 10px; height: 10px; }
+    ::-webkit-scrollbar-track { background: transparent; }
+    ::-webkit-scrollbar-thumb { background: #6366f1; border-radius: 999px; }
+    .glass { backdrop-filter: blur(16px); background: rgba(255,255,255,.65); }
+    .dark .glass { background: rgba(15,23,42,.65); }
+    .card-hover { transition: transform .25s ease, box-shadow .25s ease; }
+    .card-hover:hover { transform: translateY(-2px); box-shadow: 0 20px 40px -12px rgba(99,102,241,.35); }
+    @keyframes pulse-slow { 0%,100%{opacity:.6} 50%{opacity:1} }
+    .pulse-slow { animation: pulse-slow 3s ease-in-out infinite; }
+    .row-enter { animation: rowEnter .35s ease both; }
+    @keyframes rowEnter { from{opacity:0; transform:translateY(6px)} to{opacity:1; transform:none} }
+  </style>
+</head>
+<body class="min-h-screen bg-slate-50 text-slate-800 dark:bg-slate-950 dark:text-slate-100 transition-colors duration-300 font-sans">
+
+  <!-- ===== Header ===== -->
+  <header class="sticky top-0 z-40 glass border-b border-slate-200/60 dark:border-slate-800/60">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16 gap-4">
+        <a href="#" class="flex items-center gap-3 shrink-0">
+          <img src="assets/logo.svg" alt="Proxy-Collector" class="w-10 h-10 drop-shadow" />
+          <div class="leading-tight">
+            <h1 class="text-lg font-extrabold tracking-tight bg-gradient-to-l from-brand-600 to-pink-500 bg-clip-text text-transparent">Proxy-Collector</h1>
+            <p class="text-[11px] text-slate-500 dark:text-slate-400">داشبورد MTProto</p>
+          </div>
+        </a>
+
+        <div class="flex items-center gap-2">
+          <a href="https://github.com/SeyedZellollahi" target="_blank" rel="noopener"
+             class="hidden sm:inline-flex items-center gap-2 text-sm font-medium px-3 py-2 rounded-xl border border-slate-200 dark:border-slate-700 hover:bg-white dark:hover:bg-slate-800 transition">
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.7.5.5 5.7.5 12c0 5.1 3.3 9.4 7.9 10.9.6.1.8-.3.8-.6v-2.1c-3.2.7-3.9-1.4-3.9-1.4-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.7 2.6 1.2 3.3.9.1-.7.4-1.2.7-1.5-2.5-.3-5.2-1.3-5.2-5.6 0-1.2.4-2.2 1.2-3-.1-.3-.5-1.5.1-3.1 0 0 .9-.3 3 1.2a10.5 10.5 0 0 1 5.5 0c2.1-1.5 3-1.2 3-1.2.6 1.6.2 2.8.1 3.1.8.8 1.2 1.8 1.2 3 0 4.4-2.7 5.3-5.2 5.6.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A11.5 11.5 0 0 0 23.5 12C23.5 5.7 18.3.5 12 .5z"/></svg>
+            SeyedZellollahi
+          </a>
+          <button id="themeToggle" aria-label="تغییر حالت تاریک/روشن"
+                  class="p-2 rounded-xl border border-slate-200 dark:border-slate-700 hover:bg-white dark:hover:bg-slate-800 transition">
+            <svg id="iconSun" class="w-5 h-5 hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+            <svg id="iconMoon" class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 space-y-8">
+
+    <!-- ===== Hero / Stats ===== -->
+    <section class="grid grid-cols-2 md:grid-cols-4 gap-4">
+      <div class="glass card-hover rounded-2xl p-5 border border-white/40 dark:border-slate-800/60 shadow-sm">
+        <p class="text-xs font-semibold text-slate-500 dark:text-slate-400">کل پروکسی‌ها</p>
+        <p id="statTotal" class="mt-2 text-3xl font-extrabold text-brand-600 dark:text-brand-400">—</p>
+      </div>
+      <div class="glass card-hover rounded-2xl p-5 border border-white/40 dark:border-slate-800/60 shadow-sm">
+        <p class="text-xs font-semibold text-slate-500 dark:text-slate-400">Fake-TLS</p>
+        <p id="statFake" class="mt-2 text-3xl font-extrabold text-pink-500">—</p>
+      </div>
+      <div class="glass card-hover rounded-2xl p-5 border border-white/40 dark:border-slate-800/60 shadow-sm">
+        <p class="text-xs font-semibold text-slate-500 dark:text-slate-400">پروکسی‌های زنده</p>
+        <p id="statAlive" class="mt-2 text-3xl font-extrabold text-emerald-500">—</p>
+      </div>
+      <div class="glass card-hover rounded-2xl p-5 border border-white/40 dark:border-slate-800/60 shadow-sm">
+        <p class="text-xs font-semibold text-slate-500 dark:text-slate-400">آخرین به‌روزرسانی</p>
+        <p id="statUpdated" class="mt-2 text-sm font-bold text-slate-700 dark:text-slate-200">—</p>
+      </div>
+    </section>
+
+    <!-- ===== Toolbar ===== -->
+    <section class="glass rounded-2xl p-4 sm:p-5 border border-white/40 dark:border-slate-800/60 shadow-sm">
+      <div class="flex flex-col lg:flex-row gap-3 lg:items-center lg:justify-between">
+        <div class="flex-1 flex flex-col sm:flex-row gap-3">
+          <div class="relative flex-1">
+            <svg class="absolute right-3 top-1/2 -translate-y-1/2 w-5 h-5 text-slate-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg>
+            <input id="searchInput" type="search" placeholder="جستجو بر اساس هاست، پورت یا منبع…"
+                   class="w-full pr-10 pl-4 py-2.5 rounded-xl border border-slate-200 dark:border-slate-700 bg-white/80 dark:bg-slate-900/60 focus:ring-2 focus:ring-brand-500 focus:border-transparent outline-none text-sm" />
+          </div>
+          <select id="filterMode" class="px-4 py-2.5 rounded-xl border border-slate-200 dark:border-slate-700 bg-white/80 dark:bg-slate-900/60 text-sm focus:ring-2 focus:ring-brand-500 outline-none">
+            <option value="all">همه پروکسی‌ها</option>
+            <option value="fake">فقط Fake-TLS</option>
+            <option value="plain">فقط بدون Fake-TLS</option>
+          </select>
+          <select id="sortMode" class="px-4 py-2.5 rounded-xl border border-slate-200 dark:border-slate-700 bg-white/80 dark:bg-slate-900/60 text-sm focus:ring-2 focus:ring-brand-500 outline-none">
+            <option value="ping">مرتب‌سازی: کمترین پینگ</option>
+            <option value="ping-desc">مرتب‌سازی: بیشترین پینگ</option>
+            <option value="host">مرتب‌سازی: هاست (A→Z)</option>
+          </select>
+        </div>
+        <div class="flex items-center gap-3">
+          <label class="text-xs font-medium text-slate-500 dark:text-slate-400 flex items-center gap-2">
+            تعداد در صفحه
+            <select id="pageSize" class="px-3 py-2 rounded-lg border border-slate-200 dark:border-slate-700 bg-white/80 dark:bg-slate-900/60 text-sm">
+              <option value="20">20</option>
+              <option value="50" selected>50</option>
+              <option value="100">100</option>
+            </select>
+          </label>
+          <button id="refreshBtn" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-brand-600 hover:bg-brand-700 text-white text-sm font-semibold shadow-lg shadow-brand-600/25 transition">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 12a9 9 0 1 1-2.6-6.4M21 3v6h-6"/></svg>
+            به‌روزرسانی
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Proxy List ===== -->
+    <section>
+      <div class="flex items-center justify-between mb-3">
+        <h2 class="text-lg font-bold">لیست پروکسی‌ها</h2>
+        <p id="resultCount" class="text-sm text-slate-500 dark:text-slate-400">—</p>
+      </div>
+
+      <div id="loading" class="hidden glass rounded-2xl p-10 text-center border border-white/40 dark:border-slate-800/60">
+        <div class="inline-block w-10 h-10 border-4 border-brand-200 border-t-brand-600 rounded-full animate-spin"></div>
+        <p class="mt-4 text-sm text-slate-500">در حال بارگذاری proxies.json …</p>
+      </div>
+
+      <div id="emptyState" class="hidden glass rounded-2xl p-12 text-center border border-white/40 dark:border-slate-800/60">
+        <img src="assets/logo.svg" alt="" class="w-16 h-16 mx-auto opacity-60 mb-4" />
+        <p class="font-bold text-lg">پروکسی‌ای یافت نشد</p>
+        <p class="text-sm text-slate-500 mt-1">فیلترها را تغییر بده یا بعداً دوباره سر بزن.</p>
+      </div>
+
+      <div id="proxyGrid" class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-4"></div>
+
+      <!-- Pagination -->
+      <nav id="pagination" class="mt-8 flex flex-wrap items-center justify-center gap-2" aria-label="صفحه‌بندی"></nav>
+    </section>
+
+    <!-- ===== Footer ===== -->
+    <footer class="pt-8 border-t border-slate-200 dark:border-slate-800">
+      <div class="flex flex-col sm:flex-row items-center justify-between gap-4 text-sm text-slate-500 dark:text-slate-400">
+        <div class="flex items-center gap-3">
+          <img src="assets/logo.svg" alt="" class="w-8 h-8" />
+          <span>ساخته‌شده با ❤️ توسط
+            <a href="https://github.com/SeyedZellollahi" target="_blank" rel="noopener"
+               class="font-semibold text-brand-600 dark:text-brand-400 hover:underline">SeyedZellollahi</a>
+          </span>
+        </div>
+        <div class="flex items-center gap-4">
+          <a href="https://github.com/SeyedZellollahi/Proxy-Collector" target="_blank" rel="noopener" class="hover:text-brand-600 dark:hover:text-brand-400 transition">مخزن GitHub</a>
+          <span class="text-slate-300 dark:text-slate-700">|</span>
+          <span>MIT License</span>
+        </div>
+      </div>
+    </footer>
+  </main>
+
+  <!-- ===== Toast ===== -->
+  <div id="toast" class="fixed bottom-6 left-1/2 -translate-x-1/2 z-50 px-5 py-3 rounded-xl bg-slate-900 text-white text-sm font-medium shadow-2xl opacity-0 pointer-events-none transition-opacity duration-300"></div>
+
+  <script>
+  (() => {
+    'use strict';
+
+    // ---------- Config ----------
+    const DATA_URL = 'proxies.json';
+    const state = {
+      all: [],
+      filtered: [],
+      page: 1,
+      pageSize: 50,
+      search: '',
+      filter: 'all',
+      sort: 'ping',
+      updatedAt: null,
+    };
+
+    // ---------- DOM ----------
+    const $ = (id) => document.getElementById(id);
+    const grid = $('proxyGrid');
+    const pagination = $('pagination');
+    const loading = $('loading');
+    const emptyState = $('emptyState');
+    const toast = $('toast');
+
+    // ---------- Theme ----------
+    const root = document.documentElement;
+    const savedTheme = localStorage.getItem('pc-theme');
+    const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+    if (savedTheme === 'dark' || (!savedTheme && prefersDark)) root.classList.add('dark');
+    updateThemeIcons();
+    $('themeToggle').addEventListener('click', () => {
+      root.classList.toggle('dark');
+      localStorage.setItem('pc-theme', root.classList.contains('dark') ? 'dark' : 'light');
+      updateThemeIcons();
+    });
+    function updateThemeIcons() {
+      const dark = root.classList.contains('dark');
+      $('iconSun').classList.toggle('hidden', !dark);
+      $('iconMoon').classList.toggle('hidden', dark);
+    }
+
+    // ---------- Helpers ----------
+    const escapeHtml = (s) => String(s).replace(/[&<>"']/g, c => ({
+      '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'
+    }[c]));
+
+    const fmtDate = (iso) => {
+      if (!iso) return '—';
+      try {
+        return new Intl.DateTimeFormat('fa-IR', { dateStyle: 'medium', timeStyle: 'short' }).format(new Date(iso));
+      } catch { return iso; }
+    };
+
+    const pingClass = (ms) => {
+      if (ms == null) return 'text-slate-400';
+      if (ms < 300) return 'text-emerald-500';
+      if (ms < 800) return 'text-amber-500';
+      return 'text-rose-500';
+    };
+
+    const pingLabel = (ms) => ms == null ? 'نامشخص' : `${Math.round(ms)} ms`;
+
+    function showToast(msg) {
+      toast.textContent = msg;
+      toast.classList.remove('opacity-0', 'pointer-events-none');
+      clearTimeout(showToast._t);
+      showToast._t = setTimeout(() => {
+        toast.classList.add('opacity-0', 'pointer-events-none');
+      }, 2200);
+    }
+
+    async function copyText(text) {
+      try {
+        await navigator.clipboard.writeText(text);
+        showToast('لینک پروکسی کپی شد ✅');
+      } catch {
+        const ta = document.createElement('textarea');
+        ta.value = text; document.body.appendChild(ta); ta.select();
+        document.execCommand('copy'); ta.remove();
+        showToast('لینک کپی شد ✅');
+      }
+    }
+
+    // ---------- Data ----------
+    async function loadData() {
+      loading.classList.remove('hidden');
+      emptyState.classList.add('hidden');
+      grid.innerHTML = '';
+      try {
+        const res = await fetch(`${DATA_URL}?t=${Date.now()}`, { cache: 'no-store' });
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        const data = await res.json();
+        state.all = Array.isArray(data.proxies) ? data.proxies : [];
+        state.updatedAt = data.updated_at || null;
+        updateStats(data);
+        applyFilters();
+      } catch (err) {
+        console.error(err);
+        state.all = [];
+        grid.innerHTML = '';
+        emptyState.classList.remove('hidden');
+        $('statTotal').textContent = '0';
+        $('statFake').textContent = '0';
+        $('statAlive').textContent = '0';
+        $('statUpdated').textContent = 'خطا';
+        showToast('خطا در بارگذاری داده‌ها');
+      } finally {
+        loading.classList.add('hidden');
+      }
+    }
+
+    function updateStats(data) {
+      const total = state.all.length;
+      const fake = state.all.filter(p => p.fake_tls).length;
+      const alive = state.all.filter(p => p.ping_ms != null).length;
+      $('statTotal').textContent = total.toLocaleString('fa-IR');
+      $('statFake').textContent = fake.toLocaleString('fa-IR');
+      $('statAlive').textContent = alive.toLocaleString('fa-IR');
+      $('statUpdated').textContent = fmtDate(state.updatedAt);
+    }
+
+    // ---------- Filter / Sort / Paginate ----------
+    function applyFilters() {
+      const q = state.search.trim().toLowerCase();
+      let list = state.all.slice();
+
+      if (state.filter === 'fake') list = list.filter(p => p.fake_tls);
+      if (state.filter === 'plain') list = list.filter(p => !p.fake_tls);
+
+      if (q) {
+        list = list.filter(p =>
+          (p.host || '').toLowerCase().includes(q) ||
+          String(p.port || '').includes(q) ||
+          (p.source || '').toLowerCase().includes(q) ||
+          (p.secret || '').toLowerCase().includes(q)
+        );
+      }
+
+      if (state.sort === 'ping') {
+        list.sort((a, b) => (a.ping_ms ?? 1e9) - (b.ping_ms ?? 1e9));
+      } else if (state.sort === 'ping-desc') {
+        list.sort((a, b) => (b.ping_ms ?? -1) - (a.ping_ms ?? -1));
+      } else if (state.sort === 'host') {
+        list.sort((a, b) => (a.host || '').localeCompare(b.host || ''));
+      }
+
+      state.filtered = list;
+      state.page = 1;
+      render();
+    }
+
+    function totalPages() {
+      return Math.max(1, Math.ceil(state.filtered.length / state.pageSize));
+    }
+
+    function render() {
+      const total = state.filtered.length;
+      $('resultCount').textContent = `${total.toLocaleString('fa-IR')} پروکسی`;
+
+      if (total === 0) {
+        grid.innerHTML = '';
+        emptyState.classList.remove('hidden');
+        pagination.innerHTML = '';
+        return;
+      }
+      emptyState.classList.add('hidden');
+
+      const start = (state.page - 1) * state.pageSize;
+      const pageItems = state.filtered.slice(start, start + state.pageSize);
+
+      grid.innerHTML = pageItems.map((p, i) => {
+        const fake = !!p.fake_tls;
+        const badge = fake
+          ? '<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-pink-100 text-pink-700 dark:bg-pink-500/15 dark:text-pink-300 text-[11px] font-bold">Fake-TLS</span>'
+          : '<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-slate-100 text-slate-600 dark:bg-slate-800 dark:text-slate-300 text-[11px] font-bold">Plain</span>';
+
+        return `
+          <article class="row-enter glass card-hover rounded-2xl p-5 border border-white/40 dark:border-slate-800/60 shadow-sm" style="animation-delay:${i * 20}ms">
+            <div class="flex items-start justify-between gap-3">
+              <div class="min-w-0">
+                <div class="flex items-center gap-2 flex-wrap">
+                  ${badge}
+                  <span class="text-[11px] text-slate-500 dark:text-slate-400 truncate">${escapeHtml(p.source || 'unknown')}</span>
+                </div>
+                <h3 class="mt-2 font-mono text-sm font-bold break-all">${escapeHtml(p.host)}:${escapeHtml(p.port)}</h3>
+              </div>
+              <div class="text-left shrink-0">
+                <p class="text-[11px] text-slate-500 dark:text-slate-400">پینگ</p>
+                <p class="text-sm font-extrabold ${pingClass(p.ping_ms)}">${pingLabel(p.ping_ms)}</p>
+              </div>
+            </div>
+
+            <div class="mt-3">
+              <p class="text-[11px] text-slate-500 dark:text-slate-400 mb-1">Secret</p>
+              <code class="block text-[11px] font-mono bg-slate-100 dark:bg-slate-900/70 rounded-lg px-2.5 py-1.5 break-all text-slate-600 dark:text-slate-300">${escapeHtml(p.secret)}</code>
+            </div>
+
+            <div class="mt-4 flex items-center gap-2">
+              <button data-copy="${escapeHtml(p.link)}"
+                class="copy-btn flex-1 inline-flex items-center justify-center gap-2 px-3 py-2 rounded-xl bg-brand-600 hover:bg-brand-700 text-white text-xs font-bold transition">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
+                کپی لینک
+              </button>
+              <a href="${escapeHtml(p.link)}" target="_blank" rel="noopener"
+                 class="inline-flex items-center justify-center gap-2 px-3 py-2 rounded-xl border border-slate-200 dark:border-slate-700 hover:bg-white dark:hover:bg-slate-800 text-xs font-bold transition">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M10 14a5 5 0 0 0 7.07 0l3-3a5 5 0 0 0-7.07-7.07l-1.5 1.5"/><path d="M14 10a5 5 0 0 0-7.07 0l-3 3a5 5 0 0 0 7.07 7.07l1.5-1.5"/></svg>
+                باز کردن
+              </a>
+            </div>
+          </article>
+        `;
+      }).join('');
+
+      // bind copy buttons
+      grid.querySelectorAll('.copy-btn').forEach(btn => {
+        btn.addEventListener('click', () => copyText(btn.dataset.copy || ''));
+      });
+
+      renderPagination();
+    }
+
+    function renderPagination() {
+      const pages = totalPages();
+      if (pages <= 1) { pagination.innerHTML = ''; return; }
+
+      const btn = (label, page, disabled = false, active = false) => {
+        const el = document.createElement('button');
+        el.textContent = label;
+        el.disabled = disabled;
+        el.className = [
+          'min-w-[2.5rem] h-10 px-3 rounded-xl text-sm font-bold transition border',
+          active
+            ? 'bg-brand-600 text-white border-brand-600 shadow-lg shadow-brand-600/25'
+            : 'bg-white/70 dark:bg-slate-900/60 border-slate-200 dark:border-slate-700 hover:bg-white dark:hover:bg-slate-800',
+          disabled ? 'opacity-40 cursor-not-allowed' : ''
+        ].join(' ');
+        if (!disabled && !active) el.addEventListener('click', () => {
+          state.page = page;
+          render();
+          window.scrollTo({ top: grid.offsetTop - 100, behavior: 'smooth' });
+        });
+        return el;
+      };
+
+      pagination.innerHTML = '';
+      pagination.appendChild(btn('«', Math.max(1, state.page - 1), state.page === 1));
+
+      const windowSize = 5;
+      let start = Math.max(1, state.page - Math.floor(windowSize / 2));
+      let end = Math.min(pages, start + windowSize - 1);
+      if (end - start + 1 < windowSize) start = Math.max(1, end - windowSize + 1);
+
+      if (start > 1) {
+        pagination.appendChild(btn('1', 1, false, state.page === 1));
+        if (start > 2) {
+          const dots = document.createElement('span');
+          dots.textContent = '…'; dots.className = 'px-1 text-slate-400';
+          pagination.appendChild(dots);
+        }
+      }
+
+      for (let p = start; p <= end; p++) {
+        pagination.appendChild(btn(String(p), p, false, p === state.page));
+      }
+
+      if (end < pages) {
+        if (end < pages - 1) {
+          const dots = document.createElement('span');
+          dots.textContent = '…'; dots.className = 'px-1 text-slate-400';
+          pagination.appendChild(dots);
+        }
+        pagination.appendChild(btn(String(pages), pages, false, state.page === pages));
+      }
+
+      pagination.appendChild(btn('»', Math.min(pages, state.page + 1), state.page === pages));
+    }
+
+    // ---------- Events ----------
+    let searchTimer;
+    $('searchInput').addEventListener('input', (e) => {
+      clearTimeout(searchTimer);
+      searchTimer = setTimeout(() => {
+        state.search = e.target.value;
+        applyFilters();
+      }, 200);
+    });
+    $('filterMode').addEventListener('change', (e) => { state.filter = e.target.value; applyFilters(); });
+    $('sortMode').addEventListener('change', (e) => { state.sort = e.target.value; applyFilters(); });
+    $('pageSize').addEventListener('change', (e) => {
+      state.pageSize = parseInt(e.target.value, 10) || 50;
+      state.page = 1;
+      render();
+    });
+    $('refreshBtn').addEventListener('click', loadData);
+
+    // ---------- Init ----------
+    loadData();
+  })();
+  </script>
+</body>
+</html>
