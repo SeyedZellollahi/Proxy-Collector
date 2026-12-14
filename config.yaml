@@ -1,0 +1,26 @@
+# ═══════════════════════════════════════════════════
+#  Proxy-Collector Configuration
+#  Author: SeyedZellollahi — github.com/SeyedZellollahi
+# ═══════════════════════════════════════════════════
+
+settings:
+  max_concurrent_checks: 60      # حداکثر تست همزمان
+  tcp_timeout: 4                 # ثانیه
+  max_age_hours: 24              # عمر کش
+  user_agent: "Mozilla/5.0 (compatible; ProxyCollector/2.0; +https://github.com/SeyedZellollahi)"
+  enable_deep_validation: false  # اگر true باشد و TELEGRAM_API_ID/HASH تنظیم شده باشند، handshake واقعی انجام می‌شود
+
+telegram_channels:
+  - MTProxyTg
+  - MTProtoProxies
+  - proxy_mtproto
+  - mtproxi
+  - ProxyMTProto
+
+github_sources:
+  - https://raw.githubusercontent.com/dubblebyte/free-mtproto-proxies/main/proxies.json
+  - https://raw.githubusercontent.com/hookzof/socks5_list/master/tg/mtproto.json
+  - https://raw.githubusercontent.com/ALIILAPRO/MTProtoProxy/main/mtproxies.txt
+
+web_sources:
+  - https://mtpro.xyz/api/?type=mtproto
