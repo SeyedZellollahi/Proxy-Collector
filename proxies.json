@@ -1,103 +1,23 @@
 {
-  "updated_at": "2026-12-15T09:45:47.599431+00:00",
-  "count": 209,
+  "updated_at": "2026-12-16T05:42:49.185983+00:00",
+  "count": 212,
   "stats": {
-    "fetched": 252,
-    "unique": 246,
-    "alive": 209,
-    "dead": 37,
-    "cache_hits": 0
+    "fetched": 250,
+    "unique": 245,
+    "alive": 212,
+    "dead": 33,
+    "cache_hits": 59
   },
   "proxies": [
     {
-      "host": "153.76.122.109",
+      "host": "666.loplopp.online",
       "port": 443,
-      "secret": "ee30722ff7543d0c225b2525b952d067317777772e77702e706c",
-      "link": "tg://proxy?server=153.76.122.109&port=443&secret=ee30722ff7543d0c225b2525b952d067317777772e77702e706c",
-      "ping_ms": 115.1,
+      "secret": "ee0e4390d36e8978a06b22860bce0bd06f3636362e6c6f706c6f70702e6f6e6c696e65",
+      "link": "tg://proxy?server=666.loplopp.online&port=443&secret=ee0e4390d36e8978a06b22860bce0bd06f3636362e6c6f706c6f70702e6f6e6c696e65",
+      "ping_ms": 178.7,
       "fake_tls": true,
       "source": "gh:proxies.json",
-      "last_checked": "2026-12-15T09:45:42.430051+00:00"
-    },
-    {
-      "host": "77.239.112.39",
-      "port": 443,
-      "secret": "eea339ca5cc76d3f7946a1356a63f0947d6b69636b2e636f6d",
-      "link": "tg://proxy?server=77.239.112.39&port=443&secret=eea339ca5cc76d3f7946a1356a63f0947d6b69636b2e636f6d",
-      "ping_ms": 118.5,
-      "fake_tls": true,
-      "source": "gh:proxies.json",
-      "last_checked": "2026-12-15T09:45:42.433438+00:00"
-    },
-    {
-      "host": "2.26.52.23",
-      "port": 443,
-      "secret": "ee5018602bc9cb9124a5c1cb0154634ad2706c617932676f2e636c6f7564",
-      "link": "tg://proxy?server=2.26.52.23&port=443&secret=ee5018602bc9cb9124a5c1cb0154634ad2706c617932676f2e636c6f7564",
-      "ping_ms": 130.1,
-      "fake_tls": true,
-      "source": "gh:proxies.json",
-      "last_checked": "2026-12-15T09:45:42.445149+00:00"
-    },
-    {
-      "host": "191.44.113.201",
-      "port": 443,
-      "secret": "eef4b4eaeceb1a9e4a9a6a962012cdb5fa7a6f6f6d2e7573",
-      "link": "tg://proxy?server=191.44.113.201&port=443&secret=eef4b4eaeceb1a9e4a9a6a962012cdb5fa7a6f6f6d2e7573",
-      "ping_ms": 132.8,
-      "fake_tls": true,
-      "source": "gh:proxies.json",
-      "last_checked": "2026-12-15T09:45:42.447855+00:00"
-    },
-    {
-      "host": "178.104.89.21",
-      "port": 443,
-      "secret": "eed88db99ee3721f0fcb40a4ff63b5cd28646967696b616c612e636f6d",
-      "link": "tg://proxy?server=178.104.89.21&port=443&secret=eed88db99ee3721f0fcb40a4ff63b5cd28646967696b616c612e636f6d",
-      "ping_ms": 132.9,
-      "fake_tls": true,
-      "source": "gh:proxies.json",
-      "last_checked": "2026-12-15T09:45:42.447891+00:00"
-    },
-    {
-      "host": "31.76.77.197",
-      "port": 443,
-      "secret": "eea04d93701c5912f1e58cf67161dd45f6706c617932676f2e636c6f7564",
-      "link": "tg://proxy?server=31.76.77.197&port=443&secret=eea04d93701c5912f1e58cf67161dd45f6706c617932676f2e636c6f7564",
-      "ping_ms": 139.4,
-      "fake_tls": true,
-      "source": "gh:proxies.json",
-      "last_checked": "2026-12-15T09:45:42.454383+00:00"
-    },
-    {
-      "host": "2.26.85.57",
-      "port": 443,
-      "secret": "ee470ad979df6233ed96590c3dcde61b42706c617932676f2e636c6f7564",
-      "link": "tg://proxy?server=2.26.85.57&port=443&secret=ee470ad979df6233ed96590c3dcde61b42706c617932676f2e636c6f7564",
-      "ping_ms": 166.1,
-      "fake_tls": true,
-      "source": "gh:proxies.json",
-      "last_checked": "2026-12-15T09:45:42.481065+00:00"
-    },
-    {
-      "host": "2.27.42.65",
-      "port": 443,
-      "secret": "eef71bc22c81b68c59a26beabda30e4315706c617932676f2e636c6f7564",
-      "link": "tg://proxy?server=2.27.42.65&port=443&secret=eef71bc22c81b68c59a26beabda30e4315706c617932676f2e636c6f7564",
-      "ping_ms": 173.4,
-      "fake_tls": true,
-      "source": "gh:proxies.json",
-      "last_checked": "2026-12-15T09:45:42.488475+00:00"
-    },
-    {
-      "host": "mohsen.mci.abrdns.com",
-      "port": 8443,
-      "secret": "dd104462821249bd7ac519130220c25d09",
-      "link": "tg://proxy?server=mohsen.mci.abrdns.com&port=8443&secret=dd104462821249bd7ac519130220c25d09",
-      "ping_ms": 175.9,
-      "fake_tls": false,
-      "source": "tg:ProxyMTProto",
-      "last_checked": "2026-12-15T09:45:42.490782+00:00"
+      "last_checked": "2026-12-16T05:42:46.063748+00:00"
     },
     {
       "host": "max.fastprx.top",
@@ -130,34 +50,54 @@
       "last_checked": "2026-12-15T09:45:42.501056+00:00"
     },
     {
-      "host": "canyon.paperteapot.com",
+      "host": "Hel-hi.co.uk.",
       "port": 443,
-      "secret": "eed09fb30e9ba945e3eb272875413c8c9463616e796f6e2e7061706572746561706f742e636f6d",
-      "link": "tg://proxy?server=canyon.paperteapot.com&port=443&secret=eed09fb30e9ba945e3eb272875413c8c9463616e796f6e2e7061706572746561706f742e636f6d",
-      "ping_ms": 193.3,
-      "fake_tls": true,
-      "source": "gh:proxies.json",
-      "last_checked": "2026-12-15T09:45:43.690684+00:00"
-    },
-    {
-      "host": "orbit.brenktech.com",
-      "port": 8443,
-      "secret": "eeadd68ea1c8f82c30e2bedad311c4271c6f726269742e6272656e6b746563682e636f6d",
-      "link": "tg://proxy?server=orbit.brenktech.com&port=8443&secret=eeadd68ea1c8f82c30e2bedad311c4271c6f726269742e6272656e6b746563682e636f6d",
-      "ping_ms": 197.8,
+      "secret": "eef0eeb0bd9adc4fd4a93994ee3b2a216b63646e2e79656b74616e65742e636f6d",
+      "link": "tg://proxy?server=Hel-hi.co.uk.&port=443&secret=eef0eeb0bd9adc4fd4a93994ee3b2a216b63646e2e79656b74616e65742e636f6d",
+      "ping_ms": 188.5,
       "fake_tls": true,
       "source": "tg:ProxyMTProto",
-      "last_checked": "2026-12-15T09:45:42.512667+00:00"
+      "last_checked": "2026-12-16T05:42:45.373433+00:00"
     },
     {
-      "host": "reef.sorrelbay.xyz",
-      "port": 8443,
-      "secret": "eecaf069ca63b45ad53e55bb6d55b45b56706574726f766963682e7275",
-      "link": "tg://proxy?server=reef.sorrelbay.xyz&port=8443&secret=eecaf069ca63b45ad53e55bb6d55b45b56706574726f766963682e7275",
-      "ping_ms": 199.5,
+      "host": "th4.telehelp.one",
+      "port": 443,
+      "secret": "eec8e6e334c95ce7734799f9d63e0ce2b07468342e74656c6568656c702e6f6e65",
+      "link": "tg://proxy?server=th4.telehelp.one&port=443&secret=eec8e6e334c95ce7734799f9d63e0ce2b07468342e74656c6568656c702e6f6e65",
+      "ping_ms": 191.8,
       "fake_tls": true,
       "source": "gh:proxies.json",
-      "last_checked": "2026-12-15T09:45:43.671436+00:00"
+      "last_checked": "2026-12-16T05:42:46.093347+00:00"
+    },
+    {
+      "host": "Speed-speed.co.uk.",
+      "port": 443,
+      "secret": "eef0eeb0bd9adc4fd4a93994ee3b2a216b63646e2e79656b74616e65742e636f6d",
+      "link": "tg://proxy?server=Speed-speed.co.uk.&port=443&secret=eef0eeb0bd9adc4fd4a93994ee3b2a216b63646e2e79656b74616e65742e636f6d",
+      "ping_ms": 195.6,
+      "fake_tls": true,
+      "source": "tg:ProxyMTProto",
+      "last_checked": "2026-12-16T05:42:45.380466+00:00"
+    },
+    {
+      "host": "nyakawai.shop",
+      "port": 443,
+      "secret": "eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275",
+      "link": "tg://proxy?server=nyakawai.shop&port=443&secret=eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275",
+      "ping_ms": 197.1,
+      "fake_tls": true,
+      "source": "tg:ProxyMTProto",
+      "last_checked": "2026-12-16T05:42:45.381890+00:00"
+    },
+    {
+      "host": "w2a.silkgalaxy.click",
+      "port": 8443,
+      "secret": "ee1b0e11d791f52fef78f72775ca3c250b7732612e73696c6b67616c6178792e636c69636b",
+      "link": "tg://proxy?server=w2a.silkgalaxy.click&port=8443&secret=ee1b0e11d791f52fef78f72775ca3c250b7732612e73696c6b67616c6178792e636c69636b",
+      "ping_ms": 198.4,
+      "fake_tls": true,
+      "source": "gh:proxies.json",
+      "last_checked": "2026-12-16T05:42:46.086558+00:00"
     },
     {
       "host": "w2b.silkgalaxy.click",
@@ -168,16 +108,6 @@
       "fake_tls": true,
       "source": "gh:proxies.json",
       "last_checked": "2026-12-15T09:45:43.687667+00:00"
-    },
-    {
-      "host": "lis.telehelp.one",
-      "port": 443,
-      "secret": "ee2777144f185d92456f9eed587f52a9366c69732e74656c6568656c702e6f6e65",
-      "link": "tg://proxy?server=lis.telehelp.one&port=443&secret=ee2777144f185d92456f9eed587f52a9366c69732e74656c6568656c702e6f6e65",
-      "ping_ms": 200.8,
-      "fake_tls": true,
-      "source": "gh:proxies.json",
-      "last_checked": "2026-12-15T09:45:43.701486+00:00"
     },
     {
       "host": "cherry.ashwren.xyz",
@@ -200,124 +130,204 @@
       "last_checked": "2026-12-15T09:45:43.762820+00:00"
     },
     {
-      "host": "orchidpixel.paperteapot.com",
-      "port": 8443,
-      "secret": "eed22d2bd417f77da839bd92a4a00f0cab6f7263686964706978656c2e7061706572746561706f742e636f6d",
-      "link": "tg://proxy?server=orchidpixel.paperteapot.com&port=8443&secret=eed22d2bd417f77da839bd92a4a00f0cab6f7263686964706978656c2e7061706572746561706f742e636f6d",
-      "ping_ms": 204.2,
+      "host": "sun.heronglade.space",
+      "port": 443,
+      "secret": "eea69ae64f46bab452c1cc0792c880af19786170692e6f7a6f6e2e7275",
+      "link": "tg://proxy?server=sun.heronglade.space&port=443&secret=eea69ae64f46bab452c1cc0792c880af19786170692e6f7a6f6e2e7275",
+      "ping_ms": 212.1,
       "fake_tls": true,
       "source": "gh:proxies.json",
-      "last_checked": "2026-12-15T09:45:43.721226+00:00"
+      "last_checked": "2026-12-16T05:42:46.061689+00:00"
     },
     {
-      "host": "ocean.brenktech.com",
+      "host": "anchorpolar.brenktech.com",
       "port": 8443,
-      "secret": "eeadd68ea1c8f82c30e2bedad311c4271c6f6365616e2e6272656e6b746563682e636f6d",
-      "link": "tg://proxy?server=ocean.brenktech.com&port=8443&secret=eeadd68ea1c8f82c30e2bedad311c4271c6f6365616e2e6272656e6b746563682e636f6d",
-      "ping_ms": 209.0,
+      "secret": "eeadd68ea1c8f82c30e2bedad311c4271c616e63686f72706f6c61722e6272656e6b746563682e636f6d",
+      "link": "tg://proxy?server=anchorpolar.brenktech.com&port=8443&secret=eeadd68ea1c8f82c30e2bedad311c4271c616e63686f72706f6c61722e6272656e6b746563682e636f6d",
+      "ping_ms": 217.5,
       "fake_tls": true,
       "source": "tg:ProxyMTProto",
-      "last_checked": "2026-12-15T09:45:42.523818+00:00"
+      "last_checked": "2026-12-16T05:42:45.402428+00:00"
     },
     {
-      "host": "w2b.silkgalaxy.click",
+      "host": "silverthistle.kelpmoor.xyz",
       "port": 8443,
-      "secret": "ee1f27bae6233ccf450d22d8689510512d7732622e73696c6b67616c6178792e636c69636b",
-      "link": "tg://proxy?server=w2b.silkgalaxy.click&port=8443&secret=ee1f27bae6233ccf450d22d8689510512d7732622e73696c6b67616c6178792e636c69636b",
-      "ping_ms": 209.8,
+      "secret": "eea82a786ec952abcb4fe6929c6263cce3706574726f766963682e7275",
+      "link": "tg://proxy?server=silverthistle.kelpmoor.xyz&port=8443&secret=eea82a786ec952abcb4fe6929c6263cce3706574726f766963682e7275",
+      "ping_ms": 219.0,
+      "fake_tls": true,
+      "source": "gh:proxies.json",
+      "last_checked": "2026-12-16T05:42:45.403883+00:00"
+    },
+    {
+      "host": "dew.sorrelbay.xyz",
+      "port": 8443,
+      "secret": "eeca539d6c7694dcc6e2550286024a9617617669746f2e7275",
+      "link": "tg://proxy?server=dew.sorrelbay.xyz&port=8443&secret=eeca539d6c7694dcc6e2550286024a9617617669746f2e7275",
+      "ping_ms": 221.1,
+      "fake_tls": true,
+      "source": "gh:proxies.json",
+      "last_checked": "2026-12-16T05:42:45.967908+00:00"
+    },
+    {
+      "host": "jadepetal.heronglade.space",
+      "port": 8443,
+      "secret": "ee7b7ab3da1b1cf3dad8b26b452df3ba82706574726f766963682e7275",
+      "link": "tg://proxy?server=jadepetal.heronglade.space&port=8443&secret=ee7b7ab3da1b1cf3dad8b26b452df3ba82706574726f766963682e7275",
+      "ping_ms": 221.2,
+      "fake_tls": true,
+      "source": "gh:proxies.json",
+      "last_checked": "2026-12-16T05:42:45.781820+00:00"
+    },
+    {
+      "host": "box.telehelp.one",
+      "port": 443,
+      "secret": "eea0796123f78c71a68307fb34e13884b1626f782e74656c6568656c702e6f6e65",
+      "link": "tg://proxy?server=box.telehelp.one&port=443&secret=eea0796123f78c71a68307fb34e13884b1626f782e74656c6568656c702e6f6e65",
+      "ping_ms": 222.6,
+      "fake_tls": true,
+      "source": "gh:proxies.json",
+      "last_checked": "2026-12-16T05:42:45.793773+00:00"
+    },
+    {
+      "host": "spruce.sorrelbay.xyz",
+      "port": 8443,
+      "secret": "eea82a786ec952abcb4fe6929c6263cce362726f777365722e79616e6465782e7275",
+      "link": "tg://proxy?server=spruce.sorrelbay.xyz&port=8443&secret=eea82a786ec952abcb4fe6929c6263cce362726f777365722e79616e6465782e7275",
+      "ping_ms": 222.9,
+      "fake_tls": true,
+      "source": "gh:proxies.json",
+      "last_checked": "2026-12-16T05:42:45.907759+00:00"
+    },
+    {
+      "host": "slateindigo.sorrelbay.xyz",
+      "port": 8443,
+      "secret": "eee6d68a383edc6ed857763e33de47557562726f777365722e79616e6465782e7275",
+      "link": "tg://proxy?server=slateindigo.sorrelbay.xyz&port=8443&secret=eee6d68a383edc6ed857763e33de47557562726f777365722e79616e6465782e7275",
+      "ping_ms": 226.6,
+      "fake_tls": true,
+      "source": "gh:proxies.json",
+      "last_checked": "2026-12-16T05:42:45.935819+00:00"
+    },
+    {
+      "host": "gladeginger.ashwren.xyz",
+      "port": 443,
+      "secret": "eef5ee6a178ac47a38df0cf8dbb619d5f4617669746f2e7275",
+      "link": "tg://proxy?server=gladeginger.ashwren.xyz&port=443&secret=eef5ee6a178ac47a38df0cf8dbb619d5f4617669746f2e7275",
+      "ping_ms": 229.5,
+      "fake_tls": true,
+      "source": "gh:proxies.json",
+      "last_checked": "2026-12-16T05:42:45.414351+00:00"
+    },
+    {
+      "host": "amber.dornavolt.com",
+      "port": 8443,
+      "secret": "ee4b0c7ce22fbf78a95e1beee3435aed6a616d6265722e646f726e61766f6c742e636f6d",
+      "link": "tg://proxy?server=amber.dornavolt.com&port=8443&secret=ee4b0c7ce22fbf78a95e1beee3435aed6a616d6265722e646f726e61766f6c742e636f6d",
+      "ping_ms": 230.0,
       "fake_tls": true,
       "source": "tg:ProxyMTProto",
-      "last_checked": "2026-12-15T09:45:42.524703+00:00"
+      "last_checked": "2026-12-16T05:42:45.414912+00:00"
     },
     {
-      "host": "pub.ultra-fast.cc",
-      "port": 443,
-      "secret": "ee13f5cbda956d421b374d5d7bfa264f617075622e756c7472612d666173742e6363",
-      "link": "tg://proxy?server=pub.ultra-fast.cc&port=443&secret=ee13f5cbda956d421b374d5d7bfa264f617075622e756c7472612d666173742e6363",
-      "ping_ms": 214.2,
-      "fake_tls": true,
-      "source": "gh:proxies.json",
-      "last_checked": "2026-12-15T09:45:43.757138+00:00"
-    },
-    {
-      "host": "pine.velvetwindow.cc",
+      "host": "tulip.kelpmoor.xyz",
       "port": 8443,
-      "secret": "ee0877c2baccb77b19fb8dac58c285320f70696e652e76656c76657477696e646f772e6363",
-      "link": "tg://proxy?server=pine.velvetwindow.cc&port=8443&secret=ee0877c2baccb77b19fb8dac58c285320f70696e652e76656c76657477696e646f772e6363",
-      "ping_ms": 220.9,
+      "secret": "ee06300ec097115ce916c4bb9a148a3955706574726f766963682e7275",
+      "link": "tg://proxy?server=tulip.kelpmoor.xyz&port=8443&secret=ee06300ec097115ce916c4bb9a148a3955706574726f766963682e7275",
+      "ping_ms": 232.5,
       "fake_tls": true,
       "source": "gh:proxies.json",
-      "last_checked": "2026-12-15T09:45:43.671433+00:00"
+      "last_checked": "2026-12-16T05:42:45.922748+00:00"
     },
     {
-      "host": "unlimited.maxvpn.me",
+      "host": "auroraivory.sorrelbay.xyz",
       "port": 443,
-      "secret": "eee613e5ad5a715b314a795b63ef63c0467777772e6d6963726f736f66742e636f6d",
-      "link": "tg://proxy?server=unlimited.maxvpn.me&port=443&secret=eee613e5ad5a715b314a795b63ef63c0467777772e6d6963726f736f66742e636f6d",
-      "ping_ms": 222.0,
+      "secret": "ee06300ec097115ce916c4bb9a148a39556f7a6f6e2e7275",
+      "link": "tg://proxy?server=auroraivory.sorrelbay.xyz&port=443&secret=ee06300ec097115ce916c4bb9a148a39556f7a6f6e2e7275",
+      "ping_ms": 233.7,
       "fake_tls": true,
       "source": "gh:proxies.json",
-      "last_checked": "2026-12-15T09:45:43.628182+00:00"
+      "last_checked": "2026-12-16T05:42:45.993081+00:00"
     },
     {
-      "host": "w2a.silkgalaxy.click",
+      "host": "mint.ashwren.xyz",
       "port": 8443,
-      "secret": "ee1f27bae6233ccf450d22d8689510512d7732612e73696c6b67616c6178792e636c69636b",
-      "link": "tg://proxy?server=w2a.silkgalaxy.click&port=8443&secret=ee1f27bae6233ccf450d22d8689510512d7732612e73696c6b67616c6178792e636c69636b",
-      "ping_ms": 223.8,
+      "secret": "ee1bcb773581c1dda3ea34dea0705ac20b6f7a6f6e2e7275",
+      "link": "tg://proxy?server=mint.ashwren.xyz&port=8443&secret=ee1bcb773581c1dda3ea34dea0705ac20b6f7a6f6e2e7275",
+      "ping_ms": 234.3,
+      "fake_tls": true,
+      "source": "gh:proxies.json",
+      "last_checked": "2026-12-16T05:42:45.732541+00:00"
+    },
+    {
+      "host": "startide.ashwren.xyz",
+      "port": 8443,
+      "secret": "eeb7e968928916916a7bed06e219ce81266f7a6f6e2e7275",
+      "link": "tg://proxy?server=startide.ashwren.xyz&port=8443&secret=eeb7e968928916916a7bed06e219ce81266f7a6f6e2e7275",
+      "ping_ms": 234.3,
+      "fake_tls": true,
+      "source": "gh:proxies.json",
+      "last_checked": "2026-12-16T05:42:46.031581+00:00"
+    },
+    {
+      "host": "meadowcedar.kelpmoor.xyz",
+      "port": 8443,
+      "secret": "eee6d68a383edc6ed857763e33de47557562726f777365722e79616e6465782e7275",
+      "link": "tg://proxy?server=meadowcedar.kelpmoor.xyz&port=8443&secret=eee6d68a383edc6ed857763e33de47557562726f777365722e79616e6465782e7275",
+      "ping_ms": 235.0,
+      "fake_tls": true,
+      "source": "gh:proxies.json",
+      "last_checked": "2026-12-16T05:42:45.977885+00:00"
+    },
+    {
+      "host": "lunar.heronglade.space",
+      "port": 443,
+      "secret": "ee251f38427f89013b28f9114a754ee704786170692e6f7a6f6e2e7275",
+      "link": "tg://proxy?server=lunar.heronglade.space&port=443&secret=ee251f38427f89013b28f9114a754ee704786170692e6f7a6f6e2e7275",
+      "ping_ms": 235.4,
+      "fake_tls": true,
+      "source": "gh:proxies.json",
+      "last_checked": "2026-12-16T05:42:45.964711+00:00"
+    },
+    {
+      "host": "haven.heronglade.space",
+      "port": 443,
+      "secret": "ee7b7ab3da1b1cf3dad8b26b452df3ba82786170692e6f7a6f6e2e7275",
+      "link": "tg://proxy?server=haven.heronglade.space&port=443&secret=ee7b7ab3da1b1cf3dad8b26b452df3ba82786170692e6f7a6f6e2e7275",
+      "ping_ms": 236.0,
+      "fake_tls": true,
+      "source": "gh:proxies.json",
+      "last_checked": "2026-12-16T05:42:45.955146+00:00"
+    },
+    {
+      "host": "autumn.dornavolt.com",
+      "port": 8443,
+      "secret": "ee4b0c7ce22fbf78a95e1beee3435aed6a617574756d6e2e646f726e61766f6c742e636f6d",
+      "link": "tg://proxy?server=autumn.dornavolt.com&port=8443&secret=ee4b0c7ce22fbf78a95e1beee3435aed6a617574756d6e2e646f726e61766f6c742e636f6d",
+      "ping_ms": 236.5,
       "fake_tls": true,
       "source": "tg:ProxyMTProto",
-      "last_checked": "2026-12-15T09:45:42.538641+00:00"
+      "last_checked": "2026-12-16T05:42:45.421412+00:00"
     },
     {
-      "host": "drift.velvetwindow.cc",
-      "port": 8443,
-      "secret": "eec1ab0b1065a44903830154f02147de2564726966742e76656c76657477696e646f772e6363",
-      "link": "tg://proxy?server=drift.velvetwindow.cc&port=8443&secret=eec1ab0b1065a44903830154f02147de2564726966742e76656c76657477696e646f772e6363",
-      "ping_ms": 224.9,
+      "host": "thundertopaz.ashwren.xyz",
+      "port": 443,
+      "secret": "ee4de8688eb87423566f7282cf0fa954526f7a6f6e2e7275",
+      "link": "tg://proxy?server=thundertopaz.ashwren.xyz&port=443&secret=ee4de8688eb87423566f7282cf0fa954526f7a6f6e2e7275",
+      "ping_ms": 236.6,
       "fake_tls": true,
       "source": "gh:proxies.json",
-      "last_checked": "2026-12-15T09:45:43.719542+00:00"
+      "last_checked": "2026-12-16T05:42:46.057271+00:00"
     },
     {
-      "host": "spark.paperteapot.com",
+      "host": "ottersage.heronglade.space",
       "port": 443,
-      "secret": "ee33533a05e7be2f20824c163f61985faa737061726b2e7061706572746561706f742e636f6d",
-      "link": "tg://proxy?server=spark.paperteapot.com&port=443&secret=ee33533a05e7be2f20824c163f61985faa737061726b2e7061706572746561706f742e636f6d",
-      "ping_ms": 232.2,
+      "secret": "eea593bfd0b0ed916bffe6755afa2f85e8706574726f766963682e7275",
+      "link": "tg://proxy?server=ottersage.heronglade.space&port=443&secret=eea593bfd0b0ed916bffe6755afa2f85e8706574726f766963682e7275",
+      "ping_ms": 237.6,
       "fake_tls": true,
       "source": "gh:proxies.json",
-      "last_checked": "2026-12-15T09:45:43.673586+00:00"
-    },
-    {
-      "host": "hide.sincevidaokthen.co.uk",
-      "port": 443,
-      "secret": "15b83ef5e77d275f178d060abf6abeca",
-      "link": "tg://proxy?server=hide.sincevidaokthen.co.uk&port=443&secret=15b83ef5e77d275f178d060abf6abeca",
-      "ping_ms": 233.0,
-      "fake_tls": false,
-      "source": "tg:ProxyMTProto",
-      "last_checked": "2026-12-15T09:45:42.547865+00:00"
-    },
-    {
-      "host": "red.telehelp.top",
-      "port": 443,
-      "secret": "eefa58f5720fab51caf38ad09ee80c16d964726976652e676f6f676c652e636f6d",
-      "link": "tg://proxy?server=red.telehelp.top&port=443&secret=eefa58f5720fab51caf38ad09ee80c16d964726976652e676f6f676c652e636f6d",
-      "ping_ms": 233.5,
-      "fake_tls": true,
-      "source": "gh:proxies.json",
-      "last_checked": "2026-12-15T09:45:43.596130+00:00"
-    },
-    {
-      "host": "io.telehelp.top",
-      "port": 443,
-      "secret": "eef5e221dd3cab5ffe7c01ddd527032cbc64726976652e676f6f676c652e636f6d",
-      "link": "tg://proxy?server=io.telehelp.top&port=443&secret=eef5e221dd3cab5ffe7c01ddd527032cbc64726976652e676f6f676c652e636f6d",
-      "ping_ms": 235.1,
-      "fake_tls": true,
-      "source": "gh:proxies.json",
-      "last_checked": "2026-12-15T09:45:42.941042+00:00"
+      "last_checked": "2026-12-16T05:42:45.911795+00:00"
     },
     {
       "host": "proxtstar.live",
@@ -330,24 +340,74 @@
       "last_checked": "2026-12-15T09:45:42.552472+00:00"
     },
     {
-      "host": "trailpalm.heronglade.space",
-      "port": 443,
-      "secret": "ee6fadbef58a18996e50991bf44461d55f706574726f766963682e7275",
-      "link": "tg://proxy?server=trailpalm.heronglade.space&port=443&secret=ee6fadbef58a18996e50991bf44461d55f706574726f766963682e7275",
-      "ping_ms": 237.7,
+      "host": "wavelumen.ashwren.xyz",
+      "port": 8443,
+      "secret": "ee9c38052c4750fa1cf98a9391caf3eb24786170692e6f7a6f6e2e7275",
+      "link": "tg://proxy?server=wavelumen.ashwren.xyz&port=8443&secret=ee9c38052c4750fa1cf98a9391caf3eb24786170692e6f7a6f6e2e7275",
+      "ping_ms": 238.9,
       "fake_tls": true,
       "source": "gh:proxies.json",
-      "last_checked": "2026-12-15T09:45:42.954183+00:00"
+      "last_checked": "2026-12-16T05:42:45.971466+00:00"
     },
     {
-      "host": "l01.antenna-mzt.live",
-      "port": 443,
-      "secret": "ee5a42e3752e724f2fdae9c117e7f076fe6c30312e616e74656e6e612d6d7a742e6c697665",
-      "link": "tg://proxy?server=l01.antenna-mzt.live&port=443&secret=ee5a42e3752e724f2fdae9c117e7f076fe6c30312e616e74656e6e612d6d7a742e6c697665",
-      "ping_ms": 242.7,
+      "host": "moon.ashwren.xyz",
+      "port": 8443,
+      "secret": "ee4de8688eb87423566f7282cf0fa95452786170692e6f7a6f6e2e7275",
+      "link": "tg://proxy?server=moon.ashwren.xyz&port=8443&secret=ee4de8688eb87423566f7282cf0fa95452786170692e6f7a6f6e2e7275",
+      "ping_ms": 240.6,
       "fake_tls": true,
       "source": "gh:proxies.json",
-      "last_checked": "2026-12-15T09:45:43.061559+00:00"
+      "last_checked": "2026-12-16T05:42:45.901650+00:00"
+    },
+    {
+      "host": "s7.telehelp.one",
+      "port": 443,
+      "secret": "eea3d7bd47ed9f46321e4ae5b3c3e4ff1d73372e74656c6568656c702e6f6e65",
+      "link": "tg://proxy?server=s7.telehelp.one&port=443&secret=eea3d7bd47ed9f46321e4ae5b3c3e4ff1d73372e74656c6568656c702e6f6e65",
+      "ping_ms": 241.5,
+      "fake_tls": true,
+      "source": "gh:proxies.json",
+      "last_checked": "2026-12-16T05:42:46.004555+00:00"
+    },
+    {
+      "host": "river.heronglade.space",
+      "port": 8443,
+      "secret": "ee4b3ecc7b48923619850027d5ea669824706574726f766963682e7275",
+      "link": "tg://proxy?server=river.heronglade.space&port=8443&secret=ee4b3ecc7b48923619850027d5ea669824706574726f766963682e7275",
+      "ping_ms": 242.2,
+      "fake_tls": true,
+      "source": "gh:proxies.json",
+      "last_checked": "2026-12-16T05:42:45.841255+00:00"
+    },
+    {
+      "host": "apple.brenktech.com",
+      "port": 8443,
+      "secret": "eeadd68ea1c8f82c30e2bedad311c4271c6170706c652e6272656e6b746563682e636f6d",
+      "link": "tg://proxy?server=apple.brenktech.com&port=8443&secret=eeadd68ea1c8f82c30e2bedad311c4271c6170706c652e6272656e6b746563682e636f6d",
+      "ping_ms": 242.7,
+      "fake_tls": true,
+      "source": "tg:ProxyMTProto",
+      "last_checked": "2026-12-16T05:42:45.427610+00:00"
+    },
+    {
+      "host": "hazelgarden.kelpmoor.xyz",
+      "port": 8443,
+      "secret": "ee30b31a38258841ebc8f64c7be4f6eb8162726f777365722e79616e6465782e7275",
+      "link": "tg://proxy?server=hazelgarden.kelpmoor.xyz&port=8443&secret=ee30b31a38258841ebc8f64c7be4f6eb8162726f777365722e79616e6465782e7275",
+      "ping_ms": 243.2,
+      "fake_tls": true,
+      "source": "gh:proxies.json",
+      "last_checked": "2026-12-16T05:42:45.945918+00:00"
+    },
+    {
+      "host": "brook.heronglade.space",
+      "port": 8443,
+      "secret": "eeea1640a7b0b4eadad9281c30f4b42ca8706574726f766963682e7275",
+      "link": "tg://proxy?server=brook.heronglade.space&port=8443&secret=eeea1640a7b0b4eadad9281c30f4b42ca8706574726f766963682e7275",
+      "ping_ms": 243.9,
+      "fake_tls": true,
+      "source": "gh:proxies.json",
+      "last_checked": "2026-12-16T05:42:45.849510+00:00"
     },
     {
       "host": "ath.telehelp.one",
@@ -360,84 +420,314 @@
       "last_checked": "2026-12-15T09:45:42.945503+00:00"
     },
     {
-      "host": "free-vpn-maxvpn.maxvpn.me",
-      "port": 2053,
-      "secret": "eee613e5ad5a715b314a795b63ef63c0467777772e676f6f676c652e636f6d",
-      "link": "tg://proxy?server=free-vpn-maxvpn.maxvpn.me&port=2053&secret=eee613e5ad5a715b314a795b63ef63c0467777772e676f6f676c652e636f6d",
-      "ping_ms": 246.4,
+      "host": "anchorcoral.heronglade.space",
+      "port": 8443,
+      "secret": "ee251f38427f89013b28f9114a754ee704706574726f766963682e7275",
+      "link": "tg://proxy?server=anchorcoral.heronglade.space&port=8443&secret=ee251f38427f89013b28f9114a754ee704706574726f766963682e7275",
+      "ping_ms": 244.2,
       "fake_tls": true,
       "source": "gh:proxies.json",
-      "last_checked": "2026-12-15T09:45:43.031172+00:00"
+      "last_checked": "2026-12-16T05:42:45.912365+00:00"
     },
     {
-      "host": "redflag.yazaebalsyadelatproxy.cc",
+      "host": "cherrysnow.kelpmoor.xyz",
       "port": 443,
-      "secret": "ee69e899d89ec68e220ca177557322b27f726564666c61672e79617a616562616c73796164656c617470726f78792e6363",
-      "link": "tg://proxy?server=redflag.yazaebalsyadelatproxy.cc&port=443&secret=ee69e899d89ec68e220ca177557322b27f726564666c61672e79617a616562616c73796164656c617470726f78792e6363",
-      "ping_ms": 246.6,
+      "secret": "eed5161be1ae90c584bb84ebd70115a9de786170692e6f7a6f6e2e7275",
+      "link": "tg://proxy?server=cherrysnow.kelpmoor.xyz&port=443&secret=eed5161be1ae90c584bb84ebd70115a9de786170692e6f7a6f6e2e7275",
+      "ping_ms": 244.2,
       "fake_tls": true,
       "source": "gh:proxies.json",
-      "last_checked": "2026-12-15T09:45:43.582413+00:00"
+      "last_checked": "2026-12-16T05:42:46.038043+00:00"
     },
     {
-      "host": "aurora.velvetoak.work",
+      "host": "gem.ashwren.xyz",
       "port": 443,
-      "secret": "eee418f291b6279b0f441469b2d05e5a7e6c69746536342e73697465",
-      "link": "tg://proxy?server=aurora.velvetoak.work&port=443&secret=eee418f291b6279b0f441469b2d05e5a7e6c69746536342e73697465",
+      "secret": "eed5807cd8ecfdb9637c270be7d14be62c706574726f766963682e7275",
+      "link": "tg://proxy?server=gem.ashwren.xyz&port=443&secret=eed5807cd8ecfdb9637c270be7d14be62c706574726f766963682e7275",
+      "ping_ms": 245.0,
+      "fake_tls": true,
+      "source": "gh:proxies.json",
+      "last_checked": "2026-12-16T05:42:45.901500+00:00"
+    },
+    {
+      "host": "ozzy.telehelp.top",
+      "port": 443,
+      "secret": "ee6556942cfab161ee16451a4d05ca52256f7a7a792e74656c6568656c702e746f70",
+      "link": "tg://proxy?server=ozzy.telehelp.top&port=443&secret=ee6556942cfab161ee16451a4d05ca52256f7a7a792e74656c6568656c702e746f70",
+      "ping_ms": 245.2,
+      "fake_tls": true,
+      "source": "gh:proxies.json",
+      "last_checked": "2026-12-16T05:42:46.017827+00:00"
+    },
+    {
+      "host": "rain.sorrelbay.xyz",
+      "port": 443,
+      "secret": "eeabbf933a938f8daa01aa18c13178fef97261696e2e736f7272656c6261792e78797a",
+      "link": "tg://proxy?server=rain.sorrelbay.xyz&port=443&secret=eeabbf933a938f8daa01aa18c13178fef97261696e2e736f7272656c6261792e78797a",
+      "ping_ms": 246.9,
+      "fake_tls": true,
+      "source": "gh:proxies.json",
+      "last_checked": "2026-12-16T05:42:46.028822+00:00"
+    },
+    {
+      "host": "thunder.ashwren.xyz",
+      "port": 8443,
+      "secret": "ee19985ef4c0f2c3677c8296c771726d0062726f777365722e79616e6465782e7275",
+      "link": "tg://proxy?server=thunder.ashwren.xyz&port=8443&secret=ee19985ef4c0f2c3677c8296c771726d0062726f777365722e79616e6465782e7275",
+      "ping_ms": 247.6,
+      "fake_tls": true,
+      "source": "gh:proxies.json",
+      "last_checked": "2026-12-16T05:42:45.820610+00:00"
+    },
+    {
+      "host": "harborfox.heronglade.space",
+      "port": 8443,
+      "secret": "eeb682303bbbaf9f694c76300ce2b0f0b9706574726f766963682e7275",
+      "link": "tg://proxy?server=harborfox.heronglade.space&port=8443&secret=eeb682303bbbaf9f694c76300ce2b0f0b9706574726f766963682e7275",
+      "ping_ms": 248.3,
+      "fake_tls": true,
+      "source": "gh:proxies.json",
+      "last_checked": "2026-12-16T05:42:45.772243+00:00"
+    },
+    {
+      "host": "mintlily.heronglade.space",
+      "port": 8443,
+      "secret": "ee4b3ecc7b48923619850027d5ea669824706574726f766963682e7275",
+      "link": "tg://proxy?server=mintlily.heronglade.space&port=8443&secret=ee4b3ecc7b48923619850027d5ea669824706574726f766963682e7275",
       "ping_ms": 248.4,
       "fake_tls": true,
       "source": "gh:proxies.json",
-      "last_checked": "2026-12-15T09:45:43.777234+00:00"
+      "last_checked": "2026-12-16T05:42:45.772553+00:00"
     },
     {
-      "host": "Samecore.sincevidaokthen.co.uk",
+      "host": "kite.kelpmoor.xyz",
+      "port": 8443,
+      "secret": "ee8772cf64c26d6f2da62f2d9694f86bc56f7a6f6e2e7275",
+      "link": "tg://proxy?server=kite.kelpmoor.xyz&port=8443&secret=ee8772cf64c26d6f2da62f2d9694f86bc56f7a6f6e2e7275",
+      "ping_ms": 248.9,
+      "fake_tls": true,
+      "source": "gh:proxies.json",
+      "last_checked": "2026-12-16T05:42:45.893462+00:00"
+    },
+    {
+      "host": "prismjasmine.sorrelbay.xyz",
       "port": 443,
-      "secret": "ca2a359591ad2004613c455c1f4d8d90",
-      "link": "tg://proxy?server=Samecore.sincevidaokthen.co.uk&port=443&secret=ca2a359591ad2004613c455c1f4d8d90",
-      "ping_ms": 256.6,
-      "fake_tls": false,
+      "secret": "ee786a515d6869b7b08befd1e6e78fe60c6f7a6f6e2e7275",
+      "link": "tg://proxy?server=prismjasmine.sorrelbay.xyz&port=443&secret=ee786a515d6869b7b08befd1e6e78fe60c6f7a6f6e2e7275",
+      "ping_ms": 249.5,
+      "fake_tls": true,
+      "source": "gh:proxies.json",
+      "last_checked": "2026-12-16T05:42:46.059076+00:00"
+    },
+    {
+      "host": "finchfalcon.heronglade.space",
+      "port": 8443,
+      "secret": "eea4e91b0e8b6fd4dda0196cfbd4224f7d706574726f766963682e7275",
+      "link": "tg://proxy?server=finchfalcon.heronglade.space&port=8443&secret=eea4e91b0e8b6fd4dda0196cfbd4224f7d706574726f766963682e7275",
+      "ping_ms": 250.1,
+      "fake_tls": true,
+      "source": "gh:proxies.json",
+      "last_checked": "2026-12-16T05:42:45.435012+00:00"
+    },
+    {
+      "host": "harborcrystal.kelpmoor.xyz",
+      "port": 443,
+      "secret": "ee30b31a38258841ebc8f64c7be4f6eb81786170692e6f7a6f6e2e7275",
+      "link": "tg://proxy?server=harborcrystal.kelpmoor.xyz&port=443&secret=ee30b31a38258841ebc8f64c7be4f6eb81786170692e6f7a6f6e2e7275",
+      "ping_ms": 250.7,
+      "fake_tls": true,
+      "source": "gh:proxies.json",
+      "last_checked": "2026-12-16T05:42:45.947042+00:00"
+    },
+    {
+      "host": "cosmoshollow.heronglade.space",
+      "port": 8443,
+      "secret": "ee0b9d1429d658f24858b7e21f0f7a6871786170692e6f7a6f6e2e7275",
+      "link": "tg://proxy?server=cosmoshollow.heronglade.space&port=8443&secret=ee0b9d1429d658f24858b7e21f0f7a6871786170692e6f7a6f6e2e7275",
+      "ping_ms": 250.8,
+      "fake_tls": true,
+      "source": "gh:proxies.json",
+      "last_checked": "2026-12-16T05:42:45.719136+00:00"
+    },
+    {
+      "host": "haven.ashwren.xyz",
+      "port": 443,
+      "secret": "eed5161be1ae90c584bb84ebd70115a9de62726f777365722e79616e6465782e7275",
+      "link": "tg://proxy?server=haven.ashwren.xyz&port=443&secret=eed5161be1ae90c584bb84ebd70115a9de62726f777365722e79616e6465782e7275",
+      "ping_ms": 251.1,
+      "fake_tls": true,
+      "source": "gh:proxies.json",
+      "last_checked": "2026-12-16T05:42:45.435956+00:00"
+    },
+    {
+      "host": "lavender.sorrelbay.xyz",
+      "port": 443,
+      "secret": "ee48612802fdd28ac10a85c49d5ad6c8ac617669746f2e7275",
+      "link": "tg://proxy?server=lavender.sorrelbay.xyz&port=443&secret=ee48612802fdd28ac10a85c49d5ad6c8ac617669746f2e7275",
+      "ping_ms": 251.7,
+      "fake_tls": true,
+      "source": "gh:proxies.json",
+      "last_checked": "2026-12-16T05:42:45.859370+00:00"
+    },
+    {
+      "host": "deltapalm.kelpmoor.xyz",
+      "port": 8443,
+      "secret": "ee1b23e2b8b77686e9178974a63cef7b786f7a6f6e2e7275",
+      "link": "tg://proxy?server=deltapalm.kelpmoor.xyz&port=8443&secret=ee1b23e2b8b77686e9178974a63cef7b786f7a6f6e2e7275",
+      "ping_ms": 252.2,
+      "fake_tls": true,
+      "source": "gh:proxies.json",
+      "last_checked": "2026-12-16T05:42:45.437066+00:00"
+    },
+    {
+      "host": "otp.telehelp.one",
+      "port": 443,
+      "secret": "ee48f7567458cf3a72f872535c1a1cf88b6f74702e74656c6568656c702e6f6e65",
+      "link": "tg://proxy?server=otp.telehelp.one&port=443&secret=ee48f7567458cf3a72f872535c1a1cf88b6f74702e74656c6568656c702e6f6e65",
+      "ping_ms": 252.3,
+      "fake_tls": true,
+      "source": "gh:proxies.json",
+      "last_checked": "2026-12-16T05:42:45.944962+00:00"
+    },
+    {
+      "host": "dunefox.kelpmoor.xyz",
+      "port": 8443,
+      "secret": "ee786a515d6869b7b08befd1e6e78fe60c786170692e6f7a6f6e2e7275",
+      "link": "tg://proxy?server=dunefox.kelpmoor.xyz&port=8443&secret=ee786a515d6869b7b08befd1e6e78fe60c786170692e6f7a6f6e2e7275",
+      "ping_ms": 252.5,
+      "fake_tls": true,
+      "source": "gh:proxies.json",
+      "last_checked": "2026-12-16T05:42:45.763019+00:00"
+    },
+    {
+      "host": "tulip.heronglade.space",
+      "port": 443,
+      "secret": "eea69ae64f46bab452c1cc0792c880af19786170692e6f7a6f6e2e7275",
+      "link": "tg://proxy?server=tulip.heronglade.space&port=443&secret=eea69ae64f46bab452c1cc0792c880af19786170692e6f7a6f6e2e7275",
+      "ping_ms": 253.1,
+      "fake_tls": true,
+      "source": "gh:proxies.json",
+      "last_checked": "2026-12-16T05:42:45.690207+00:00"
+    },
+    {
+      "host": "cloverpetal.heronglade.space",
+      "port": 8443,
+      "secret": "eea69ae64f46bab452c1cc0792c880af19706574726f766963682e7275",
+      "link": "tg://proxy?server=cloverpetal.heronglade.space&port=8443&secret=eea69ae64f46bab452c1cc0792c880af19706574726f766963682e7275",
+      "ping_ms": 253.1,
+      "fake_tls": true,
+      "source": "gh:proxies.json",
+      "last_checked": "2026-12-16T05:42:45.746735+00:00"
+    },
+    {
+      "host": "azure.ashwren.xyz",
+      "port": 8443,
+      "secret": "eee6d68a383edc6ed857763e33de47557562726f777365722e79616e6465782e7275",
+      "link": "tg://proxy?server=azure.ashwren.xyz&port=8443&secret=eee6d68a383edc6ed857763e33de47557562726f777365722e79616e6465782e7275",
+      "ping_ms": 254.1,
+      "fake_tls": true,
+      "source": "gh:proxies.json",
+      "last_checked": "2026-12-16T05:42:45.696351+00:00"
+    },
+    {
+      "host": "breezemeadow.kelpmoor.xyz",
+      "port": 443,
+      "secret": "eed5161be1ae90c584bb84ebd70115a9de786170692e6f7a6f6e2e7275",
+      "link": "tg://proxy?server=breezemeadow.kelpmoor.xyz&port=443&secret=eed5161be1ae90c584bb84ebd70115a9de786170692e6f7a6f6e2e7275",
+      "ping_ms": 254.1,
+      "fake_tls": true,
+      "source": "gh:proxies.json",
+      "last_checked": "2026-12-16T05:42:45.828501+00:00"
+    },
+    {
+      "host": "nectarember.kelpmoor.xyz",
+      "port": 8443,
+      "secret": "eeb7e968928916916a7bed06e219ce81266f7a6f6e2e7275",
+      "link": "tg://proxy?server=nectarember.kelpmoor.xyz&port=8443&secret=eeb7e968928916916a7bed06e219ce81266f7a6f6e2e7275",
+      "ping_ms": 254.5,
+      "fake_tls": true,
+      "source": "gh:proxies.json",
+      "last_checked": "2026-12-16T05:42:45.762611+00:00"
+    },
+    {
+      "host": "prg.telehelp.one",
+      "port": 443,
+      "secret": "ee917501d5d540fbf0941b28b4582987c17072672e74656c6568656c702e6f6e65",
+      "link": "tg://proxy?server=prg.telehelp.one&port=443&secret=ee917501d5d540fbf0941b28b4582987c17072672e74656c6568656c702e6f6e65",
+      "ping_ms": 254.7,
+      "fake_tls": true,
+      "source": "gh:proxies.json",
+      "last_checked": "2026-12-16T05:42:45.669101+00:00"
+    },
+    {
+      "host": "matrixxx.vip",
+      "port": 443,
+      "secret": "eed0c83b444210a4302be4b1fe17714d4e6d617472697878782e766970",
+      "link": "tg://proxy?server=matrixxx.vip&port=443&secret=eed0c83b444210a4302be4b1fe17714d4e6d617472697878782e766970",
+      "ping_ms": 257.4,
+      "fake_tls": true,
       "source": "tg:ProxyMTProto",
-      "last_checked": "2026-12-15T09:45:42.571531+00:00"
+      "last_checked": "2026-12-16T05:42:45.442212+00:00"
     },
     {
-      "host": "reborn.rebirthconnect.com",
-      "port": 443,
-      "secret": "eeabb5c5430f2510e43863f9b6284f97b37265626f726e2e72656269727468636f6e6e6563742e636f6d",
-      "link": "tg://proxy?server=reborn.rebirthconnect.com&port=443&secret=eeabb5c5430f2510e43863f9b6284f97b37265626f726e2e72656269727468636f6e6e6563742e636f6d",
-      "ping_ms": 258.9,
+      "host": "skyridge.heronglade.space",
+      "port": 8443,
+      "secret": "eeb682303bbbaf9f694c76300ce2b0f0b9706574726f766963682e7275",
+      "link": "tg://proxy?server=skyridge.heronglade.space&port=8443&secret=eeb682303bbbaf9f694c76300ce2b0f0b9706574726f766963682e7275",
+      "ping_ms": 257.6,
       "fake_tls": true,
       "source": "gh:proxies.json",
-      "last_checked": "2026-12-15T09:45:42.994465+00:00"
+      "last_checked": "2026-12-16T05:42:45.692624+00:00"
     },
     {
-      "host": "onyx.paperteapot.com",
-      "port": 443,
-      "secret": "ee5f530c249f9033b788dfb76b2cdb19f66f6e79782e7061706572746561706f742e636f6d",
-      "link": "tg://proxy?server=onyx.paperteapot.com&port=443&secret=ee5f530c249f9033b788dfb76b2cdb19f66f6e79782e7061706572746561706f742e636f6d",
-      "ping_ms": 259.5,
+      "host": "gem.heronglade.space",
+      "port": 8443,
+      "secret": "eea69ae64f46bab452c1cc0792c880af19706574726f766963682e7275",
+      "link": "tg://proxy?server=gem.heronglade.space&port=8443&secret=eea69ae64f46bab452c1cc0792c880af19706574726f766963682e7275",
+      "ping_ms": 257.9,
       "fake_tls": true,
       "source": "gh:proxies.json",
-      "last_checked": "2026-12-15T09:45:43.690679+00:00"
+      "last_checked": "2026-12-16T05:42:45.809566+00:00"
     },
     {
-      "host": "awd.subaru-volga.com",
+      "host": "marble.sorrelbay.xyz",
       "port": 443,
-      "secret": "ee54701e1686de96a44721501a7bee9e4c6c796e657474652e6d79726b612e6469676974616c",
-      "link": "tg://proxy?server=awd.subaru-volga.com&port=443&secret=ee54701e1686de96a44721501a7bee9e4c6c796e657474652e6d79726b612e6469676974616c",
-      "ping_ms": 259.6,
-      "fake_tls": true,
-      "source": "gh:proxies.json",
-      "last_checked": "2026-12-15T09:45:43.640168+00:00"
-    },
-    {
-      "host": "orbit.telehelp.top",
-      "port": 443,
-      "secret": "eeca42440ff53ac80d54a90cdad584e47f64726976652e676f6f676c652e636f6d",
-      "link": "tg://proxy?server=orbit.telehelp.top&port=443&secret=eeca42440ff53ac80d54a90cdad584e47f64726976652e676f6f676c652e636f6d",
+      "secret": "ee9c38052c4750fa1cf98a9391caf3eb24706574726f766963682e7275",
+      "link": "tg://proxy?server=marble.sorrelbay.xyz&port=443&secret=ee9c38052c4750fa1cf98a9391caf3eb24706574726f766963682e7275",
       "ping_ms": 259.7,
       "fake_tls": true,
       "source": "gh:proxies.json",
-      "last_checked": "2026-12-15T09:45:43.577177+00:00"
+      "last_checked": "2026-12-16T05:42:45.695665+00:00"
+    },
+    {
+      "host": "wind.heronglade.space",
+      "port": 443,
+      "secret": "ee7b7ab3da1b1cf3dad8b26b452df3ba82706574726f766963682e7275",
+      "link": "tg://proxy?server=wind.heronglade.space&port=443&secret=ee7b7ab3da1b1cf3dad8b26b452df3ba82706574726f766963682e7275",
+      "ping_ms": 260.0,
+      "fake_tls": true,
+      "source": "gh:proxies.json",
+      "last_checked": "2026-12-16T05:42:45.709165+00:00"
+    },
+    {
+      "host": "flint.heronglade.space",
+      "port": 443,
+      "secret": "ee0b9d1429d658f24858b7e21f0f7a6871786170692e6f7a6f6e2e7275",
+      "link": "tg://proxy?server=flint.heronglade.space&port=443&secret=ee0b9d1429d658f24858b7e21f0f7a6871786170692e6f7a6f6e2e7275",
+      "ping_ms": 260.0,
+      "fake_tls": true,
+      "source": "gh:proxies.json",
+      "last_checked": "2026-12-16T05:42:45.786818+00:00"
+    },
+    {
+      "host": "marblespring.sorrelbay.xyz",
+      "port": 443,
+      "secret": "ee48612802fdd28ac10a85c49d5ad6c8ac62726f777365722e79616e6465782e7275",
+      "link": "tg://proxy?server=marblespring.sorrelbay.xyz&port=443&secret=ee48612802fdd28ac10a85c49d5ad6c8ac62726f777365722e79616e6465782e7275",
+      "ping_ms": 260.0,
+      "fake_tls": true,
+      "source": "gh:proxies.json",
+      "last_checked": "2026-12-16T05:42:45.797588+00:00"
     },
     {
       "host": "glademoon.kelpmoor.xyz",
@@ -450,14 +740,24 @@
       "last_checked": "2026-12-15T09:45:42.988006+00:00"
     },
     {
-      "host": "wgram.telehelp.top",
+      "host": "otter.sorrelbay.xyz",
+      "port": 8443,
+      "secret": "eefc98fa5e7b3ea64e5a098c9563a80eed6f747465722e736f7272656c6261792e78797a",
+      "link": "tg://proxy?server=otter.sorrelbay.xyz&port=8443&secret=eefc98fa5e7b3ea64e5a098c9563a80eed6f747465722e736f7272656c6261792e78797a",
+      "ping_ms": 260.5,
+      "fake_tls": true,
+      "source": "gh:proxies.json",
+      "last_checked": "2026-12-16T05:42:45.759313+00:00"
+    },
+    {
+      "host": "otter.kelpmoor.xyz",
       "port": 443,
-      "secret": "ee6d49313978f53b9900717d9629a6195264726976652e676f6f676c652e636f6d",
-      "link": "tg://proxy?server=wgram.telehelp.top&port=443&secret=ee6d49313978f53b9900717d9629a6195264726976652e676f6f676c652e636f6d",
+      "secret": "eef5ee6a178ac47a38df0cf8dbb619d5f4706574726f766963682e7275",
+      "link": "tg://proxy?server=otter.kelpmoor.xyz&port=443&secret=eef5ee6a178ac47a38df0cf8dbb619d5f4706574726f766963682e7275",
       "ping_ms": 260.7,
       "fake_tls": true,
       "source": "gh:proxies.json",
-      "last_checked": "2026-12-15T09:45:42.941047+00:00"
+      "last_checked": "2026-12-16T05:42:45.729294+00:00"
     },
     {
       "host": "swan.kelpmoor.xyz",
@@ -470,24 +770,54 @@
       "last_checked": "2026-12-15T09:45:42.987555+00:00"
     },
     {
-      "host": "opalhorizon.sorrelbay.xyz",
+      "host": "indigo.heronglade.space",
       "port": 443,
-      "secret": "ee1bcb773581c1dda3ea34dea0705ac20b6f7a6f6e2e7275",
-      "link": "tg://proxy?server=opalhorizon.sorrelbay.xyz&port=443&secret=ee1bcb773581c1dda3ea34dea0705ac20b6f7a6f6e2e7275",
-      "ping_ms": 261.7,
+      "secret": "eeea1640a7b0b4eadad9281c30f4b42ca8706574726f766963682e7275",
+      "link": "tg://proxy?server=indigo.heronglade.space&port=443&secret=eeea1640a7b0b4eadad9281c30f4b42ca8706574726f766963682e7275",
+      "ping_ms": 261.8,
       "fake_tls": true,
       "source": "gh:proxies.json",
-      "last_checked": "2026-12-15T09:45:43.022139+00:00"
+      "last_checked": "2026-12-16T05:42:45.734749+00:00"
     },
     {
-      "host": "ext.telehelp.top",
-      "port": 443,
-      "secret": "eeee6346afab025548078bd2a057243f0f64726976652e676f6f676c652e636f6d",
-      "link": "tg://proxy?server=ext.telehelp.top&port=443&secret=eeee6346afab025548078bd2a057243f0f64726976652e676f6f676c652e636f6d",
-      "ping_ms": 263.5,
+      "host": "birch.ashwren.xyz",
+      "port": 8443,
+      "secret": "eea82a786ec952abcb4fe6929c6263cce36f7a6f6e2e7275",
+      "link": "tg://proxy?server=birch.ashwren.xyz&port=8443&secret=eea82a786ec952abcb4fe6929c6263cce36f7a6f6e2e7275",
+      "ping_ms": 262.3,
       "fake_tls": true,
       "source": "gh:proxies.json",
-      "last_checked": "2026-12-15T09:45:43.625820+00:00"
+      "last_checked": "2026-12-16T05:42:45.888065+00:00"
+    },
+    {
+      "host": "orbit.ashwren.xyz",
+      "port": 8443,
+      "secret": "ee48612802fdd28ac10a85c49d5ad6c8ac6f7a6f6e2e7275",
+      "link": "tg://proxy?server=orbit.ashwren.xyz&port=8443&secret=ee48612802fdd28ac10a85c49d5ad6c8ac6f7a6f6e2e7275",
+      "ping_ms": 262.4,
+      "fake_tls": true,
+      "source": "gh:proxies.json",
+      "last_checked": "2026-12-16T05:42:45.797286+00:00"
+    },
+    {
+      "host": "finchcosmos.kelpmoor.xyz",
+      "port": 8443,
+      "secret": "eed5161be1ae90c584bb84ebd70115a9de62726f777365722e79616e6465782e7275",
+      "link": "tg://proxy?server=finchcosmos.kelpmoor.xyz&port=8443&secret=eed5161be1ae90c584bb84ebd70115a9de62726f777365722e79616e6465782e7275",
+      "ping_ms": 263.3,
+      "fake_tls": true,
+      "source": "gh:proxies.json",
+      "last_checked": "2026-12-16T05:42:45.684772+00:00"
+    },
+    {
+      "host": "indigo.ashwren.xyz",
+      "port": 443,
+      "secret": "ee30b31a38258841ebc8f64c7be4f6eb816f7a6f6e2e7275",
+      "link": "tg://proxy?server=indigo.ashwren.xyz&port=443&secret=ee30b31a38258841ebc8f64c7be4f6eb816f7a6f6e2e7275",
+      "ping_ms": 264.0,
+      "fake_tls": true,
+      "source": "gh:proxies.json",
+      "last_checked": "2026-12-16T05:42:45.644529+00:00"
     },
     {
       "host": "prairieplum.heronglade.space",
@@ -500,14 +830,64 @@
       "last_checked": "2026-12-15T09:45:42.926778+00:00"
     },
     {
-      "host": "mtpr.telehelp.top",
-      "port": 443,
-      "secret": "ee6dd72a6f4ad06b2439db0389237e417364726976652e676f6f676c652e636f6d",
-      "link": "tg://proxy?server=mtpr.telehelp.top&port=443&secret=ee6dd72a6f4ad06b2439db0389237e417364726976652e676f6f676c652e636f6d",
-      "ping_ms": 267.9,
+      "host": "tide.sorrelbay.xyz",
+      "port": 8443,
+      "secret": "ee9c38052c4750fa1cf98a9391caf3eb24786170692e6f7a6f6e2e7275",
+      "link": "tg://proxy?server=tide.sorrelbay.xyz&port=8443&secret=ee9c38052c4750fa1cf98a9391caf3eb24786170692e6f7a6f6e2e7275",
+      "ping_ms": 264.2,
       "fake_tls": true,
       "source": "gh:proxies.json",
-      "last_checked": "2026-12-15T09:45:43.617280+00:00"
+      "last_checked": "2026-12-16T05:42:45.449120+00:00"
+    },
+    {
+      "host": "feed.telehelp.one",
+      "port": 443,
+      "secret": "eef22675c689a74cb5ae135bd0732ee614666565642e74656c6568656c702e6f6e65",
+      "link": "tg://proxy?server=feed.telehelp.one&port=443&secret=eef22675c689a74cb5ae135bd0732ee614666565642e74656c6568656c702e6f6e65",
+      "ping_ms": 264.2,
+      "fake_tls": true,
+      "source": "gh:proxies.json",
+      "last_checked": "2026-12-16T05:42:45.668129+00:00"
+    },
+    {
+      "host": "foxfable.heronglade.space",
+      "port": 443,
+      "secret": "ee0b9d1429d658f24858b7e21f0f7a6871706574726f766963682e7275",
+      "link": "tg://proxy?server=foxfable.heronglade.space&port=443&secret=ee0b9d1429d658f24858b7e21f0f7a6871706574726f766963682e7275",
+      "ping_ms": 264.2,
+      "fake_tls": true,
+      "source": "gh:proxies.json",
+      "last_checked": "2026-12-16T05:42:45.721508+00:00"
+    },
+    {
+      "host": "matrixxx.wtf",
+      "port": 443,
+      "secret": "ee9250b2b65b8921d01a306376fc2dd2ca6d617472697878782e777466",
+      "link": "tg://proxy?server=matrixxx.wtf&port=443&secret=ee9250b2b65b8921d01a306376fc2dd2ca6d617472697878782e777466",
+      "ping_ms": 264.7,
+      "fake_tls": true,
+      "source": "tg:ProxyMTProto",
+      "last_checked": "2026-12-16T05:42:45.449520+00:00"
+    },
+    {
+      "host": "shard.telehelp.one",
+      "port": 443,
+      "secret": "eee42fc9dc155ae1a29d8ff881e34a76b673686172642e74656c6568656c702e6f6e65",
+      "link": "tg://proxy?server=shard.telehelp.one&port=443&secret=eee42fc9dc155ae1a29d8ff881e34a76b673686172642e74656c6568656c702e6f6e65",
+      "ping_ms": 267.2,
+      "fake_tls": true,
+      "source": "gh:proxies.json",
+      "last_checked": "2026-12-16T05:42:45.716732+00:00"
+    },
+    {
+      "host": "finch.sorrelbay.xyz",
+      "port": 8443,
+      "secret": "eef5ee6a178ac47a38df0cf8dbb619d5f4786170692e6f7a6f6e2e7275",
+      "link": "tg://proxy?server=finch.sorrelbay.xyz&port=8443&secret=eef5ee6a178ac47a38df0cf8dbb619d5f4786170692e6f7a6f6e2e7275",
+      "ping_ms": 268.4,
+      "fake_tls": true,
+      "source": "gh:proxies.json",
+      "last_checked": "2026-12-16T05:42:45.453325+00:00"
     },
     {
       "host": "valenki.kemerovo.online",
@@ -520,34 +900,24 @@
       "last_checked": "2026-12-15T09:45:42.583783+00:00"
     },
     {
-      "host": "ykima.davay.click",
-      "port": 443,
-      "secret": "ee06dfdbdf271bab18c6b606484c237384796b696d612e64617661792e636c69636b",
-      "link": "tg://proxy?server=ykima.davay.click&port=443&secret=ee06dfdbdf271bab18c6b606484c237384796b696d612e64617661792e636c69636b",
-      "ping_ms": 269.6,
-      "fake_tls": true,
-      "source": "gh:proxies.json",
-      "last_checked": "2026-12-15T09:45:42.915148+00:00"
-    },
-    {
-      "host": "rose.paperteapot.com",
-      "port": 443,
-      "secret": "eed09fb30e9ba945e3eb272875413c8c94726f73652e7061706572746561706f742e636f6d",
-      "link": "tg://proxy?server=rose.paperteapot.com&port=443&secret=eed09fb30e9ba945e3eb272875413c8c94726f73652e7061706572746561706f742e636f6d",
+      "host": "topaz.kelpmoor.xyz",
+      "port": 8443,
+      "secret": "eef5ee6a178ac47a38df0cf8dbb619d5f46f7a6f6e2e7275",
+      "link": "tg://proxy?server=topaz.kelpmoor.xyz&port=8443&secret=eef5ee6a178ac47a38df0cf8dbb619d5f46f7a6f6e2e7275",
       "ping_ms": 271.2,
       "fake_tls": true,
       "source": "gh:proxies.json",
-      "last_checked": "2026-12-15T09:45:43.062933+00:00"
+      "last_checked": "2026-12-16T05:42:45.742870+00:00"
     },
     {
-      "host": "amber.paperteapot.com",
-      "port": 443,
-      "secret": "eed09fb30e9ba945e3eb272875413c8c94616d6265722e7061706572746561706f742e636f6d",
-      "link": "tg://proxy?server=amber.paperteapot.com&port=443&secret=eed09fb30e9ba945e3eb272875413c8c94616d6265722e7061706572746561706f742e636f6d",
+      "host": "blossom.ashwren.xyz",
+      "port": 8443,
+      "secret": "eed5807cd8ecfdb9637c270be7d14be62c706574726f766963682e7275",
+      "link": "tg://proxy?server=blossom.ashwren.xyz&port=8443&secret=eed5807cd8ecfdb9637c270be7d14be62c706574726f766963682e7275",
       "ping_ms": 271.7,
       "fake_tls": true,
       "source": "gh:proxies.json",
-      "last_checked": "2026-12-15T09:45:43.719882+00:00"
+      "last_checked": "2026-12-16T05:42:45.674180+00:00"
     },
     {
       "host": "lite.telehelp.top",
@@ -560,54 +930,34 @@
       "last_checked": "2026-12-15T09:45:42.984895+00:00"
     },
     {
-      "host": "swan.sorrelbay.xyz",
+      "host": "trailreed.heronglade.space",
+      "port": 443,
+      "secret": "eea69ae64f46bab452c1cc0792c880af19786170692e6f7a6f6e2e7275",
+      "link": "tg://proxy?server=trailreed.heronglade.space&port=443&secret=eea69ae64f46bab452c1cc0792c880af19786170692e6f7a6f6e2e7275",
+      "ping_ms": 272.4,
+      "fake_tls": true,
+      "source": "gh:proxies.json",
+      "last_checked": "2026-12-16T05:42:45.457296+00:00"
+    },
+    {
+      "host": "tide.heronglade.space",
       "port": 8443,
-      "secret": "eed5161be1ae90c584bb84ebd70115a9de706574726f766963682e7275",
-      "link": "tg://proxy?server=swan.sorrelbay.xyz&port=8443&secret=eed5161be1ae90c584bb84ebd70115a9de706574726f766963682e7275",
-      "ping_ms": 272.3,
+      "secret": "eea4e91b0e8b6fd4dda0196cfbd4224f7d706574726f766963682e7275",
+      "link": "tg://proxy?server=tide.heronglade.space&port=8443&secret=eea4e91b0e8b6fd4dda0196cfbd4224f7d706574726f766963682e7275",
+      "ping_ms": 275.0,
       "fake_tls": true,
       "source": "gh:proxies.json",
-      "last_checked": "2026-12-15T09:45:43.597590+00:00"
+      "last_checked": "2026-12-16T05:42:45.702652+00:00"
     },
     {
-      "host": "77z.telehelp.top",
+      "host": "harvest.paperteapot.com",
       "port": 443,
-      "secret": "ee35888c63447fbe850611413ae180958f37377a2e74656c6568656c702e746f70",
-      "link": "tg://proxy?server=77z.telehelp.top&port=443&secret=ee35888c63447fbe850611413ae180958f37377a2e74656c6568656c702e746f70",
-      "ping_ms": 272.9,
+      "secret": "eed09fb30e9ba945e3eb272875413c8c94686172766573742e7061706572746561706f742e636f6d",
+      "link": "tg://proxy?server=harvest.paperteapot.com&port=443&secret=eed09fb30e9ba945e3eb272875413c8c94686172766573742e7061706572746561706f742e636f6d",
+      "ping_ms": 275.6,
       "fake_tls": true,
       "source": "gh:proxies.json",
-      "last_checked": "2026-12-15T09:45:42.971747+00:00"
-    },
-    {
-      "host": "sky.heronglade.space",
-      "port": 8443,
-      "secret": "ee6fadbef58a18996e50991bf44461d55f786170692e6f7a6f6e2e7275",
-      "link": "tg://proxy?server=sky.heronglade.space&port=8443&secret=ee6fadbef58a18996e50991bf44461d55f786170692e6f7a6f6e2e7275",
-      "ping_ms": 274.2,
-      "fake_tls": true,
-      "source": "gh:proxies.json",
-      "last_checked": "2026-12-15T09:45:42.899909+00:00"
-    },
-    {
-      "host": "fly.telehelp.top",
-      "port": 443,
-      "secret": "eefdba527c555376b5c1b0f7923eb9418664726976652e676f6f676c652e636f6d",
-      "link": "tg://proxy?server=fly.telehelp.top&port=443&secret=eefdba527c555376b5c1b0f7923eb9418664726976652e676f6f676c652e636f6d",
-      "ping_ms": 275.4,
-      "fake_tls": true,
-      "source": "gh:proxies.json",
-      "last_checked": "2026-12-15T09:45:43.566756+00:00"
-    },
-    {
-      "host": "shore.heronglade.space",
-      "port": 443,
-      "secret": "eea593bfd0b0ed916bffe6755afa2f85e8786170692e6f7a6f6e2e7275",
-      "link": "tg://proxy?server=shore.heronglade.space&port=443&secret=eea593bfd0b0ed916bffe6755afa2f85e8786170692e6f7a6f6e2e7275",
-      "ping_ms": 275.5,
-      "fake_tls": true,
-      "source": "gh:proxies.json",
-      "last_checked": "2026-12-15T09:45:42.925476+00:00"
+      "last_checked": "2026-12-16T05:42:45.858952+00:00"
     },
     {
       "host": "peer.telehelp.one",
@@ -620,36 +970,6 @@
       "last_checked": "2026-12-15T09:45:43.108050+00:00"
     },
     {
-      "host": "nova.telehelp.top",
-      "port": 443,
-      "secret": "eedad4fc60aabecc567152a79c62cd867964726976652e676f6f676c652e636f6d",
-      "link": "tg://proxy?server=nova.telehelp.top&port=443&secret=eedad4fc60aabecc567152a79c62cd867964726976652e676f6f676c652e636f6d",
-      "ping_ms": 277.6,
-      "fake_tls": true,
-      "source": "gh:proxies.json",
-      "last_checked": "2026-12-15T09:45:42.918887+00:00"
-    },
-    {
-      "host": "stone.kelpmoor.xyz",
-      "port": 8443,
-      "secret": "eed5161be1ae90c584bb84ebd70115a9de62726f777365722e79616e6465782e7275",
-      "link": "tg://proxy?server=stone.kelpmoor.xyz&port=8443&secret=eed5161be1ae90c584bb84ebd70115a9de62726f777365722e79616e6465782e7275",
-      "ping_ms": 278.6,
-      "fake_tls": true,
-      "source": "gh:proxies.json",
-      "last_checked": "2026-12-15T09:45:43.572689+00:00"
-    },
-    {
-      "host": "ivory.valencaroast.com",
-      "port": 8443,
-      "secret": "ee388a089dcaef06f7985e090437486c4f69766f72792e76616c656e6361726f6173742e636f6d",
-      "link": "tg://proxy?server=ivory.valencaroast.com&port=8443&secret=ee388a089dcaef06f7985e090437486c4f69766f72792e76616c656e6361726f6173742e636f6d",
-      "ping_ms": 279.6,
-      "fake_tls": true,
-      "source": "tg:ProxyMTProto",
-      "last_checked": "2026-12-15T09:45:42.594510+00:00"
-    },
-    {
       "host": "valley.kelpmoor.xyz",
       "port": 443,
       "secret": "eea82a786ec952abcb4fe6929c6263cce3617669746f2e7275",
@@ -660,34 +980,44 @@
       "last_checked": "2026-12-15T09:45:43.017843+00:00"
     },
     {
-      "host": "antenna-mzt.live",
-      "port": 443,
-      "secret": "eeb9164a6d41fac22b4c88cc4c47e93000616e74656e6e612d6d7a742e6c697665",
-      "link": "tg://proxy?server=antenna-mzt.live&port=443&secret=eeb9164a6d41fac22b4c88cc4c47e93000616e74656e6e612d6d7a742e6c697665",
-      "ping_ms": 281.2,
+      "host": "kitecherry.sorrelbay.xyz",
+      "port": 8443,
+      "secret": "ee30b31a38258841ebc8f64c7be4f6eb81706574726f766963682e7275",
+      "link": "tg://proxy?server=kitecherry.sorrelbay.xyz&port=8443&secret=ee30b31a38258841ebc8f64c7be4f6eb81706574726f766963682e7275",
+      "ping_ms": 281.0,
       "fake_tls": true,
       "source": "gh:proxies.json",
-      "last_checked": "2026-12-15T09:45:42.893824+00:00"
+      "last_checked": "2026-12-16T05:42:45.662890+00:00"
     },
     {
-      "host": "mossvalley.sorrelbay.xyz",
-      "port": 443,
-      "secret": "ee48612802fdd28ac10a85c49d5ad6c8ac6f7a6f6e2e7275",
-      "link": "tg://proxy?server=mossvalley.sorrelbay.xyz&port=443&secret=ee48612802fdd28ac10a85c49d5ad6c8ac6f7a6f6e2e7275",
-      "ping_ms": 283.5,
+      "host": "snowhollow.sorrelbay.xyz",
+      "port": 8443,
+      "secret": "eee2c5518fbe2912afd486461741874a54736e6f77686f6c6c6f772e736f7272656c6261792e78797a",
+      "link": "tg://proxy?server=snowhollow.sorrelbay.xyz&port=8443&secret=eee2c5518fbe2912afd486461741874a54736e6f77686f6c6c6f772e736f7272656c6261792e78797a",
+      "ping_ms": 282.8,
       "fake_tls": true,
       "source": "gh:proxies.json",
-      "last_checked": "2026-12-15T09:45:42.932617+00:00"
+      "last_checked": "2026-12-16T05:42:45.656410+00:00"
     },
     {
-      "host": "connect.lero.one",
+      "host": "ginger.heronglade.space",
       "port": 443,
-      "secret": "ee2f25099ee2913cd5796afa4482c0bca46d2e6265626f6f2e7275",
-      "link": "tg://proxy?server=connect.lero.one&port=443&secret=ee2f25099ee2913cd5796afa4482c0bca46d2e6265626f6f2e7275",
-      "ping_ms": 283.5,
+      "secret": "ee0b9d1429d658f24858b7e21f0f7a6871786170692e6f7a6f6e2e7275",
+      "link": "tg://proxy?server=ginger.heronglade.space&port=443&secret=ee0b9d1429d658f24858b7e21f0f7a6871786170692e6f7a6f6e2e7275",
+      "ping_ms": 283.3,
       "fake_tls": true,
       "source": "gh:proxies.json",
-      "last_checked": "2026-12-15T09:45:43.043744+00:00"
+      "last_checked": "2026-12-16T05:42:45.468257+00:00"
+    },
+    {
+      "host": "nectar.kelpmoor.xyz",
+      "port": 443,
+      "secret": "eee6d68a383edc6ed857763e33de475575617669746f2e7275",
+      "link": "tg://proxy?server=nectar.kelpmoor.xyz&port=443&secret=eee6d68a383edc6ed857763e33de475575617669746f2e7275",
+      "ping_ms": 283.6,
+      "fake_tls": true,
+      "source": "gh:proxies.json",
+      "last_checked": "2026-12-16T05:42:45.468524+00:00"
     },
     {
       "host": "uncle.telehelp.top",
@@ -710,14 +1040,14 @@
       "last_checked": "2026-12-15T09:45:43.032937+00:00"
     },
     {
-      "host": "sunpalm.sorrelbay.xyz",
-      "port": 8443,
-      "secret": "ee06300ec097115ce916c4bb9a148a3955706574726f766963682e7275",
-      "link": "tg://proxy?server=sunpalm.sorrelbay.xyz&port=8443&secret=ee06300ec097115ce916c4bb9a148a3955706574726f766963682e7275",
-      "ping_ms": 285.5,
+      "host": "stack.telehelp.one",
+      "port": 443,
+      "secret": "ee8805fd1ca39b2f1c4ade997317beb5d4737461636b2e74656c6568656c702e6f6e65",
+      "link": "tg://proxy?server=stack.telehelp.one&port=443&secret=ee8805fd1ca39b2f1c4ade997317beb5d4737461636b2e74656c6568656c702e6f6e65",
+      "ping_ms": 286.6,
       "fake_tls": true,
       "source": "gh:proxies.json",
-      "last_checked": "2026-12-15T09:45:42.880025+00:00"
+      "last_checked": "2026-12-16T05:42:45.471562+00:00"
     },
     {
       "host": "sierra.paperteapot.com",
@@ -730,64 +1060,44 @@
       "last_checked": "2026-12-15T09:45:43.671897+00:00"
     },
     {
-      "host": "sunprism.valencaroast.com",
+      "host": "cobalt.sorrelbay.xyz",
       "port": 8443,
-      "secret": "ee388a089dcaef06f7985e090437486c4f73756e707269736d2e76616c656e6361726f6173742e636f6d",
-      "link": "tg://proxy?server=sunprism.valencaroast.com&port=8443&secret=ee388a089dcaef06f7985e090437486c4f73756e707269736d2e76616c656e6361726f6173742e636f6d",
-      "ping_ms": 289.4,
+      "secret": "ee2a72fc96a918d760d68fa48783cb17fe636f62616c742e736f7272656c6261792e78797a",
+      "link": "tg://proxy?server=cobalt.sorrelbay.xyz&port=8443&secret=ee2a72fc96a918d760d68fa48783cb17fe636f62616c742e736f7272656c6261792e78797a",
+      "ping_ms": 287.9,
       "fake_tls": true,
-      "source": "tg:ProxyMTProto",
-      "last_checked": "2026-12-15T09:45:42.604318+00:00"
+      "source": "gh:proxies.json",
+      "last_checked": "2026-12-16T05:42:45.472888+00:00"
     },
     {
-      "host": "kvas.kemerovo.online",
+      "host": "heron.paperteapot.com",
+      "port": 443,
+      "secret": "eed09fb30e9ba945e3eb272875413c8c946865726f6e2e7061706572746561706f742e636f6d",
+      "link": "tg://proxy?server=heron.paperteapot.com&port=443&secret=eed09fb30e9ba945e3eb272875413c8c946865726f6e2e7061706572746561706f742e636f6d",
+      "ping_ms": 291.7,
+      "fake_tls": true,
+      "source": "gh:proxies.json",
+      "last_checked": "2026-12-16T05:42:45.884963+00:00"
+    },
+    {
+      "host": "stone.sorrelbay.xyz",
+      "port": 443,
+      "secret": "ee8772cf64c26d6f2da62f2d9694f86bc5786170692e6f7a6f6e2e7275",
+      "link": "tg://proxy?server=stone.sorrelbay.xyz&port=443&secret=ee8772cf64c26d6f2da62f2d9694f86bc5786170692e6f7a6f6e2e7275",
+      "ping_ms": 293.8,
+      "fake_tls": true,
+      "source": "gh:proxies.json",
+      "last_checked": "2026-12-16T05:42:45.708782+00:00"
+    },
+    {
+      "host": "bluebell.paperteapot.com",
       "port": 8443,
-      "secret": "ee888877776666555544443333222211117474322e6d79726b612e6469676974616c",
-      "link": "tg://proxy?server=kvas.kemerovo.online&port=8443&secret=ee888877776666555544443333222211117474322e6d79726b612e6469676974616c",
-      "ping_ms": 290.1,
+      "secret": "ee8e1c710afb4e07e6d6baed0c8c2881a1786170692e6f7a6f6e2e7275",
+      "link": "tg://proxy?server=bluebell.paperteapot.com&port=8443&secret=ee8e1c710afb4e07e6d6baed0c8c2881a1786170692e6f7a6f6e2e7275",
+      "ping_ms": 300.4,
       "fake_tls": true,
       "source": "gh:proxies.json",
-      "last_checked": "2026-12-15T09:45:43.557851+00:00"
-    },
-    {
-      "host": "coral.velvetwindow.cc",
-      "port": 8443,
-      "secret": "ee33533a05e7be2f20824c163f61985faa636f72616c2e76656c76657477696e646f772e6363",
-      "link": "tg://proxy?server=coral.velvetwindow.cc&port=8443&secret=ee33533a05e7be2f20824c163f61985faa636f72616c2e76656c76657477696e646f772e6363",
-      "ping_ms": 291.1,
-      "fake_tls": true,
-      "source": "gh:proxies.json",
-      "last_checked": "2026-12-15T09:45:43.700555+00:00"
-    },
-    {
-      "host": "as.mkim.click",
-      "port": 443,
-      "secret": "ee2dfa3526fc70b7abd7a09eade6ccea1f61732e6d6b696d2e636c69636b",
-      "link": "tg://proxy?server=as.mkim.click&port=443&secret=ee2dfa3526fc70b7abd7a09eade6ccea1f61732e6d6b696d2e636c69636b",
-      "ping_ms": 294.5,
-      "fake_tls": true,
-      "source": "gh:proxies.json",
-      "last_checked": "2026-12-15T09:45:42.609492+00:00"
-    },
-    {
-      "host": "mobile.prxtg.top",
-      "port": 443,
-      "secret": "ee8ae40a2aa7554a058f3340b6449e4e666d6f62696c652e70727874672e746f70",
-      "link": "tg://proxy?server=mobile.prxtg.top&port=443&secret=ee8ae40a2aa7554a058f3340b6449e4e666d6f62696c652e70727874672e746f70",
-      "ping_ms": 297.5,
-      "fake_tls": true,
-      "source": "tg:ProxyMTProto",
-      "last_checked": "2026-12-15T09:45:42.612396+00:00"
-    },
-    {
-      "host": "plus.telehelp.top",
-      "port": 443,
-      "secret": "ee8ab0b621e12d316cde00c994b7802b05706c75732e74656c6568656c702e746f70",
-      "link": "tg://proxy?server=plus.telehelp.top&port=443&secret=ee8ab0b621e12d316cde00c994b7802b05706c75732e74656c6568656c702e746f70",
-      "ping_ms": 302.4,
-      "fake_tls": true,
-      "source": "gh:proxies.json",
-      "last_checked": "2026-12-15T09:45:42.906777+00:00"
+      "last_checked": "2026-12-16T05:42:46.035160+00:00"
     },
     {
       "host": "elm.kelpmoor.xyz",
@@ -800,26 +1110,6 @@
       "last_checked": "2026-12-15T09:45:42.949603+00:00"
     },
     {
-      "host": "rkn1.botrkn.cloud-ip.cc",
-      "port": 443,
-      "secret": "eef6564861f6b464d94e1acc6564428cee726b6e312e626f74726b6e2e636c6f75642d69702e6363",
-      "link": "tg://proxy?server=rkn1.botrkn.cloud-ip.cc&port=443&secret=eef6564861f6b464d94e1acc6564428cee726b6e312e626f74726b6e2e636c6f75642d69702e6363",
-      "ping_ms": 305.2,
-      "fake_tls": true,
-      "source": "gh:proxies.json",
-      "last_checked": "2026-12-15T09:45:43.134981+00:00"
-    },
-    {
-      "host": "cdn.telehelp.top",
-      "port": 443,
-      "secret": "ee4f3308bc6f67badccc790bf30f15f3de63646e2e74656c6568656c702e746f70",
-      "link": "tg://proxy?server=cdn.telehelp.top&port=443&secret=ee4f3308bc6f67badccc790bf30f15f3de63646e2e74656c6568656c702e746f70",
-      "ping_ms": 306.2,
-      "fake_tls": true,
-      "source": "gh:proxies.json",
-      "last_checked": "2026-12-15T09:45:42.830947+00:00"
-    },
-    {
       "host": "salut.telehelp.top",
       "port": 443,
       "secret": "ee39a67a7ff5e534b8afba67e0a6bafdd373616c75742e74656c6568656c702e746f70",
@@ -830,14 +1120,44 @@
       "last_checked": "2026-12-15T09:45:42.892488+00:00"
     },
     {
-      "host": "redflag.yazaebalsyadelatproxy.com",
+      "host": "palm.ashwren.xyz",
       "port": 443,
-      "secret": "ee69e899d89ec68e220ca177557322b27f724564466c41672e79417a416542614c73596144654c615470526f58792e6343",
-      "link": "tg://proxy?server=redflag.yazaebalsyadelatproxy.com&port=443&secret=ee69e899d89ec68e220ca177557322b27f724564466c41672e79417a416542614c73596144654c615470526f58792e6343",
-      "ping_ms": 310.7,
+      "secret": "ee48612802fdd28ac10a85c49d5ad6c8ac617669746f2e7275",
+      "link": "tg://proxy?server=palm.ashwren.xyz&port=443&secret=ee48612802fdd28ac10a85c49d5ad6c8ac617669746f2e7275",
+      "ping_ms": 308.6,
       "fake_tls": true,
       "source": "gh:proxies.json",
-      "last_checked": "2026-12-15T09:45:42.625626+00:00"
+      "last_checked": "2026-12-16T05:42:45.493611+00:00"
+    },
+    {
+      "host": "blossom.heronglade.space",
+      "port": 443,
+      "secret": "eeea1640a7b0b4eadad9281c30f4b42ca8706574726f766963682e7275",
+      "link": "tg://proxy?server=blossom.heronglade.space&port=443&secret=eeea1640a7b0b4eadad9281c30f4b42ca8706574726f766963682e7275",
+      "ping_ms": 313.2,
+      "fake_tls": true,
+      "source": "gh:proxies.json",
+      "last_checked": "2026-12-16T05:42:45.498158+00:00"
+    },
+    {
+      "host": "fast.proxies.baby",
+      "port": 8443,
+      "secret": "eef51b5a3dd329c0e6057f1944000cf6af666173742e70726f786965732e62616279",
+      "link": "tg://proxy?server=fast.proxies.baby&port=8443&secret=eef51b5a3dd329c0e6057f1944000cf6af666173742e70726f786965732e62616279",
+      "ping_ms": 313.3,
+      "fake_tls": true,
+      "source": "gh:proxies.json",
+      "last_checked": "2026-12-16T05:42:46.214973+00:00"
+    },
+    {
+      "host": "grove.kelpmoor.xyz",
+      "port": 8443,
+      "secret": "eeb7e968928916916a7bed06e219ce8126786170692e6f7a6f6e2e7275",
+      "link": "tg://proxy?server=grove.kelpmoor.xyz&port=8443&secret=eeb7e968928916916a7bed06e219ce8126786170692e6f7a6f6e2e7275",
+      "ping_ms": 313.8,
+      "fake_tls": true,
+      "source": "gh:proxies.json",
+      "last_checked": "2026-12-16T05:42:45.498781+00:00"
     },
     {
       "host": "rix.telehelp.one",
@@ -850,16 +1170,6 @@
       "last_checked": "2026-12-15T09:45:42.866879+00:00"
     },
     {
-      "host": "mt5.telehelp.one",
-      "port": 443,
-      "secret": "eecdd44ace463aa631c24cfdd953e7c5c36d74352e74656c6568656c702e6f6e65",
-      "link": "tg://proxy?server=mt5.telehelp.one&port=443&secret=eecdd44ace463aa631c24cfdd953e7c5c36d74352e74656c6568656c702e6f6e65",
-      "ping_ms": 315.5,
-      "fake_tls": true,
-      "source": "gh:proxies.json",
-      "last_checked": "2026-12-15T09:45:42.630507+00:00"
-    },
-    {
       "host": "honeyoasis.sorrelbay.xyz",
       "port": 8443,
       "secret": "ee2b12b38a52dd2f28634ffe2c615f71656f7a6f6e2e7275",
@@ -868,6 +1178,16 @@
       "fake_tls": true,
       "source": "gh:proxies.json",
       "last_checked": "2026-12-15T09:45:43.157679+00:00"
+    },
+    {
+      "host": "baybeacon.kelpmoor.xyz",
+      "port": 8443,
+      "secret": "ee4b23f8b79c6cf5f0edd3030c5e9acca262726f777365722e79616e6465782e7275",
+      "link": "tg://proxy?server=baybeacon.kelpmoor.xyz&port=8443&secret=ee4b23f8b79c6cf5f0edd3030c5e9acca262726f777365722e79616e6465782e7275",
+      "ping_ms": 316.8,
+      "fake_tls": true,
+      "source": "gh:proxies.json",
+      "last_checked": "2026-12-16T05:42:46.012488+00:00"
     },
     {
       "host": "cloud.telehelp.one",
@@ -880,6 +1200,16 @@
       "last_checked": "2026-12-15T09:45:42.821401+00:00"
     },
     {
+      "host": "onyx.silkgalaxy.click",
+      "port": 8443,
+      "secret": "ee33533a05e7be2f20824c163f61985faa6f6e79782e73696c6b67616c6178792e636c69636b",
+      "link": "tg://proxy?server=onyx.silkgalaxy.click&port=8443&secret=ee33533a05e7be2f20824c163f61985faa6f6e79782e73696c6b67616c6178792e636c69636b",
+      "ping_ms": 321.5,
+      "fake_tls": true,
+      "source": "gh:proxies.json",
+      "last_checked": "2026-12-16T05:42:45.506481+00:00"
+    },
+    {
       "host": "api.telehelp.top",
       "port": 443,
       "secret": "eeddb91021a77937c3d3d126503b5f88b76170692e74656c6568656c702e746f70",
@@ -888,6 +1218,36 @@
       "fake_tls": true,
       "source": "gh:proxies.json",
       "last_checked": "2026-12-15T09:45:42.893864+00:00"
+    },
+    {
+      "host": "slate.kelpmoor.xyz",
+      "port": 8443,
+      "secret": "ee8772cf64c26d6f2da62f2d9694f86bc5706574726f766963682e7275",
+      "link": "tg://proxy?server=slate.kelpmoor.xyz&port=8443&secret=ee8772cf64c26d6f2da62f2d9694f86bc5706574726f766963682e7275",
+      "ping_ms": 323.0,
+      "fake_tls": true,
+      "source": "gh:proxies.json",
+      "last_checked": "2026-12-16T05:42:45.508031+00:00"
+    },
+    {
+      "host": "mistswan.heronglade.space",
+      "port": 443,
+      "secret": "ee4b3ecc7b48923619850027d5ea669824786170692e6f7a6f6e2e7275",
+      "link": "tg://proxy?server=mistswan.heronglade.space&port=443&secret=ee4b3ecc7b48923619850027d5ea669824786170692e6f7a6f6e2e7275",
+      "ping_ms": 325.5,
+      "fake_tls": true,
+      "source": "gh:proxies.json",
+      "last_checked": "2026-12-16T05:42:45.510495+00:00"
+    },
+    {
+      "host": "ridge.sorrelbay.xyz",
+      "port": 443,
+      "secret": "eed5807cd8ecfdb9637c270be7d14be62c706574726f766963682e7275",
+      "link": "tg://proxy?server=ridge.sorrelbay.xyz&port=443&secret=eed5807cd8ecfdb9637c270be7d14be62c706574726f766963682e7275",
+      "ping_ms": 326.0,
+      "fake_tls": true,
+      "source": "gh:proxies.json",
+      "last_checked": "2026-12-16T05:42:46.123673+00:00"
     },
     {
       "host": "harvest.sorrelbay.xyz",
@@ -910,14 +1270,14 @@
       "last_checked": "2026-12-15T09:45:42.818798+00:00"
     },
     {
-      "host": "flintlark.heronglade.space",
+      "host": "fablehorizon.velvetwindow.cc",
       "port": 443,
-      "secret": "eeb682303bbbaf9f694c76300ce2b0f0b9786170692e6f7a6f6e2e7275",
-      "link": "tg://proxy?server=flintlark.heronglade.space&port=443&secret=eeb682303bbbaf9f694c76300ce2b0f0b9786170692e6f7a6f6e2e7275",
-      "ping_ms": 328.0,
+      "secret": "eed09fb30e9ba945e3eb272875413c8c946661626c65686f72697a6f6e2e76656c76657477696e646f772e6363",
+      "link": "tg://proxy?server=fablehorizon.velvetwindow.cc&port=443&secret=eed09fb30e9ba945e3eb272875413c8c946661626c65686f72697a6f6e2e76656c76657477696e646f772e6363",
+      "ping_ms": 328.8,
       "fake_tls": true,
       "source": "gh:proxies.json",
-      "last_checked": "2026-12-15T09:45:42.866738+00:00"
+      "last_checked": "2026-12-16T05:42:45.833367+00:00"
     },
     {
       "host": "oak.heronglade.space",
@@ -928,46 +1288,6 @@
       "fake_tls": true,
       "source": "gh:proxies.json",
       "last_checked": "2026-12-15T09:45:42.823875+00:00"
-    },
-    {
-      "host": "clover.silkgalaxy.click",
-      "port": 443,
-      "secret": "ee3c8522eb08f052da4a79f17354743409636c6f7665722e73696c6b67616c6178792e636c69636b",
-      "link": "tg://proxy?server=clover.silkgalaxy.click&port=443&secret=ee3c8522eb08f052da4a79f17354743409636c6f7665722e73696c6b67616c6178792e636c69636b",
-      "ping_ms": 329.2,
-      "fake_tls": true,
-      "source": "gh:proxies.json",
-      "last_checked": "2026-12-15T09:45:42.841951+00:00"
-    },
-    {
-      "host": "clover.sorrelbay.xyz",
-      "port": 443,
-      "secret": "ee4de8688eb87423566f7282cf0fa95452617669746f2e7275",
-      "link": "tg://proxy?server=clover.sorrelbay.xyz&port=443&secret=ee4de8688eb87423566f7282cf0fa95452617669746f2e7275",
-      "ping_ms": 330.4,
-      "fake_tls": true,
-      "source": "gh:proxies.json",
-      "last_checked": "2026-12-15T09:45:42.645451+00:00"
-    },
-    {
-      "host": "tg3.rebirthconnect.com",
-      "port": 443,
-      "secret": "eefa363bb56fadd55d91a88924745ae54e7467332e72656269727468636f6e6e6563742e636f6d",
-      "link": "tg://proxy?server=tg3.rebirthconnect.com&port=443&secret=eefa363bb56fadd55d91a88924745ae54e7467332e72656269727468636f6e6e6563742e636f6d",
-      "ping_ms": 332.1,
-      "fake_tls": true,
-      "source": "gh:proxies.json",
-      "last_checked": "2026-12-15T09:45:42.647097+00:00"
-    },
-    {
-      "host": "mt11.telehelp.one",
-      "port": 443,
-      "secret": "ee56942a3c0d461a249cb84099d3d73c716d7431312e74656c6568656c702e6f6e65",
-      "link": "tg://proxy?server=mt11.telehelp.one&port=443&secret=ee56942a3c0d461a249cb84099d3d73c716d7431312e74656c6568656c702e6f6e65",
-      "ping_ms": 332.8,
-      "fake_tls": true,
-      "source": "gh:proxies.json",
-      "last_checked": "2026-12-15T09:45:42.821407+00:00"
     },
     {
       "host": "waw.telehelp.one",
@@ -990,14 +1310,44 @@
       "last_checked": "2026-12-15T09:45:42.649943+00:00"
     },
     {
-      "host": "sierralunar.heronglade.space",
+      "host": "maple.heronglade.space",
       "port": 8443,
-      "secret": "ee0b9d1429d658f24858b7e21f0f7a6871786170692e6f7a6f6e2e7275",
-      "link": "tg://proxy?server=sierralunar.heronglade.space&port=8443&secret=ee0b9d1429d658f24858b7e21f0f7a6871786170692e6f7a6f6e2e7275",
-      "ping_ms": 339.6,
+      "secret": "ee0b9d1429d658f24858b7e21f0f7a6871706574726f766963682e7275",
+      "link": "tg://proxy?server=maple.heronglade.space&port=8443&secret=ee0b9d1429d658f24858b7e21f0f7a6871706574726f766963682e7275",
+      "ping_ms": 336.3,
       "fake_tls": true,
       "source": "gh:proxies.json",
-      "last_checked": "2026-12-15T09:45:42.794058+00:00"
+      "last_checked": "2026-12-16T05:42:45.521336+00:00"
+    },
+    {
+      "host": "forestpine.heronglade.space",
+      "port": 8443,
+      "secret": "ee4b3ecc7b48923619850027d5ea669824706574726f766963682e7275",
+      "link": "tg://proxy?server=forestpine.heronglade.space&port=8443&secret=ee4b3ecc7b48923619850027d5ea669824706574726f766963682e7275",
+      "ping_ms": 338.8,
+      "fake_tls": true,
+      "source": "gh:proxies.json",
+      "last_checked": "2026-12-16T05:42:45.523820+00:00"
+    },
+    {
+      "host": "forestheron.baysolar.click",
+      "port": 443,
+      "secret": "ee1b23e2b8b77686e9178974a63cef7b78666f726573746865726f6e2e626179736f6c61722e636c69636b",
+      "link": "tg://proxy?server=forestheron.baysolar.click&port=443&secret=ee1b23e2b8b77686e9178974a63cef7b78666f726573746865726f6e2e626179736f6c61722e636c69636b",
+      "ping_ms": 339.1,
+      "fake_tls": true,
+      "source": "gh:proxies.json",
+      "last_checked": "2026-12-16T05:42:45.524096+00:00"
+    },
+    {
+      "host": "oasissilk.ashwren.xyz",
+      "port": 443,
+      "secret": "ee30b31a38258841ebc8f64c7be4f6eb81786170692e6f7a6f6e2e7275",
+      "link": "tg://proxy?server=oasissilk.ashwren.xyz&port=443&secret=ee30b31a38258841ebc8f64c7be4f6eb81786170692e6f7a6f6e2e7275",
+      "ping_ms": 341.7,
+      "fake_tls": true,
+      "source": "gh:proxies.json",
+      "last_checked": "2026-12-16T05:42:45.526778+00:00"
     },
     {
       "host": "lotusfinch.sorrelbay.xyz",
@@ -1008,16 +1358,6 @@
       "fake_tls": true,
       "source": "gh:proxies.json",
       "last_checked": "2026-12-15T09:45:43.560046+00:00"
-    },
-    {
-      "host": "bambooivy.heronglade.space",
-      "port": 443,
-      "secret": "ee4b3ecc7b48923619850027d5ea669824786170692e6f7a6f6e2e7275",
-      "link": "tg://proxy?server=bambooivy.heronglade.space&port=443&secret=ee4b3ecc7b48923619850027d5ea669824786170692e6f7a6f6e2e7275",
-      "ping_ms": 343.7,
-      "fake_tls": true,
-      "source": "gh:proxies.json",
-      "last_checked": "2026-12-15T09:45:42.791707+00:00"
     },
     {
       "host": "inner.telehelp.top",
@@ -1040,16 +1380,6 @@
       "last_checked": "2026-12-15T09:45:42.976935+00:00"
     },
     {
-      "host": "cdn.turboass.live",
-      "port": 443,
-      "secret": "ee51116f4018a2b3dfc9bda286c52afe9f656467652e747572626f6173732e6c697665",
-      "link": "tg://proxy?server=cdn.turboass.live&port=443&secret=ee51116f4018a2b3dfc9bda286c52afe9f656467652e747572626f6173732e6c697665",
-      "ping_ms": 346.6,
-      "fake_tls": true,
-      "source": "gh:proxies.json",
-      "last_checked": "2026-12-15T09:45:43.904441+00:00"
-    },
-    {
       "host": "high.telehelp.top",
       "port": 443,
       "secret": "ee5b93eed4a729a5e53105623d8551dc3664726976652e676f6f676c652e636f6d",
@@ -1060,34 +1390,24 @@
       "last_checked": "2026-12-15T09:45:42.662618+00:00"
     },
     {
-      "host": "kitehorizon.heronglade.space",
-      "port": 8443,
-      "secret": "eea593bfd0b0ed916bffe6755afa2f85e8706574726f766963682e7275",
-      "link": "tg://proxy?server=kitehorizon.heronglade.space&port=8443&secret=eea593bfd0b0ed916bffe6755afa2f85e8706574726f766963682e7275",
-      "ping_ms": 348.8,
-      "fake_tls": true,
-      "source": "gh:proxies.json",
-      "last_checked": "2026-12-15T09:45:42.664052+00:00"
-    },
-    {
-      "host": "pepperember.ashwren.xyz",
+      "host": "gladewind.sorrelbay.xyz",
       "port": 443,
-      "secret": "ee2b12b38a52dd2f28634ffe2c615f7165617669746f2e7275",
-      "link": "tg://proxy?server=pepperember.ashwren.xyz&port=443&secret=ee2b12b38a52dd2f28634ffe2c615f7165617669746f2e7275",
-      "ping_ms": 349.1,
+      "secret": "ee30b31a38258841ebc8f64c7be4f6eb81706574726f766963682e7275",
+      "link": "tg://proxy?server=gladewind.sorrelbay.xyz&port=443&secret=ee30b31a38258841ebc8f64c7be4f6eb81706574726f766963682e7275",
+      "ping_ms": 349.8,
       "fake_tls": true,
       "source": "gh:proxies.json",
-      "last_checked": "2026-12-15T09:45:42.845007+00:00"
+      "last_checked": "2026-12-16T05:42:45.534848+00:00"
     },
     {
-      "host": "linenharbor.heronglade.space",
-      "port": 8443,
-      "secret": "ee251f38427f89013b28f9114a754ee704786170692e6f7a6f6e2e7275",
-      "link": "tg://proxy?server=linenharbor.heronglade.space&port=8443&secret=ee251f38427f89013b28f9114a754ee704786170692e6f7a6f6e2e7275",
-      "ping_ms": 351.2,
+      "host": "baysail.sorrelbay.xyz",
+      "port": 443,
+      "secret": "eeb7e968928916916a7bed06e219ce8126706574726f766963682e7275",
+      "link": "tg://proxy?server=baysail.sorrelbay.xyz&port=443&secret=eeb7e968928916916a7bed06e219ce8126706574726f766963682e7275",
+      "ping_ms": 352.5,
       "fake_tls": true,
       "source": "gh:proxies.json",
-      "last_checked": "2026-12-15T09:45:42.784723+00:00"
+      "last_checked": "2026-12-16T05:42:45.537515+00:00"
     },
     {
       "host": "arborlavender.heronglade.space",
@@ -1100,16 +1420,6 @@
       "last_checked": "2026-12-15T09:45:42.817992+00:00"
     },
     {
-      "host": "wolf.lite64.top",
-      "port": 443,
-      "secret": "eee418f291b6279b0f441469b2d05e5a7e6c69746536342e73697465",
-      "link": "tg://proxy?server=wolf.lite64.top&port=443&secret=eee418f291b6279b0f441469b2d05e5a7e6c69746536342e73697465",
-      "ping_ms": 363.6,
-      "fake_tls": true,
-      "source": "gh:proxies.json",
-      "last_checked": "2026-12-15T09:45:43.187901+00:00"
-    },
-    {
       "host": "faster.telehelp.top",
       "port": 443,
       "secret": "ee217712adf1c965adef81ec819c4b8b2b6661737465722e74656c6568656c702e746f70",
@@ -1120,14 +1430,14 @@
       "last_checked": "2026-12-15T09:45:42.680326+00:00"
     },
     {
-      "host": "ru-download.antenna-mzt.live",
-      "port": 443,
-      "secret": "eef97c7439529552d91724a5156037228c72752d646f776e6c6f61642e616e74656e6e612d6d7a742e6c697665",
-      "link": "tg://proxy?server=ru-download.antenna-mzt.live&port=443&secret=eef97c7439529552d91724a5156037228c72752d646f776e6c6f61642e616e74656e6e612d6d7a742e6c697665",
-      "ping_ms": 370.4,
+      "host": "moss.kelpmoor.xyz",
+      "port": 8443,
+      "secret": "eed5807cd8ecfdb9637c270be7d14be62c786170692e6f7a6f6e2e7275",
+      "link": "tg://proxy?server=moss.kelpmoor.xyz&port=8443&secret=eed5807cd8ecfdb9637c270be7d14be62c786170692e6f7a6f6e2e7275",
+      "ping_ms": 366.5,
       "fake_tls": true,
       "source": "gh:proxies.json",
-      "last_checked": "2026-12-15T09:45:42.851552+00:00"
+      "last_checked": "2026-12-16T05:42:45.551616+00:00"
     },
     {
       "host": "ember.kelpmoor.xyz",
@@ -1140,24 +1450,14 @@
       "last_checked": "2026-12-15T09:45:43.216910+00:00"
     },
     {
-      "host": "horizonsolar.heronglade.space",
-      "port": 443,
-      "secret": "eeea1640a7b0b4eadad9281c30f4b42ca8786170692e6f7a6f6e2e7275",
-      "link": "tg://proxy?server=horizonsolar.heronglade.space&port=443&secret=eeea1640a7b0b4eadad9281c30f4b42ca8786170692e6f7a6f6e2e7275",
-      "ping_ms": 379.0,
+      "host": "ravenonyx.heronglade.space",
+      "port": 8443,
+      "secret": "eeb682303bbbaf9f694c76300ce2b0f0b9706574726f766963682e7275",
+      "link": "tg://proxy?server=ravenonyx.heronglade.space&port=8443&secret=eeb682303bbbaf9f694c76300ce2b0f0b9706574726f766963682e7275",
+      "ping_ms": 375.5,
       "fake_tls": true,
       "source": "gh:proxies.json",
-      "last_checked": "2026-12-15T09:45:42.824238+00:00"
-    },
-    {
-      "host": "clover.lite64.xyz",
-      "port": 443,
-      "secret": "ee0e2327b9decafd82d7ea2050f293458d6c69746536342e73697465",
-      "link": "tg://proxy?server=clover.lite64.xyz&port=443&secret=ee0e2327b9decafd82d7ea2050f293458d6c69746536342e73697465",
-      "ping_ms": 380.5,
-      "fake_tls": true,
-      "source": "gh:proxies.json",
-      "last_checked": "2026-12-15T09:45:43.898505+00:00"
+      "last_checked": "2026-12-16T05:42:45.560555+00:00"
     },
     {
       "host": "stargarden.ashwren.xyz",
@@ -1170,94 +1470,74 @@
       "last_checked": "2026-12-15T09:45:42.830580+00:00"
     },
     {
-      "host": "tideprairie.sorrelbay.xyz",
-      "port": 443,
-      "secret": "eee6d68a383edc6ed857763e33de4755756f7a6f6e2e7275",
-      "link": "tg://proxy?server=tideprairie.sorrelbay.xyz&port=443&secret=eee6d68a383edc6ed857763e33de4755756f7a6f6e2e7275",
-      "ping_ms": 383.6,
-      "fake_tls": true,
-      "source": "gh:proxies.json",
-      "last_checked": "2026-12-15T09:45:42.698757+00:00"
-    },
-    {
-      "host": "trail.ashwren.xyz",
-      "port": 443,
-      "secret": "eefd7fd1e8f728bad75c6c2cbf71854a52617669746f2e7275",
-      "link": "tg://proxy?server=trail.ashwren.xyz&port=443&secret=eefd7fd1e8f728bad75c6c2cbf71854a52617669746f2e7275",
-      "ping_ms": 383.9,
-      "fake_tls": true,
-      "source": "gh:proxies.json",
-      "last_checked": "2026-12-15T09:45:42.814027+00:00"
-    },
-    {
-      "host": "shared.ddproxy.xyz",
-      "port": 443,
-      "secret": "eedddddddddddddddddddddddddddddddd6d2e6265626f6f2e7275",
-      "link": "tg://proxy?server=shared.ddproxy.xyz&port=443&secret=eedddddddddddddddddddddddddddddddd6d2e6265626f6f2e7275",
-      "ping_ms": 386.2,
-      "fake_tls": true,
-      "source": "gh:proxies.json",
-      "last_checked": "2026-12-15T09:45:42.701263+00:00"
-    },
-    {
-      "host": "ultima.telehelp.top",
-      "port": 443,
-      "secret": "eedffa323b22e7ab155f9806c3c9629f8c756c74696d612e74656c6568656c702e746f70",
-      "link": "tg://proxy?server=ultima.telehelp.top&port=443&secret=eedffa323b22e7ab155f9806c3c9629f8c756c74696d612e74656c6568656c702e746f70",
-      "ping_ms": 390.8,
-      "fake_tls": true,
-      "source": "gh:proxies.json",
-      "last_checked": "2026-12-15T09:45:42.705931+00:00"
-    },
-    {
-      "host": "palm.kelpmoor.xyz",
+      "host": "fable.ashwren.xyz",
       "port": 8443,
-      "secret": "eeabbf933a938f8daa01aa18c13178fef970616c6d2e6b656c706d6f6f722e78797a",
-      "link": "tg://proxy?server=palm.kelpmoor.xyz&port=8443&secret=eeabbf933a938f8daa01aa18c13178fef970616c6d2e6b656c706d6f6f722e78797a",
-      "ping_ms": 393.7,
+      "secret": "ee639c86e8980a547e7797252e8649fb55786170692e6f7a6f6e2e7275",
+      "link": "tg://proxy?server=fable.ashwren.xyz&port=8443&secret=ee639c86e8980a547e7797252e8649fb55786170692e6f7a6f6e2e7275",
+      "ping_ms": 386.1,
       "fake_tls": true,
       "source": "gh:proxies.json",
-      "last_checked": "2026-12-15T09:45:43.528760+00:00"
+      "last_checked": "2026-12-16T05:42:45.571153+00:00"
     },
     {
-      "host": "mega.telehelp.top",
+      "host": "bay.heronglade.space",
       "port": 443,
-      "secret": "ee91b9952d7b49aef56171fcd38ef5068264726976652e676f6f676c652e636f6d",
-      "link": "tg://proxy?server=mega.telehelp.top&port=443&secret=ee91b9952d7b49aef56171fcd38ef5068264726976652e676f6f676c652e636f6d",
-      "ping_ms": 397.5,
+      "secret": "eea593bfd0b0ed916bffe6755afa2f85e8786170692e6f7a6f6e2e7275",
+      "link": "tg://proxy?server=bay.heronglade.space&port=443&secret=eea593bfd0b0ed916bffe6755afa2f85e8786170692e6f7a6f6e2e7275",
+      "ping_ms": 386.8,
       "fake_tls": true,
       "source": "gh:proxies.json",
-      "last_checked": "2026-12-15T09:45:42.712578+00:00"
+      "last_checked": "2026-12-16T05:42:45.571914+00:00"
     },
     {
-      "host": "velvethorizon.kelpmoor.xyz",
+      "host": "fable.brenktech.com",
       "port": 8443,
-      "secret": "ee2b12b38a52dd2f28634ffe2c615f7165706574726f766963682e7275",
-      "link": "tg://proxy?server=velvethorizon.kelpmoor.xyz&port=8443&secret=ee2b12b38a52dd2f28634ffe2c615f7165706574726f766963682e7275",
-      "ping_ms": 406.0,
+      "secret": "eeadd68ea1c8f82c30e2bedad311c4271c6661626c652e6272656e6b746563682e636f6d",
+      "link": "tg://proxy?server=fable.brenktech.com&port=8443&secret=eeadd68ea1c8f82c30e2bedad311c4271c6661626c652e6272656e6b746563682e636f6d",
+      "ping_ms": 387.9,
       "fake_tls": true,
       "source": "gh:proxies.json",
-      "last_checked": "2026-12-15T09:45:42.721129+00:00"
+      "last_checked": "2026-12-16T05:42:45.573004+00:00"
     },
     {
-      "host": "shared2.ddproxy.xyz",
-      "port": 443,
-      "secret": "eedddddddddddddddddddddddddddddddd6d2e6265626f6f2e7275",
-      "link": "tg://proxy?server=shared2.ddproxy.xyz&port=443&secret=eedddddddddddddddddddddddddddddddd6d2e6265626f6f2e7275",
-      "ping_ms": 406.1,
+      "host": "juniper.ashwren.xyz",
+      "port": 8443,
+      "secret": "eeadd68ea1c8f82c30e2bedad311c4271c706574726f766963682e7275",
+      "link": "tg://proxy?server=juniper.ashwren.xyz&port=8443&secret=eeadd68ea1c8f82c30e2bedad311c4271c706574726f766963682e7275",
+      "ping_ms": 389.3,
       "fake_tls": true,
       "source": "gh:proxies.json",
-      "last_checked": "2026-12-15T09:45:42.721170+00:00"
+      "last_checked": "2026-12-16T05:42:45.574337+00:00"
     },
     {
-      "host": "lok1atomi.pr.deampro.pw",
+      "host": "olive.heronglade.space",
       "port": 443,
-      "secret": "ee85e36b1fea9add1b2b9de8996259df0f662d70312d733031352d3934356139666164653832312d3162623736356263333438612e6c6f6b3161746f6d692e70722e6465616d70726f2e7077",
-      "link": "tg://proxy?server=lok1atomi.pr.deampro.pw&port=443&secret=ee85e36b1fea9add1b2b9de8996259df0f662d70312d733031352d3934356139666164653832312d3162623736356263333438612e6c6f6b3161746f6d692e70722e6465616d70726f2e7077",
-      "ping_ms": 411.2,
+      "secret": "eea4e91b0e8b6fd4dda0196cfbd4224f7d706574726f766963682e7275",
+      "link": "tg://proxy?server=olive.heronglade.space&port=443&secret=eea4e91b0e8b6fd4dda0196cfbd4224f7d706574726f766963682e7275",
+      "ping_ms": 398.2,
       "fake_tls": true,
       "source": "gh:proxies.json",
-      "last_checked": "2026-12-15T09:45:42.726385+00:00"
+      "last_checked": "2026-12-16T05:42:45.583269+00:00"
+    },
+    {
+      "host": "azure.heronglade.space",
+      "port": 443,
+      "secret": "ee4b3ecc7b48923619850027d5ea669824786170692e6f7a6f6e2e7275",
+      "link": "tg://proxy?server=azure.heronglade.space&port=443&secret=ee4b3ecc7b48923619850027d5ea669824786170692e6f7a6f6e2e7275",
+      "ping_ms": 408.1,
+      "fake_tls": true,
+      "source": "gh:proxies.json",
+      "last_checked": "2026-12-16T05:42:45.593197+00:00"
+    },
+    {
+      "host": "crest.heronglade.space",
+      "port": 443,
+      "secret": "eea4e91b0e8b6fd4dda0196cfbd4224f7d786170692e6f7a6f6e2e7275",
+      "link": "tg://proxy?server=crest.heronglade.space&port=443&secret=eea4e91b0e8b6fd4dda0196cfbd4224f7d786170692e6f7a6f6e2e7275",
+      "ping_ms": 410.9,
+      "fake_tls": true,
+      "source": "gh:proxies.json",
+      "last_checked": "2026-12-16T05:42:45.595984+00:00"
     },
     {
       "host": "flash.telehelp.top",
@@ -1270,14 +1550,14 @@
       "last_checked": "2026-12-15T09:45:42.727492+00:00"
     },
     {
-      "host": "fast.prxtg.top",
+      "host": "lemon.heronglade.space",
       "port": 443,
-      "secret": "ee2c6cbde6f1e8947d8495ea1de476fc0b64726976652e676f6f676c652e636f6d",
-      "link": "tg://proxy?server=fast.prxtg.top&port=443&secret=ee2c6cbde6f1e8947d8495ea1de476fc0b64726976652e676f6f676c652e636f6d",
-      "ping_ms": 416.0,
+      "secret": "ee0b9d1429d658f24858b7e21f0f7a6871786170692e6f7a6f6e2e7275",
+      "link": "tg://proxy?server=lemon.heronglade.space&port=443&secret=ee0b9d1429d658f24858b7e21f0f7a6871786170692e6f7a6f6e2e7275",
+      "ping_ms": 413.8,
       "fake_tls": true,
       "source": "gh:proxies.json",
-      "last_checked": "2026-12-15T09:45:43.267740+00:00"
+      "last_checked": "2026-12-16T05:42:45.598991+00:00"
     },
     {
       "host": "larkstar.ashwren.xyz",
@@ -1290,6 +1570,16 @@
       "last_checked": "2026-12-15T09:45:43.575454+00:00"
     },
     {
+      "host": "jasmine.heronglade.space",
+      "port": 8443,
+      "secret": "ee0b9d1429d658f24858b7e21f0f7a6871706574726f766963682e7275",
+      "link": "tg://proxy?server=jasmine.heronglade.space&port=8443&secret=ee0b9d1429d658f24858b7e21f0f7a6871706574726f766963682e7275",
+      "ping_ms": 420.1,
+      "fake_tls": true,
+      "source": "gh:proxies.json",
+      "last_checked": "2026-12-16T05:42:45.605260+00:00"
+    },
+    {
       "host": "mt15.telehelp.one",
       "port": 443,
       "secret": "ee4f83bc0350eb3a47a78878a1eaa18eab6d7431352e74656c6568656c702e6f6e65",
@@ -1298,6 +1588,16 @@
       "fake_tls": true,
       "source": "gh:proxies.json",
       "last_checked": "2026-12-15T09:45:42.735503+00:00"
+    },
+    {
+      "host": "lavender.ashwren.xyz",
+      "port": 8443,
+      "secret": "ee4de8688eb87423566f7282cf0fa954526f7a6f6e2e7275",
+      "link": "tg://proxy?server=lavender.ashwren.xyz&port=8443&secret=ee4de8688eb87423566f7282cf0fa954526f7a6f6e2e7275",
+      "ping_ms": 420.4,
+      "fake_tls": true,
+      "source": "gh:proxies.json",
+      "last_checked": "2026-12-16T05:42:45.605525+00:00"
     },
     {
       "host": "raven.ashwren.xyz",
@@ -1320,34 +1620,14 @@
       "last_checked": "2026-12-15T09:45:42.737164+00:00"
     },
     {
-      "host": "medium.telehelp.top",
+      "host": "meadowriver.heronglade.space",
       "port": 443,
-      "secret": "eeea7500a9c0f0ea17067f675842aeb1cb6d656469756d2e74656c6568656c702e746f70",
-      "link": "tg://proxy?server=medium.telehelp.top&port=443&secret=eeea7500a9c0f0ea17067f675842aeb1cb6d656469756d2e74656c6568656c702e746f70",
-      "ping_ms": 422.0,
+      "secret": "eea4e91b0e8b6fd4dda0196cfbd4224f7d786170692e6f7a6f6e2e7275",
+      "link": "tg://proxy?server=meadowriver.heronglade.space&port=443&secret=eea4e91b0e8b6fd4dda0196cfbd4224f7d786170692e6f7a6f6e2e7275",
+      "ping_ms": 422.5,
       "fake_tls": true,
       "source": "gh:proxies.json",
-      "last_checked": "2026-12-15T09:45:42.737169+00:00"
-    },
-    {
-      "host": "oceanaurora.heronglade.space",
-      "port": 443,
-      "secret": "ee0877c2baccb77b19fb8dac58c285320f6f6365616e6175726f72612e6865726f6e676c6164652e7370616365",
-      "link": "tg://proxy?server=oceanaurora.heronglade.space&port=443&secret=ee0877c2baccb77b19fb8dac58c285320f6f6365616e6175726f72612e6865726f6e676c6164652e7370616365",
-      "ping_ms": 425.2,
-      "fake_tls": true,
-      "source": "gh:proxies.json",
-      "last_checked": "2026-12-15T09:45:43.533298+00:00"
-    },
-    {
-      "host": "laurelbamboo.sorrelbay.xyz",
-      "port": 443,
-      "secret": "ee1bcb773581c1dda3ea34dea0705ac20b617669746f2e7275",
-      "link": "tg://proxy?server=laurelbamboo.sorrelbay.xyz&port=443&secret=ee1bcb773581c1dda3ea34dea0705ac20b617669746f2e7275",
-      "ping_ms": 425.7,
-      "fake_tls": true,
-      "source": "gh:proxies.json",
-      "last_checked": "2026-12-15T09:45:42.949537+00:00"
+      "last_checked": "2026-12-16T05:42:45.607625+00:00"
     },
     {
       "host": "oasisprairie.heronglade.space",
@@ -1360,34 +1640,44 @@
       "last_checked": "2026-12-15T09:45:42.748487+00:00"
     },
     {
-      "host": "secure.mtp.mom",
+      "host": "mt9.telehelp.one",
       "port": 443,
-      "secret": "ee3f8a91c2d7e04b6a9f12c5e8370bd4aa786170692e6f7a6f6e2e7275",
-      "link": "tg://proxy?server=secure.mtp.mom&port=443&secret=ee3f8a91c2d7e04b6a9f12c5e8370bd4aa786170692e6f7a6f6e2e7275",
-      "ping_ms": 438.0,
+      "secret": "ee3230476429f2b2cf1b70d5e6733ffcb46d74392e74656c6568656c702e6f6e65",
+      "link": "tg://proxy?server=mt9.telehelp.one&port=443&secret=ee3230476429f2b2cf1b70d5e6733ffcb46d74392e74656c6568656c702e6f6e65",
+      "ping_ms": 439.6,
       "fake_tls": true,
       "source": "gh:proxies.json",
-      "last_checked": "2026-12-15T09:45:43.971370+00:00"
+      "last_checked": "2026-12-16T05:42:45.624810+00:00"
     },
     {
-      "host": "stonedrift.brenktech.com",
-      "port": 8443,
-      "secret": "eea0ab0c4fecabe69d1f332d42db7ebcdf73746f6e6564726966742e6272656e6b746563682e636f6d",
-      "link": "tg://proxy?server=stonedrift.brenktech.com&port=8443&secret=eea0ab0c4fecabe69d1f332d42db7ebcdf73746f6e6564726966742e6272656e6b746563682e636f6d",
-      "ping_ms": 443.3,
+      "host": "snow.heronglade.space",
+      "port": 443,
+      "secret": "eea593bfd0b0ed916bffe6755afa2f85e8786170692e6f7a6f6e2e7275",
+      "link": "tg://proxy?server=snow.heronglade.space&port=443&secret=eea593bfd0b0ed916bffe6755afa2f85e8786170692e6f7a6f6e2e7275",
+      "ping_ms": 440.2,
       "fake_tls": true,
       "source": "gh:proxies.json",
-      "last_checked": "2026-12-15T09:45:43.335814+00:00"
+      "last_checked": "2026-12-16T05:42:45.625369+00:00"
     },
     {
-      "host": "drift.sorrelbay.xyz",
-      "port": 8443,
-      "secret": "ee2b12b38a52dd2f28634ffe2c615f7165617669746f2e7275",
-      "link": "tg://proxy?server=drift.sorrelbay.xyz&port=8443&secret=ee2b12b38a52dd2f28634ffe2c615f7165617669746f2e7275",
-      "ping_ms": 445.0,
+      "host": "horizon.sorrelbay.xyz",
+      "port": 443,
+      "secret": "eef5ee6a178ac47a38df0cf8dbb619d5f462726f777365722e79616e6465782e7275",
+      "link": "tg://proxy?server=horizon.sorrelbay.xyz&port=443&secret=eef5ee6a178ac47a38df0cf8dbb619d5f462726f777365722e79616e6465782e7275",
+      "ping_ms": 440.6,
       "fake_tls": true,
       "source": "gh:proxies.json",
-      "last_checked": "2026-12-15T09:45:42.760205+00:00"
+      "last_checked": "2026-12-16T05:42:45.625736+00:00"
+    },
+    {
+      "host": "pixel.sorrelbay.xyz",
+      "port": 443,
+      "secret": "eee6d68a383edc6ed857763e33de475575706574726f766963682e7275",
+      "link": "tg://proxy?server=pixel.sorrelbay.xyz&port=443&secret=eee6d68a383edc6ed857763e33de475575706574726f766963682e7275",
+      "ping_ms": 444.8,
+      "fake_tls": true,
+      "source": "gh:proxies.json",
+      "last_checked": "2026-12-16T05:42:45.629947+00:00"
     },
     {
       "host": "ultra.telehelp.top",
@@ -1400,6 +1690,16 @@
       "last_checked": "2026-12-15T09:45:42.760437+00:00"
     },
     {
+      "host": "store.telehelp.one",
+      "port": 443,
+      "secret": "ee5ef1b37120768dd8440c2cd15a49fe9273746f72652e74656c6568656c702e6f6e65",
+      "link": "tg://proxy?server=store.telehelp.one&port=443&secret=ee5ef1b37120768dd8440c2cd15a49fe9273746f72652e74656c6568656c702e6f6e65",
+      "ping_ms": 451.8,
+      "fake_tls": true,
+      "source": "gh:proxies.json",
+      "last_checked": "2026-12-16T05:42:45.636970+00:00"
+    },
+    {
       "host": "reedviolet.heronglade.space",
       "port": 443,
       "secret": "ee5f530c249f9033b788dfb76b2cdb19f67265656476696f6c65742e6865726f6e676c6164652e7370616365",
@@ -1410,14 +1710,14 @@
       "last_checked": "2026-12-15T09:45:43.517906+00:00"
     },
     {
-      "host": "crystalsierra.velvetwindow.cc",
+      "host": "grovelark.heronglade.space",
       "port": 443,
-      "secret": "eed09fb30e9ba945e3eb272875413c8c946372797374616c7369657272612e76656c76657477696e646f772e6363",
-      "link": "tg://proxy?server=crystalsierra.velvetwindow.cc&port=443&secret=eed09fb30e9ba945e3eb272875413c8c946372797374616c7369657272612e76656c76657477696e646f772e6363",
-      "ping_ms": 458.5,
+      "secret": "eea593bfd0b0ed916bffe6755afa2f85e8786170692e6f7a6f6e2e7275",
+      "link": "tg://proxy?server=grovelark.heronglade.space&port=443&secret=eea593bfd0b0ed916bffe6755afa2f85e8786170692e6f7a6f6e2e7275",
+      "ping_ms": 456.6,
       "fake_tls": true,
       "source": "gh:proxies.json",
-      "last_checked": "2026-12-15T09:45:43.325254+00:00"
+      "last_checked": "2026-12-16T05:42:45.641761+00:00"
     },
     {
       "host": "tide.valencaroast.com",
@@ -1440,36 +1740,6 @@
       "last_checked": "2026-12-15T09:45:43.294048+00:00"
     },
     {
-      "host": "mkima.davay.click",
-      "port": 443,
-      "secret": "ee39300be14c4d54704c92416d555fa7026d6b696d612e64617661792e636c69636b",
-      "link": "tg://proxy?server=mkima.davay.click&port=443&secret=ee39300be14c4d54704c92416d555fa7026d6b696d612e64617661792e636c69636b",
-      "ping_ms": 464.2,
-      "fake_tls": true,
-      "source": "gh:proxies.json",
-      "last_checked": "2026-12-15T09:45:43.331131+00:00"
-    },
-    {
-      "host": "mt4.leeroy.uz",
-      "port": 443,
-      "secret": "eede199cd5cc7674e522ef10f4359224d36d2e6265626f6f2e7275",
-      "link": "tg://proxy?server=mt4.leeroy.uz&port=443&secret=eede199cd5cc7674e522ef10f4359224d36d2e6265626f6f2e7275",
-      "ping_ms": 466.9,
-      "fake_tls": true,
-      "source": "gh:proxies.json",
-      "last_checked": "2026-12-15T09:45:44.033706+00:00"
-    },
-    {
-      "host": "opalautumn.ashwren.xyz",
-      "port": 8443,
-      "secret": "ee35b77f4185bde986b7b7eb06888207b66f70616c617574756d6e2e6173687772656e2e78797a",
-      "link": "tg://proxy?server=opalautumn.ashwren.xyz&port=8443&secret=ee35b77f4185bde986b7b7eb06888207b66f70616c617574756d6e2e6173687772656e2e78797a",
-      "ping_ms": 468.7,
-      "fake_tls": true,
-      "source": "gh:proxies.json",
-      "last_checked": "2026-12-15T09:45:43.362620+00:00"
-    },
-    {
       "host": "clovercherry.sorrelbay.xyz",
       "port": 443,
       "secret": "ee4b23f8b79c6cf5f0edd3030c5e9acca2706574726f766963682e7275",
@@ -1480,204 +1750,14 @@
       "last_checked": "2026-12-15T09:45:43.383974+00:00"
     },
     {
-      "host": "aurora.kelpmoor.xyz",
-      "port": 8443,
-      "secret": "ee4b23f8b79c6cf5f0edd3030c5e9acca2617669746f2e7275",
-      "link": "tg://proxy?server=aurora.kelpmoor.xyz&port=8443&secret=ee4b23f8b79c6cf5f0edd3030c5e9acca2617669746f2e7275",
-      "ping_ms": 469.3,
-      "fake_tls": true,
-      "source": "gh:proxies.json",
-      "last_checked": "2026-12-15T09:45:43.349372+00:00"
-    },
-    {
-      "host": "barsik.subaru-volga.com",
+      "host": "mt7.telehelp.one",
       "port": 443,
-      "secret": "ee04daa35f7150d1d16c43f270c26831086a61726b6f2e6d79726b612e6469676974616c",
-      "link": "tg://proxy?server=barsik.subaru-volga.com&port=443&secret=ee04daa35f7150d1d16c43f270c26831086a61726b6f2e6d79726b612e6469676974616c",
-      "ping_ms": 469.9,
+      "secret": "ee9494659ec1d5747e24e880b7123e12c46d74372e74656c6568656c702e6f6e65",
+      "link": "tg://proxy?server=mt7.telehelp.one&port=443&secret=ee9494659ec1d5747e24e880b7123e12c46d74372e74656c6568656c702e6f6e65",
+      "ping_ms": 475.8,
       "fake_tls": true,
       "source": "gh:proxies.json",
-      "last_checked": "2026-12-15T09:45:43.362444+00:00"
-    },
-    {
-      "host": "silver.valencaroast.com",
-      "port": 8443,
-      "secret": "ee83ea5cdece6c69c66f88fe2e71bd0b2c73696c7665722e76616c656e6361726f6173742e636f6d",
-      "link": "tg://proxy?server=silver.valencaroast.com&port=8443&secret=ee83ea5cdece6c69c66f88fe2e71bd0b2c73696c7665722e76616c656e6361726f6173742e636f6d",
-      "ping_ms": 470.9,
-      "fake_tls": true,
-      "source": "gh:proxies.json",
-      "last_checked": "2026-12-15T09:45:43.397676+00:00"
-    },
-    {
-      "host": "tide.kelpmoor.xyz",
-      "port": 443,
-      "secret": "ee5af56d14a5e30c77bcf240e6bb6975b6706574726f766963682e7275",
-      "link": "tg://proxy?server=tide.kelpmoor.xyz&port=443&secret=ee5af56d14a5e30c77bcf240e6bb6975b6706574726f766963682e7275",
-      "ping_ms": 473.7,
-      "fake_tls": true,
-      "source": "gh:proxies.json",
-      "last_checked": "2026-12-15T09:45:43.380565+00:00"
-    },
-    {
-      "host": "static.antenna-mzt.live",
-      "port": 443,
-      "secret": "ee5a42e3752e724f2fdae9c117e7f076fe73746f72652e737465616d706f77657265642e636f6d",
-      "link": "tg://proxy?server=static.antenna-mzt.live&port=443&secret=ee5a42e3752e724f2fdae9c117e7f076fe73746f72652e737465616d706f77657265642e636f6d",
-      "ping_ms": 476.3,
-      "fake_tls": true,
-      "source": "gh:proxies.json",
-      "last_checked": "2026-12-15T09:45:43.448106+00:00"
-    },
-    {
-      "host": "petal.velvetwindow.cc",
-      "port": 443,
-      "secret": "ee8e1c710afb4e07e6d6baed0c8c2881a1706574726f766963682e7275",
-      "link": "tg://proxy?server=petal.velvetwindow.cc&port=443&secret=ee8e1c710afb4e07e6d6baed0c8c2881a1706574726f766963682e7275",
-      "ping_ms": 477.3,
-      "fake_tls": true,
-      "source": "gh:proxies.json",
-      "last_checked": "2026-12-15T09:45:43.291338+00:00"
-    },
-    {
-      "host": "birchthistle.heronglade.space",
-      "port": 443,
-      "secret": "eec1ab0b1065a44903830154f02147de25626972636874686973746c652e6865726f6e676c6164652e7370616365",
-      "link": "tg://proxy?server=birchthistle.heronglade.space&port=443&secret=eec1ab0b1065a44903830154f02147de25626972636874686973746c652e6865726f6e676c6164652e7370616365",
-      "ping_ms": 479.6,
-      "fake_tls": true,
-      "source": "gh:proxies.json",
-      "last_checked": "2026-12-15T09:45:43.512588+00:00"
-    },
-    {
-      "host": "tori.fi.endpro.tech",
-      "port": 443,
-      "secret": "eee68e265d96da13efc2ce1337910da6de746f72692e6669",
-      "link": "tg://proxy?server=tori.fi.endpro.tech&port=443&secret=eee68e265d96da13efc2ce1337910da6de746f72692e6669",
-      "ping_ms": 481.5,
-      "fake_tls": true,
-      "source": "gh:proxies.json",
-      "last_checked": "2026-12-15T09:45:43.431143+00:00"
-    },
-    {
-      "host": "lightmeadow.ashwren.xyz",
-      "port": 8443,
-      "secret": "ee19985ef4c0f2c3677c8296c771726d00786170692e6f7a6f6e2e7275",
-      "link": "tg://proxy?server=lightmeadow.ashwren.xyz&port=8443&secret=ee19985ef4c0f2c3677c8296c771726d00786170692e6f7a6f6e2e7275",
-      "ping_ms": 482.7,
-      "fake_tls": true,
-      "source": "gh:proxies.json",
-      "last_checked": "2026-12-15T09:45:43.500635+00:00"
-    },
-    {
-      "host": "moonbasil.sorrelbay.xyz",
-      "port": 443,
-      "secret": "eeabbf933a938f8daa01aa18c13178fef9706574726f766963682e7275",
-      "link": "tg://proxy?server=moonbasil.sorrelbay.xyz&port=443&secret=eeabbf933a938f8daa01aa18c13178fef9706574726f766963682e7275",
-      "ping_ms": 483.9,
-      "fake_tls": true,
-      "source": "gh:proxies.json",
-      "last_checked": "2026-12-15T09:45:43.409395+00:00"
-    },
-    {
-      "host": "oasisspark.sorrelbay.xyz",
-      "port": 443,
-      "secret": "ee19985ef4c0f2c3677c8296c771726d00617669746f2e7275",
-      "link": "tg://proxy?server=oasisspark.sorrelbay.xyz&port=443&secret=ee19985ef4c0f2c3677c8296c771726d00617669746f2e7275",
-      "ping_ms": 486.9,
-      "fake_tls": true,
-      "source": "gh:proxies.json",
-      "last_checked": "2026-12-15T09:45:43.471863+00:00"
-    },
-    {
-      "host": "foxpolar.ashwren.xyz",
-      "port": 8443,
-      "secret": "ee1b23e2b8b77686e9178974a63cef7b78666f78706f6c61722e6173687772656e2e78797a",
-      "link": "tg://proxy?server=foxpolar.ashwren.xyz&port=8443&secret=ee1b23e2b8b77686e9178974a63cef7b78666f78706f6c61722e6173687772656e2e78797a",
-      "ping_ms": 487.2,
-      "fake_tls": true,
-      "source": "gh:proxies.json",
-      "last_checked": "2026-12-15T09:45:43.406153+00:00"
-    },
-    {
-      "host": "sapphire.velvetwindow.cc",
-      "port": 8443,
-      "secret": "ee8e1c710afb4e07e6d6baed0c8c2881a1786170692e6f7a6f6e2e7275",
-      "link": "tg://proxy?server=sapphire.velvetwindow.cc&port=8443&secret=ee8e1c710afb4e07e6d6baed0c8c2881a1786170692e6f7a6f6e2e7275",
-      "ping_ms": 493.5,
-      "fake_tls": true,
-      "source": "gh:proxies.json",
-      "last_checked": "2026-12-15T09:45:43.317417+00:00"
-    },
-    {
-      "host": "olive.paperteapot.com",
-      "port": 443,
-      "secret": "eed09fb30e9ba945e3eb272875413c8c946f6c6976652e7061706572746561706f742e636f6d",
-      "link": "tg://proxy?server=olive.paperteapot.com&port=443&secret=eed09fb30e9ba945e3eb272875413c8c946f6c6976652e7061706572746561706f742e636f6d",
-      "ping_ms": 493.6,
-      "fake_tls": true,
-      "source": "gh:proxies.json",
-      "last_checked": "2026-12-15T09:45:44.006272+00:00"
-    },
-    {
-      "host": "otterglow.sorrelbay.xyz",
-      "port": 8443,
-      "secret": "ee5af56d14a5e30c77bcf240e6bb6975b6786170692e6f7a6f6e2e7275",
-      "link": "tg://proxy?server=otterglow.sorrelbay.xyz&port=8443&secret=ee5af56d14a5e30c77bcf240e6bb6975b6786170692e6f7a6f6e2e7275",
-      "ping_ms": 493.8,
-      "fake_tls": true,
-      "source": "gh:proxies.json",
-      "last_checked": "2026-12-15T09:45:43.470784+00:00"
-    },
-    {
-      "host": "autumnpolar.kelpmoor.xyz",
-      "port": 443,
-      "secret": "ee19985ef4c0f2c3677c8296c771726d006f7a6f6e2e7275",
-      "link": "tg://proxy?server=autumnpolar.kelpmoor.xyz&port=443&secret=ee19985ef4c0f2c3677c8296c771726d006f7a6f6e2e7275",
-      "ping_ms": 494.8,
-      "fake_tls": true,
-      "source": "gh:proxies.json",
-      "last_checked": "2026-12-15T09:45:43.516947+00:00"
-    },
-    {
-      "host": "plum.velvetwindow.cc",
-      "port": 443,
-      "secret": "ee8e1c710afb4e07e6d6baed0c8c2881a1706574726f766963682e7275",
-      "link": "tg://proxy?server=plum.velvetwindow.cc&port=443&secret=ee8e1c710afb4e07e6d6baed0c8c2881a1706574726f766963682e7275",
-      "ping_ms": 497.6,
-      "fake_tls": true,
-      "source": "gh:proxies.json",
-      "last_checked": "2026-12-15T09:45:43.291733+00:00"
-    },
-    {
-      "host": "w2a.silkgalaxy.click",
-      "port": 8443,
-      "secret": "ee40f777d1f3aefb14e1af4f7b464571467732612e73696c6b67616c6178792e636c69636b",
-      "link": "tg://proxy?server=w2a.silkgalaxy.click&port=8443&secret=ee40f777d1f3aefb14e1af4f7b464571467732612e73696c6b67616c6178792e636c69636b",
-      "ping_ms": 502.9,
-      "fake_tls": true,
-      "source": "gh:proxies.json",
-      "last_checked": "2026-12-15T09:45:43.497362+00:00"
-    },
-    {
-      "host": "petal.sorrelbay.xyz",
-      "port": 8443,
-      "secret": "ee16c9da495be8fdc1a3b862cca8acd887706574726f766963682e7275",
-      "link": "tg://proxy?server=petal.sorrelbay.xyz&port=8443&secret=ee16c9da495be8fdc1a3b862cca8acd887706574726f766963682e7275",
-      "ping_ms": 504.9,
-      "fake_tls": true,
-      "source": "gh:proxies.json",
-      "last_checked": "2026-12-15T09:45:43.566460+00:00"
-    },
-    {
-      "host": "4x4.subaru-volga.com",
-      "port": 443,
-      "secret": "ee54701e1686de96a44721501a7bee9e4c6c796e657474652e6d79726b612e6469676974616c",
-      "link": "tg://proxy?server=4x4.subaru-volga.com&port=443&secret=ee54701e1686de96a44721501a7bee9e4c6c796e657474652e6d79726b612e6469676974616c",
-      "ping_ms": 505.0,
-      "fake_tls": true,
-      "source": "gh:proxies.json",
-      "last_checked": "2026-12-15T09:45:43.450498+00:00"
+      "last_checked": "2026-12-16T05:42:45.660985+00:00"
     },
     {
       "host": "ivoryharbor.ashwren.xyz",
@@ -1700,16 +1780,6 @@
       "last_checked": "2026-12-15T09:45:42.829747+00:00"
     },
     {
-      "host": "edge.turboass.live",
-      "port": 443,
-      "secret": "ee51116f4018a2b3dfc9bda286c52afe9f656467652e747572626f6173732e6c697665",
-      "link": "tg://proxy?server=edge.turboass.live&port=443&secret=ee51116f4018a2b3dfc9bda286c52afe9f656467652e747572626f6173732e6c697665",
-      "ping_ms": 516.0,
-      "fake_tls": true,
-      "source": "gh:proxies.json",
-      "last_checked": "2026-12-15T09:45:44.091509+00:00"
-    },
-    {
       "host": "over.telehelp.top",
       "port": 443,
       "secret": "ee878e7aac944cd93088afc502214a1f7b6f7665722e74656c6568656c702e746f70",
@@ -1730,126 +1800,6 @@
       "last_checked": "2026-12-15T09:45:42.844524+00:00"
     },
     {
-      "host": "serv2.link-in.cc",
-      "port": 443,
-      "secret": "ee8002d8c7a7f8779817c00ca932e1a3a4636c6f75642e63646e2e79616e6465782e636f6d",
-      "link": "tg://proxy?server=serv2.link-in.cc&port=443&secret=ee8002d8c7a7f8779817c00ca932e1a3a4636c6f75642e63646e2e79616e6465782e636f6d",
-      "ping_ms": 542.9,
-      "fake_tls": true,
-      "source": "gh:proxies.json",
-      "last_checked": "2026-12-15T09:45:44.115605+00:00"
-    },
-    {
-      "host": "aaa.pikov.online",
-      "port": 443,
-      "secret": "eef5e5f9cdd1221f3e3664ab39ee24a8186161612e70696b6f762e6f6e6c696e65",
-      "link": "tg://proxy?server=aaa.pikov.online&port=443&secret=eef5e5f9cdd1221f3e3664ab39ee24a8186161612e70696b6f762e6f6e6c696e65",
-      "ping_ms": 545.0,
-      "fake_tls": true,
-      "source": "gh:proxies.json",
-      "last_checked": "2026-12-15T09:45:43.494570+00:00"
-    },
-    {
-      "host": "cdn.donttouchmeon.com",
-      "port": 2053,
-      "secret": "ee73e27ec7015b3362e0912f9fdf25db4463646e2e646f6e74746f7563686d656f6e2e636f6d",
-      "link": "tg://proxy?server=cdn.donttouchmeon.com&port=2053&secret=ee73e27ec7015b3362e0912f9fdf25db4463646e2e646f6e74746f7563686d656f6e2e636f6d",
-      "ping_ms": 547.4,
-      "fake_tls": true,
-      "source": "gh:proxies.json",
-      "last_checked": "2026-12-15T09:45:43.441308+00:00"
-    },
-    {
-      "host": "pub.ultra-fast.cc",
-      "port": 443,
-      "secret": "eee7995b4c3c0973002082a77098bed4177075622e756c7472612d666173742e6363",
-      "link": "tg://proxy?server=pub.ultra-fast.cc&port=443&secret=eee7995b4c3c0973002082a77098bed4177075622e756c7472612d666173742e6363",
-      "ping_ms": 551.1,
-      "fake_tls": true,
-      "source": "gh:proxies.json",
-      "last_checked": "2026-12-15T09:45:44.133574+00:00"
-    },
-    {
-      "host": "shared1.ddproxy.xyz",
-      "port": 443,
-      "secret": "eedddddddddddddddddddddddddddddddd6d2e6265626f6f2e7275",
-      "link": "tg://proxy?server=shared1.ddproxy.xyz&port=443&secret=eedddddddddddddddddddddddddddddddd6d2e6265626f6f2e7275",
-      "ping_ms": 568.1,
-      "fake_tls": true,
-      "source": "gh:proxies.json",
-      "last_checked": "2026-12-15T09:45:44.208262+00:00"
-    },
-    {
-      "host": "rf1.data-edge.fyi",
-      "port": 443,
-      "secret": "ee4b8b183c13a3c4b63ddf54838b7e52527275747562652e7275",
-      "link": "tg://proxy?server=rf1.data-edge.fyi&port=443&secret=ee4b8b183c13a3c4b63ddf54838b7e52527275747562652e7275",
-      "ping_ms": 571.8,
-      "fake_tls": true,
-      "source": "gh:proxies.json",
-      "last_checked": "2026-12-15T09:45:44.072433+00:00"
-    },
-    {
-      "host": "tg.danvork.su",
-      "port": 443,
-      "secret": "ee91c2a0aabb2de7154e28b743607b92b074672e64616e766f726b2e7375",
-      "link": "tg://proxy?server=tg.danvork.su&port=443&secret=ee91c2a0aabb2de7154e28b743607b92b074672e64616e766f726b2e7375",
-      "ping_ms": 599.2,
-      "fake_tls": true,
-      "source": "gh:proxies.json",
-      "last_checked": "2026-12-15T09:45:44.165650+00:00"
-    },
-    {
-      "host": "pub.ultra-fast.cc",
-      "port": 443,
-      "secret": "eea456599a8256257da4f567917457aadf7075622e756c7472612d666173742e6363",
-      "link": "tg://proxy?server=pub.ultra-fast.cc&port=443&secret=eea456599a8256257da4f567917457aadf7075622e756c7472612d666173742e6363",
-      "ping_ms": 634.4,
-      "fake_tls": true,
-      "source": "gh:proxies.json",
-      "last_checked": "2026-12-15T09:45:43.575481+00:00"
-    },
-    {
-      "host": "rabotaetwork.lol",
-      "port": 443,
-      "secret": "ee47de80df1bc0d9445e351affb498dc6a7261626f74616574776f726b2e6c6f6c",
-      "link": "tg://proxy?server=rabotaetwork.lol&port=443&secret=ee47de80df1bc0d9445e351affb498dc6a7261626f74616574776f726b2e6c6f6c",
-      "ping_ms": 635.3,
-      "fake_tls": true,
-      "source": "gh:proxies.json",
-      "last_checked": "2026-12-15T09:45:44.212558+00:00"
-    },
-    {
-      "host": "sedge.paperteapot.com",
-      "port": 443,
-      "secret": "ee8e1c710afb4e07e6d6baed0c8c2881a1706574726f766963682e7275",
-      "link": "tg://proxy?server=sedge.paperteapot.com&port=443&secret=ee8e1c710afb4e07e6d6baed0c8c2881a1706574726f766963682e7275",
-      "ping_ms": 643.2,
-      "fake_tls": true,
-      "source": "gh:proxies.json",
-      "last_checked": "2026-12-15T09:45:43.487791+00:00"
-    },
-    {
-      "host": "nectar.paperteapot.com",
-      "port": 443,
-      "secret": "eed09fb30e9ba945e3eb272875413c8c946e65637461722e7061706572746561706f742e636f6d",
-      "link": "tg://proxy?server=nectar.paperteapot.com&port=443&secret=eed09fb30e9ba945e3eb272875413c8c946e65637461722e7061706572746561706f742e636f6d",
-      "ping_ms": 646.7,
-      "fake_tls": true,
-      "source": "gh:proxies.json",
-      "last_checked": "2026-12-15T09:45:43.310832+00:00"
-    },
-    {
-      "host": "www.zone51.online",
-      "port": 443,
-      "secret": "eefaf243dd3c6f6d19c3d1feb60c85b0237777772e7a6f6e6535312e6f6e6c696e65",
-      "link": "tg://proxy?server=www.zone51.online&port=443&secret=eefaf243dd3c6f6d19c3d1feb60c85b0237777772e7a6f6e6535312e6f6e6c696e65",
-      "ping_ms": 665.3,
-      "fake_tls": true,
-      "source": "gh:proxies.json",
-      "last_checked": "2026-12-15T09:45:44.136087+00:00"
-    },
-    {
       "host": "ginger.velvetwindow.cc",
       "port": 443,
       "secret": "ee8e1c710afb4e07e6d6baed0c8c2881a1786170692e6f7a6f6e2e7275",
@@ -1860,84 +1810,44 @@
       "last_checked": "2026-12-15T09:45:43.542893+00:00"
     },
     {
-      "host": "www.tgda.best",
+      "host": "bamboo.heronglade.space",
       "port": 443,
-      "secret": "ee03744a1a378ea98bbaa8d388b30332727777772e746764612e62657374",
-      "link": "tg://proxy?server=www.tgda.best&port=443&secret=ee03744a1a378ea98bbaa8d388b30332727777772e746764612e62657374",
-      "ping_ms": 738.2,
+      "secret": "eeea1640a7b0b4eadad9281c30f4b42ca8706574726f766963682e7275",
+      "link": "tg://proxy?server=bamboo.heronglade.space&port=443&secret=eeea1640a7b0b4eadad9281c30f4b42ca8706574726f766963682e7275",
+      "ping_ms": 1229.2,
       "fake_tls": true,
       "source": "gh:proxies.json",
-      "last_checked": "2026-12-15T09:45:44.313721+00:00"
+      "last_checked": "2026-12-16T05:42:47.062639+00:00"
     },
     {
-      "host": "free.flarevpn.top",
-      "port": 443,
-      "secret": "eecf2a450b5d04742848c5271703a9d401706c617932676f2e636c6f7564",
-      "link": "tg://proxy?server=free.flarevpn.top&port=443&secret=eecf2a450b5d04742848c5271703a9d401706c617932676f2e636c6f7564",
-      "ping_ms": 748.6,
+      "host": "lavender.heronglade.space",
+      "port": 8443,
+      "secret": "eeea1640a7b0b4eadad9281c30f4b42ca8786170692e6f7a6f6e2e7275",
+      "link": "tg://proxy?server=lavender.heronglade.space&port=8443&secret=eeea1640a7b0b4eadad9281c30f4b42ca8786170692e6f7a6f6e2e7275",
+      "ping_ms": 1233.8,
       "fake_tls": true,
       "source": "gh:proxies.json",
-      "last_checked": "2026-12-15T09:45:44.344786+00:00"
+      "last_checked": "2026-12-16T05:42:47.062359+00:00"
     },
     {
-      "host": "gold.flarevpn.top",
-      "port": 443,
-      "secret": "ee3dd1018840a3488d2571092614a5ca44706c617932676f2e636c6f7564",
-      "link": "tg://proxy?server=gold.flarevpn.top&port=443&secret=ee3dd1018840a3488d2571092614a5ca44706c617932676f2e636c6f7564",
-      "ping_ms": 798.6,
+      "host": "pebble.ashwren.xyz",
+      "port": 8443,
+      "secret": "eee6d68a383edc6ed857763e33de4755756f7a6f6e2e7275",
+      "link": "tg://proxy?server=pebble.ashwren.xyz&port=8443&secret=eee6d68a383edc6ed857763e33de4755756f7a6f6e2e7275",
+      "ping_ms": 1241.0,
       "fake_tls": true,
       "source": "gh:proxies.json",
-      "last_checked": "2026-12-15T09:45:44.397301+00:00"
+      "last_checked": "2026-12-16T05:42:46.865865+00:00"
     },
     {
-      "host": "www.zone51.website",
+      "host": "cobalt.ashwren.xyz",
       "port": 443,
-      "secret": "ee3c3e7fd2980e2b3c5d8ffaf8bf4caffa7777772e7a6f6e6535312e77656273697465",
-      "link": "tg://proxy?server=www.zone51.website&port=443&secret=ee3c3e7fd2980e2b3c5d8ffaf8bf4caffa7777772e7a6f6e6535312e77656273697465",
-      "ping_ms": 872.2,
+      "secret": "eef5ee6a178ac47a38df0cf8dbb619d5f462726f777365722e79616e6465782e7275",
+      "link": "tg://proxy?server=cobalt.ashwren.xyz&port=443&secret=eef5ee6a178ac47a38df0cf8dbb619d5f462726f777365722e79616e6465782e7275",
+      "ping_ms": 1260.5,
       "fake_tls": true,
       "source": "gh:proxies.json",
-      "last_checked": "2026-12-15T09:45:44.489556+00:00"
-    },
-    {
-      "host": "n25dfae.lumenpost.top",
-      "port": 443,
-      "secret": "ee64d43c980c08b82856137ac74cb331fb6d2e6c756d656e706f73742e746f70",
-      "link": "tg://proxy?server=n25dfae.lumenpost.top&port=443&secret=ee64d43c980c08b82856137ac74cb331fb6d2e6c756d656e706f73742e746f70",
-      "ping_ms": 919.1,
-      "fake_tls": true,
-      "source": "gh:proxies.json",
-      "last_checked": "2026-12-15T09:45:44.553491+00:00"
-    },
-    {
-      "host": "n872988.lumenpost.top",
-      "port": 443,
-      "secret": "ee64d43c980c08b82856137ac74cb331fb6d2e6c756d656e706f73742e746f70",
-      "link": "tg://proxy?server=n872988.lumenpost.top&port=443&secret=ee64d43c980c08b82856137ac74cb331fb6d2e6c756d656e706f73742e746f70",
-      "ping_ms": 927.9,
-      "fake_tls": true,
-      "source": "gh:proxies.json",
-      "last_checked": "2026-12-15T09:45:44.556178+00:00"
-    },
-    {
-      "host": "n2072c0.lumenpost.top",
-      "port": 443,
-      "secret": "ee64d43c980c08b82856137ac74cb331fb6d2e6c756d656e706f73742e746f70",
-      "link": "tg://proxy?server=n2072c0.lumenpost.top&port=443&secret=ee64d43c980c08b82856137ac74cb331fb6d2e6c756d656e706f73742e746f70",
-      "ping_ms": 951.0,
-      "fake_tls": true,
-      "source": "gh:proxies.json",
-      "last_checked": "2026-12-15T09:45:44.576905+00:00"
-    },
-    {
-      "host": "fast.telehelp.top",
-      "port": 443,
-      "secret": "eea767a7821af88983492880c0752e434264726976652e676f6f676c652e636f6d",
-      "link": "tg://proxy?server=fast.telehelp.top&port=443&secret=eea767a7821af88983492880c0752e434264726976652e676f6f676c652e636f6d",
-      "ping_ms": 1249.8,
-      "fake_tls": true,
-      "source": "gh:proxies.json",
-      "last_checked": "2026-12-15T09:45:44.612317+00:00"
+      "last_checked": "2026-12-16T05:42:46.865822+00:00"
     },
     {
       "host": "mt3.telehelp.one",
@@ -1950,34 +1860,104 @@
       "last_checked": "2026-12-15T09:45:43.983149+00:00"
     },
     {
-      "host": "iris.heronglade.space",
-      "port": 8443,
-      "secret": "ee6fadbef58a18996e50991bf44461d55f706574726f766963682e7275",
-      "link": "tg://proxy?server=iris.heronglade.space&port=8443&secret=ee6fadbef58a18996e50991bf44461d55f706574726f766963682e7275",
-      "ping_ms": 1265.4,
-      "fake_tls": true,
-      "source": "gh:proxies.json",
-      "last_checked": "2026-12-15T09:45:43.986617+00:00"
-    },
-    {
-      "host": "net88.telehelp.top",
+      "host": "apple.kelpmoor.xyz",
       "port": 443,
-      "secret": "ee64d82259209aa26cf44e9883ccbc15d964726976652e676f6f676c652e636f6d",
-      "link": "tg://proxy?server=net88.telehelp.top&port=443&secret=ee64d82259209aa26cf44e9883ccbc15d964726976652e676f6f676c652e636f6d",
-      "ping_ms": 1294.6,
+      "secret": "ee4de8688eb87423566f7282cf0fa9545262726f777365722e79616e6465782e7275",
+      "link": "tg://proxy?server=apple.kelpmoor.xyz&port=443&secret=ee4de8688eb87423566f7282cf0fa9545262726f777365722e79616e6465782e7275",
+      "ping_ms": 1277.3,
       "fake_tls": true,
       "source": "gh:proxies.json",
-      "last_checked": "2026-12-15T09:45:44.625784+00:00"
+      "last_checked": "2026-12-16T05:42:46.999190+00:00"
     },
     {
-      "host": "finch.heronglade.space",
+      "host": "robin.heronglade.space",
       "port": 8443,
-      "secret": "ee7b7ab3da1b1cf3dad8b26b452df3ba82706574726f766963682e7275",
-      "link": "tg://proxy?server=finch.heronglade.space&port=8443&secret=ee7b7ab3da1b1cf3dad8b26b452df3ba82706574726f766963682e7275",
-      "ping_ms": 1309.3,
+      "secret": "eea4e91b0e8b6fd4dda0196cfbd4224f7d786170692e6f7a6f6e2e7275",
+      "link": "tg://proxy?server=robin.heronglade.space&port=8443&secret=eea4e91b0e8b6fd4dda0196cfbd4224f7d786170692e6f7a6f6e2e7275",
+      "ping_ms": 1286.7,
       "fake_tls": true,
       "source": "gh:proxies.json",
-      "last_checked": "2026-12-15T09:45:44.046478+00:00"
+      "last_checked": "2026-12-16T05:42:46.808034+00:00"
+    },
+    {
+      "host": "apex.telehelp.top",
+      "port": 443,
+      "secret": "ee1a61b4dc45ac794038bb0bb26bcbd49d64726976652e676f6f676c652e636f6d",
+      "link": "tg://proxy?server=apex.telehelp.top&port=443&secret=ee1a61b4dc45ac794038bb0bb26bcbd49d64726976652e676f6f676c652e636f6d",
+      "ping_ms": 1288.2,
+      "fake_tls": true,
+      "source": "gh:proxies.json",
+      "last_checked": "2026-12-16T05:42:47.060500+00:00"
+    },
+    {
+      "host": "cherrylark.heronglade.space",
+      "port": 443,
+      "secret": "eeb682303bbbaf9f694c76300ce2b0f0b9786170692e6f7a6f6e2e7275",
+      "link": "tg://proxy?server=cherrylark.heronglade.space&port=443&secret=eeb682303bbbaf9f694c76300ce2b0f0b9786170692e6f7a6f6e2e7275",
+      "ping_ms": 1289.4,
+      "fake_tls": true,
+      "source": "gh:proxies.json",
+      "last_checked": "2026-12-16T05:42:46.742802+00:00"
+    },
+    {
+      "host": "sync.telehelp.one",
+      "port": 443,
+      "secret": "eee61d21501b95aef43d051221cfcb8da173796e632e74656c6568656c702e6f6e65",
+      "link": "tg://proxy?server=sync.telehelp.one&port=443&secret=eee61d21501b95aef43d051221cfcb8da173796e632e74656c6568656c702e6f6e65",
+      "ping_ms": 1290.6,
+      "fake_tls": true,
+      "source": "gh:proxies.json",
+      "last_checked": "2026-12-16T05:42:46.932444+00:00"
+    },
+    {
+      "host": "dock.telehelp.one",
+      "port": 443,
+      "secret": "ee6b3cc9d24d154f595fd2e72d93239075646f636b2e74656c6568656c702e6f6e65",
+      "link": "tg://proxy?server=dock.telehelp.one&port=443&secret=ee6b3cc9d24d154f595fd2e72d93239075646f636b2e74656c6568656c702e6f6e65",
+      "ping_ms": 1295.1,
+      "fake_tls": true,
+      "source": "gh:proxies.json",
+      "last_checked": "2026-12-16T05:42:46.932118+00:00"
+    },
+    {
+      "host": "star.telehelp.top",
+      "port": 443,
+      "secret": "eef42ca8b3d178e709b76b2be95c542f6864726976652e676f6f676c652e636f6d",
+      "link": "tg://proxy?server=star.telehelp.top&port=443&secret=eef42ca8b3d178e709b76b2be95c542f6864726976652e676f6f676c652e636f6d",
+      "ping_ms": 1295.2,
+      "fake_tls": true,
+      "source": "gh:proxies.json",
+      "last_checked": "2026-12-16T05:42:46.867157+00:00"
+    },
+    {
+      "host": "otterheron.ashwren.xyz",
+      "port": 443,
+      "secret": "eeb7e968928916916a7bed06e219ce8126617669746f2e7275",
+      "link": "tg://proxy?server=otterheron.ashwren.xyz&port=443&secret=eeb7e968928916916a7bed06e219ce8126617669746f2e7275",
+      "ping_ms": 1299.5,
+      "fake_tls": true,
+      "source": "gh:proxies.json",
+      "last_checked": "2026-12-16T05:42:46.806047+00:00"
+    },
+    {
+      "host": "onyxcotton.ashwren.xyz",
+      "port": 443,
+      "secret": "ee06300ec097115ce916c4bb9a148a395562726f777365722e79616e6465782e7275",
+      "link": "tg://proxy?server=onyxcotton.ashwren.xyz&port=443&secret=ee06300ec097115ce916c4bb9a148a395562726f777365722e79616e6465782e7275",
+      "ping_ms": 1301.6,
+      "fake_tls": true,
+      "source": "gh:proxies.json",
+      "last_checked": "2026-12-16T05:42:47.064271+00:00"
+    },
+    {
+      "host": "amber.ashwren.xyz",
+      "port": 8443,
+      "secret": "eea82a786ec952abcb4fe6929c6263cce3617669746f2e7275",
+      "link": "tg://proxy?server=amber.ashwren.xyz&port=8443&secret=eea82a786ec952abcb4fe6929c6263cce3617669746f2e7275",
+      "ping_ms": 1304.4,
+      "fake_tls": true,
+      "source": "gh:proxies.json",
+      "last_checked": "2026-12-16T05:42:46.929800+00:00"
     },
     {
       "host": "ultraproxy.shop",
@@ -1990,44 +1970,14 @@
       "last_checked": "2026-12-15T09:45:43.634366+00:00"
     },
     {
-      "host": "exp.telehelp.top",
+      "host": "grid.telehelp.one",
       "port": 443,
-      "secret": "eeaa589eb4d6d7e46b02a8d72d3a0db10764726976652e676f6f676c652e636f6d",
-      "link": "tg://proxy?server=exp.telehelp.top&port=443&secret=eeaa589eb4d6d7e46b02a8d72d3a0db10764726976652e676f6f676c652e636f6d",
-      "ping_ms": 1322.4,
+      "secret": "ee258864f631fe76ce61affbd66d08ca25677269642e74656c6568656c702e6f6e65",
+      "link": "tg://proxy?server=grid.telehelp.one&port=443&secret=ee258864f631fe76ce61affbd66d08ca25677269642e74656c6568656c702e6f6e65",
+      "ping_ms": 1466.5,
       "fake_tls": true,
       "source": "gh:proxies.json",
-      "last_checked": "2026-12-15T09:45:44.058755+00:00"
-    },
-    {
-      "host": "galaxycosmos.kelpmoor.xyz",
-      "port": 8443,
-      "secret": "ee639c86e8980a547e7797252e8649fb55617669746f2e7275",
-      "link": "tg://proxy?server=galaxycosmos.kelpmoor.xyz&port=8443&secret=ee639c86e8980a547e7797252e8649fb55617669746f2e7275",
-      "ping_ms": 1483.2,
-      "fake_tls": true,
-      "source": "gh:proxies.json",
-      "last_checked": "2026-12-15T09:45:44.424314+00:00"
-    },
-    {
-      "host": "star.valencaroast.com",
-      "port": 8443,
-      "secret": "ee83ea5cdece6c69c66f88fe2e71bd0b2c737461722e76616c656e6361726f6173742e636f6d",
-      "link": "tg://proxy?server=star.valencaroast.com&port=8443&secret=ee83ea5cdece6c69c66f88fe2e71bd0b2c737461722e76616c656e6361726f6173742e636f6d",
-      "ping_ms": 1483.3,
-      "fake_tls": true,
-      "source": "gh:proxies.json",
-      "last_checked": "2026-12-15T09:45:44.437559+00:00"
-    },
-    {
-      "host": "flint.ashwren.xyz",
-      "port": 443,
-      "secret": "eee2c5518fbe2912afd486461741874a5462726f777365722e79616e6465782e7275",
-      "link": "tg://proxy?server=flint.ashwren.xyz&port=443&secret=eee2c5518fbe2912afd486461741874a5462726f777365722e79616e6465782e7275",
-      "ping_ms": 1494.7,
-      "fake_tls": true,
-      "source": "gh:proxies.json",
-      "last_checked": "2026-12-15T09:45:44.427320+00:00"
+      "last_checked": "2026-12-16T05:42:47.188087+00:00"
     },
     {
       "host": "driftorbit.silkgalaxy.click",
@@ -2040,24 +1990,64 @@
       "last_checked": "2026-12-15T09:45:44.556175+00:00"
     },
     {
-      "host": "otter.ashwren.xyz",
-      "port": 443,
-      "secret": "eea82a786ec952abcb4fe6929c6263cce36f7a6f6e2e7275",
-      "link": "tg://proxy?server=otter.ashwren.xyz&port=443&secret=eea82a786ec952abcb4fe6929c6263cce36f7a6f6e2e7275",
-      "ping_ms": 1562.2,
+      "host": "reedcomet.heronglade.space",
+      "port": 8443,
+      "secret": "ee7b7ab3da1b1cf3dad8b26b452df3ba82706574726f766963682e7275",
+      "link": "tg://proxy?server=reedcomet.heronglade.space&port=8443&secret=ee7b7ab3da1b1cf3dad8b26b452df3ba82706574726f766963682e7275",
+      "ping_ms": 2225.8,
       "fake_tls": true,
       "source": "gh:proxies.json",
-      "last_checked": "2026-12-15T09:45:44.550247+00:00"
+      "last_checked": "2026-12-16T05:42:48.084873+00:00"
     },
     {
-      "host": "mt13.telehelp.one",
-      "port": 443,
-      "secret": "ee9799beab7d91add246dcaeb27dd698f26d7431332e74656c6568656c702e6f6e65",
-      "link": "tg://proxy?server=mt13.telehelp.one&port=443&secret=ee9799beab7d91add246dcaeb27dd698f26d7431332e74656c6568656c702e6f6e65",
-      "ping_ms": 2303.6,
+      "host": "fable.heronglade.space",
+      "port": 8443,
+      "secret": "eea593bfd0b0ed916bffe6755afa2f85e8786170692e6f7a6f6e2e7275",
+      "link": "tg://proxy?server=fable.heronglade.space&port=8443&secret=eea593bfd0b0ed916bffe6755afa2f85e8786170692e6f7a6f6e2e7275",
+      "ping_ms": 2245.1,
       "fake_tls": true,
       "source": "gh:proxies.json",
-      "last_checked": "2026-12-15T09:45:45.125053+00:00"
+      "last_checked": "2026-12-16T05:42:48.086450+00:00"
+    },
+    {
+      "host": "rubysage.heronglade.space",
+      "port": 8443,
+      "secret": "eeea1640a7b0b4eadad9281c30f4b42ca8786170692e6f7a6f6e2e7275",
+      "link": "tg://proxy?server=rubysage.heronglade.space&port=8443&secret=eeea1640a7b0b4eadad9281c30f4b42ca8786170692e6f7a6f6e2e7275",
+      "ping_ms": 2288.1,
+      "fake_tls": true,
+      "source": "gh:proxies.json",
+      "last_checked": "2026-12-16T05:42:47.957200+00:00"
+    },
+    {
+      "host": "dunequill.ashwren.xyz",
+      "port": 443,
+      "secret": "eefd7fd1e8f728bad75c6c2cbf71854a52617669746f2e7275",
+      "link": "tg://proxy?server=dunequill.ashwren.xyz&port=443&secret=eefd7fd1e8f728bad75c6c2cbf71854a52617669746f2e7275",
+      "ping_ms": 2295.6,
+      "fake_tls": true,
+      "source": "gh:proxies.json",
+      "last_checked": "2026-12-16T05:42:47.958503+00:00"
+    },
+    {
+      "host": "lumen.heronglade.space",
+      "port": 8443,
+      "secret": "eeb682303bbbaf9f694c76300ce2b0f0b9786170692e6f7a6f6e2e7275",
+      "link": "tg://proxy?server=lumen.heronglade.space&port=8443&secret=eeb682303bbbaf9f694c76300ce2b0f0b9786170692e6f7a6f6e2e7275",
+      "ping_ms": 2297.7,
+      "fake_tls": true,
+      "source": "gh:proxies.json",
+      "last_checked": "2026-12-16T05:42:47.893755+00:00"
+    },
+    {
+      "host": "flintsky.heronglade.space",
+      "port": 8443,
+      "secret": "ee7b7ab3da1b1cf3dad8b26b452df3ba82706574726f766963682e7275",
+      "link": "tg://proxy?server=flintsky.heronglade.space&port=8443&secret=ee7b7ab3da1b1cf3dad8b26b452df3ba82706574726f766963682e7275",
+      "ping_ms": 2306.2,
+      "fake_tls": true,
+      "source": "gh:proxies.json",
+      "last_checked": "2026-12-16T05:42:48.023023+00:00"
     },
     {
       "host": "frostember.ashwren.xyz",
@@ -2070,6 +2060,26 @@
       "last_checked": "2026-12-15T09:45:45.124353+00:00"
     },
     {
+      "host": "delta.heronglade.space",
+      "port": 8443,
+      "secret": "ee251f38427f89013b28f9114a754ee704706574726f766963682e7275",
+      "link": "tg://proxy?server=delta.heronglade.space&port=8443&secret=ee251f38427f89013b28f9114a754ee704706574726f766963682e7275",
+      "ping_ms": 2311.5,
+      "fake_tls": true,
+      "source": "gh:proxies.json",
+      "last_checked": "2026-12-16T05:42:48.020433+00:00"
+    },
+    {
+      "host": "basil.kelpmoor.xyz",
+      "port": 8443,
+      "secret": "eeca539d6c7694dcc6e2550286024a9617617669746f2e7275",
+      "link": "tg://proxy?server=basil.kelpmoor.xyz&port=8443&secret=eeca539d6c7694dcc6e2550286024a9617617669746f2e7275",
+      "ping_ms": 2327.0,
+      "fake_tls": true,
+      "source": "gh:proxies.json",
+      "last_checked": "2026-12-16T05:42:47.957028+00:00"
+    },
+    {
       "host": "jasminesky.ashwren.xyz",
       "port": 8443,
       "secret": "eed5161be1ae90c584bb84ebd70115a9de62726f777365722e79616e6465782e7275",
@@ -2080,16 +2090,6 @@
       "last_checked": "2026-12-15T09:45:45.645143+00:00"
     },
     {
-      "host": "rubygalaxy.kelpmoor.xyz",
-      "port": 443,
-      "secret": "ee2a72fc96a918d760d68fa48783cb17fe7275627967616c6178792e6b656c706d6f6f722e78797a",
-      "link": "tg://proxy?server=rubygalaxy.kelpmoor.xyz&port=443&secret=ee2a72fc96a918d760d68fa48783cb17fe7275627967616c6178792e6b656c706d6f6f722e78797a",
-      "ping_ms": 2351.4,
-      "fake_tls": true,
-      "source": "gh:proxies.json",
-      "last_checked": "2026-12-15T09:45:45.643206+00:00"
-    },
-    {
       "host": "willow.ashwren.xyz",
       "port": 8443,
       "secret": "eef5ee6a178ac47a38df0cf8dbb619d5f4786170692e6f7a6f6e2e7275",
@@ -2098,6 +2098,36 @@
       "fake_tls": true,
       "source": "gh:proxies.json",
       "last_checked": "2026-12-15T09:45:45.637650+00:00"
+    },
+    {
+      "host": "w2b.silkgalaxy.click",
+      "port": 8443,
+      "secret": "ee1b0e11d791f52fef78f72775ca3c250b7732622e73696c6b67616c6178792e636c69636b",
+      "link": "tg://proxy?server=w2b.silkgalaxy.click&port=8443&secret=ee1b0e11d791f52fef78f72775ca3c250b7732622e73696c6b67616c6178792e636c69636b",
+      "ping_ms": 3276.6,
+      "fake_tls": true,
+      "source": "gh:proxies.json",
+      "last_checked": "2026-12-16T05:42:49.170122+00:00"
+    },
+    {
+      "host": "pixel.telehelp.top",
+      "port": 443,
+      "secret": "ee42a45e6d9f398f51b0933ca27fb81e1764726976652e676f6f676c652e636f6d",
+      "link": "tg://proxy?server=pixel.telehelp.top&port=443&secret=ee42a45e6d9f398f51b0933ca27fb81e1764726976652e676f6f676c652e636f6d",
+      "ping_ms": 3311.5,
+      "fake_tls": true,
+      "source": "gh:proxies.json",
+      "last_checked": "2026-12-16T05:42:49.170964+00:00"
+    },
+    {
+      "host": "echosolar.ashwren.xyz",
+      "port": 8443,
+      "secret": "ee8772cf64c26d6f2da62f2d9694f86bc56f7a6f6e2e7275",
+      "link": "tg://proxy?server=echosolar.ashwren.xyz&port=8443&secret=ee8772cf64c26d6f2da62f2d9694f86bc56f7a6f6e2e7275",
+      "ping_ms": 3321.5,
+      "fake_tls": true,
+      "source": "gh:proxies.json",
+      "last_checked": "2026-12-16T05:42:49.108463+00:00"
     }
   ]
 }
