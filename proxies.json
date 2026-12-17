@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-16T23:51:34.648069+00:00",
-  "count": 209,
+  "updated_at": "2026-12-17T05:07:38.520215+00:00",
+  "count": 208,
   "stats": {
-    "fetched": 255,
-    "unique": 246,
-    "alive": 209,
+    "fetched": 254,
+    "unique": 245,
+    "alive": 208,
     "dead": 37,
-    "cache_hits": 49
+    "cache_hits": 207
   },
   "proxies": [
     {
@@ -140,16 +140,6 @@
       "last_checked": "2026-12-16T23:51:30.826373+00:00"
     },
     {
-      "host": "185.19.40.108",
-      "port": 4455,
-      "secret": "dd104462821249bd7ac519130220c25d09",
-      "link": "tg://proxy?server=185.19.40.108&port=4455&secret=dd104462821249bd7ac519130220c25d09",
-      "ping_ms": 184.1,
-      "fake_tls": false,
-      "source": "tg:ProxyMTProto",
-      "last_checked": "2026-12-16T16:51:58.871708+00:00"
-    },
-    {
       "host": "mkima.davay.click",
       "port": 443,
       "secret": "ee39300be14c4d54704c92416d555fa7026d6b696d612e64617661792e636c69636b",
@@ -198,6 +188,16 @@
       "fake_tls": true,
       "source": "gh:proxies.json",
       "last_checked": "2026-12-16T23:51:30.838142+00:00"
+    },
+    {
+      "host": "ultraproxy.shop",
+      "port": 443,
+      "secret": "eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275",
+      "link": "tg://proxy?server=ultraproxy.shop&port=443&secret=eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275",
+      "ping_ms": 193.7,
+      "fake_tls": true,
+      "source": "tg:ProxyMTProto",
+      "last_checked": "2026-12-17T05:07:34.709112+00:00"
     },
     {
       "host": "Speed-speed.co.uk.",
@@ -400,6 +400,16 @@
       "last_checked": "2026-12-16T23:51:30.897478+00:00"
     },
     {
+      "host": "lightmeadow.ashwren.xyz",
+      "port": 8443,
+      "secret": "ee19985ef4c0f2c3677c8296c771726d00786170692e6f7a6f6e2e7275",
+      "link": "tg://proxy?server=lightmeadow.ashwren.xyz&port=8443&secret=ee19985ef4c0f2c3677c8296c771726d00786170692e6f7a6f6e2e7275",
+      "ping_ms": 254.1,
+      "fake_tls": true,
+      "source": "gh:proxies.json",
+      "last_checked": "2026-12-16T23:51:30.899307+00:00"
+    },
+    {
       "host": "breezemeadow.kelpmoor.xyz",
       "port": 443,
       "secret": "eed5161be1ae90c584bb84ebd70115a9de786170692e6f7a6f6e2e7275",
@@ -418,16 +428,6 @@
       "fake_tls": true,
       "source": "gh:proxies.json",
       "last_checked": "2026-12-16T05:42:45.696351+00:00"
-    },
-    {
-      "host": "lightmeadow.ashwren.xyz",
-      "port": 8443,
-      "secret": "ee19985ef4c0f2c3677c8296c771726d00786170692e6f7a6f6e2e7275",
-      "link": "tg://proxy?server=lightmeadow.ashwren.xyz&port=8443&secret=ee19985ef4c0f2c3677c8296c771726d00786170692e6f7a6f6e2e7275",
-      "ping_ms": 254.1,
-      "fake_tls": true,
-      "source": "gh:proxies.json",
-      "last_checked": "2026-12-16T23:51:30.899307+00:00"
     },
     {
       "host": "nectarember.kelpmoor.xyz",
@@ -768,16 +768,6 @@
       "fake_tls": true,
       "source": "gh:proxies.json",
       "last_checked": "2026-12-16T23:51:31.712724+00:00"
-    },
-    {
-      "host": "freeconnect.lol",
-      "port": 443,
-      "secret": "eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275",
-      "link": "tg://proxy?server=freeconnect.lol&port=443&secret=eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275",
-      "ping_ms": 299.1,
-      "fake_tls": true,
-      "source": "tg:ProxyMTProto",
-      "last_checked": "2026-12-16T16:51:58.986668+00:00"
     },
     {
       "host": "dune.ashwren.xyz",
