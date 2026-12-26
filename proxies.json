@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-25T22:35:59.695424+00:00",
-  "count": 212,
+  "updated_at": "2026-12-26T05:06:37.960199+00:00",
+  "count": 214,
   "stats": {
-    "fetched": 261,
+    "fetched": 262,
     "unique": 257,
-    "alive": 212,
-    "dead": 45,
-    "cache_hits": 205
+    "alive": 214,
+    "dead": 43,
+    "cache_hits": 211
   },
   "proxies": [
     {
@@ -410,6 +410,16 @@
       "last_checked": "2026-12-25T05:08:36.154906+00:00"
     },
     {
+      "host": "cdnmarina.com",
+      "port": 443,
+      "secret": "ee1cb0e93889a416870dfa31b58f59f4bd686f66662e7275",
+      "link": "tg://proxy?server=cdnmarina.com&port=443&secret=ee1cb0e93889a416870dfa31b58f59f4bd686f66662e7275",
+      "ping_ms": 193.4,
+      "fake_tls": true,
+      "source": "tg:ProxyMTProto",
+      "last_checked": "2026-12-26T05:06:34.148072+00:00"
+    },
+    {
       "host": "valenki.kemerovo.online",
       "port": 443,
       "secret": "eed80703ad02e82988a4b6b4d437fe2c9c76616c656e6b692e6b656d65726f766f2e6f6e6c696e65",
@@ -418,6 +428,16 @@
       "fake_tls": true,
       "source": "tg:ProxyMTProto",
       "last_checked": "2026-12-25T13:19:16.947184+00:00"
+    },
+    {
+      "host": "cdnpulse.org",
+      "port": 443,
+      "secret": "ee7e185e117250b203d3b1524c9199e5b0686f66662e7275",
+      "link": "tg://proxy?server=cdnpulse.org&port=443&secret=ee7e185e117250b203d3b1524c9199e5b0686f66662e7275",
+      "ping_ms": 197.5,
+      "fake_tls": true,
+      "source": "tg:ProxyMTProto",
+      "last_checked": "2026-12-26T05:06:34.152120+00:00"
     },
     {
       "host": "baysail.sorrelbay.xyz",
@@ -458,6 +478,16 @@
       "fake_tls": true,
       "source": "gh:proxies.json",
       "last_checked": "2026-12-25T05:08:36.158391+00:00"
+    },
+    {
+      "host": "ultraproxy.shop",
+      "port": 443,
+      "secret": "eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275",
+      "link": "tg://proxy?server=ultraproxy.shop&port=443&secret=eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275",
+      "ping_ms": 206.0,
+      "fake_tls": true,
+      "source": "tg:ProxyMTProto",
+      "last_checked": "2026-12-26T05:06:34.160697+00:00"
     },
     {
       "host": "echosolar.ashwren.xyz",
@@ -538,16 +568,6 @@
       "fake_tls": true,
       "source": "gh:proxies.json",
       "last_checked": "2026-12-25T05:08:36.179348+00:00"
-    },
-    {
-      "host": "megaconnect.click",
-      "port": 443,
-      "secret": "eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275",
-      "link": "tg://proxy?server=megaconnect.click&port=443&secret=eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275",
-      "ping_ms": 226.6,
-      "fake_tls": true,
-      "source": "tg:ProxyMTProto",
-      "last_checked": "2026-12-25T05:08:35.968769+00:00"
     },
     {
       "host": "kima.rabotaet.online",
