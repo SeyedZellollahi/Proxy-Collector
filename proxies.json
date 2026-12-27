@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-26T21:31:56.497191+00:00",
-  "count": 217,
+  "updated_at": "2026-12-27T04:53:54.837763+00:00",
+  "count": 218,
   "stats": {
-    "fetched": 256,
-    "unique": 253,
-    "alive": 217,
+    "fetched": 255,
+    "unique": 254,
+    "alive": 218,
     "dead": 36,
-    "cache_hits": 103
+    "cache_hits": 213
   },
   "proxies": [
     {
@@ -18,36 +18,6 @@
       "fake_tls": true,
       "source": "gh:proxies.json",
       "last_checked": "2026-12-26T21:31:52.591161+00:00"
-    },
-    {
-      "host": "178.105.218.155",
-      "port": 8443,
-      "secret": "104462821249bd7ac519130220c25d09",
-      "link": "tg://proxy?server=178.105.218.155&port=8443&secret=104462821249bd7ac519130220c25d09",
-      "ping_ms": 95.4,
-      "fake_tls": false,
-      "source": "tg:ProxyMTProto",
-      "last_checked": "2026-12-25T22:35:55.785673+00:00"
-    },
-    {
-      "host": "178.105.221.129",
-      "port": 8443,
-      "secret": "104462821249bd7ac519130220c25d09",
-      "link": "tg://proxy?server=178.105.221.129&port=8443&secret=104462821249bd7ac519130220c25d09",
-      "ping_ms": 95.6,
-      "fake_tls": false,
-      "source": "tg:ProxyMTProto",
-      "last_checked": "2026-12-25T22:35:55.785780+00:00"
-    },
-    {
-      "host": "178.105.210.70",
-      "port": 8443,
-      "secret": "104462821249bd7ac519130220c25d09",
-      "link": "tg://proxy?server=178.105.210.70&port=8443&secret=104462821249bd7ac519130220c25d09",
-      "ping_ms": 95.6,
-      "fake_tls": false,
-      "source": "tg:ProxyMTProto",
-      "last_checked": "2026-12-25T22:35:55.785786+00:00"
     },
     {
       "host": "79.137.196.223",
@@ -160,6 +130,36 @@
       "last_checked": "2026-12-26T21:31:52.595620+00:00"
     },
     {
+      "host": "178.105.218.155",
+      "port": 8443,
+      "secret": "104462821249bd7ac519130220c25d09",
+      "link": "tg://proxy?server=178.105.218.155&port=8443&secret=104462821249bd7ac519130220c25d09",
+      "ping_ms": 100.4,
+      "fake_tls": false,
+      "source": "tg:ProxyMTProto",
+      "last_checked": "2026-12-27T04:53:50.932913+00:00"
+    },
+    {
+      "host": "178.105.210.70",
+      "port": 8443,
+      "secret": "104462821249bd7ac519130220c25d09",
+      "link": "tg://proxy?server=178.105.210.70&port=8443&secret=104462821249bd7ac519130220c25d09",
+      "ping_ms": 100.5,
+      "fake_tls": false,
+      "source": "tg:ProxyMTProto",
+      "last_checked": "2026-12-27T04:53:50.932940+00:00"
+    },
+    {
+      "host": "178.105.221.129",
+      "port": 8443,
+      "secret": "104462821249bd7ac519130220c25d09",
+      "link": "tg://proxy?server=178.105.221.129&port=8443&secret=104462821249bd7ac519130220c25d09",
+      "ping_ms": 101.2,
+      "fake_tls": false,
+      "source": "tg:ProxyMTProto",
+      "last_checked": "2026-12-27T04:53:50.933682+00:00"
+    },
+    {
       "host": "79.137.196.223",
       "port": 443,
       "secret": "eeee525b778775d1c3b1e2beb8af08e2017777772e636c6f7564666c6172652e636f6d",
@@ -171,16 +171,6 @@
     },
     {
       "host": "79.137.196.223",
-      "port": 14443,
-      "secret": "ee9e28cf588967add684c5e759fea036d47777772e636c6f7564666c6172652e636f6d",
-      "link": "tg://proxy?server=79.137.196.223&port=14443&secret=ee9e28cf588967add684c5e759fea036d47777772e636c6f7564666c6172652e636f6d",
-      "ping_ms": 102.9,
-      "fake_tls": true,
-      "source": "gh:proxies.json",
-      "last_checked": "2026-12-26T21:31:52.598876+00:00"
-    },
-    {
-      "host": "79.137.196.223",
       "port": 9443,
       "secret": "eeeed3431eaef666469f9beb5286a544d96f7777772e636c6f7564666c6172652e636f6d",
       "link": "tg://proxy?server=79.137.196.223&port=9443&secret=eeeed3431eaef666469f9beb5286a544d96f7777772e636c6f7564666c6172652e636f6d",
@@ -188,6 +178,16 @@
       "fake_tls": true,
       "source": "gh:proxies.json",
       "last_checked": "2026-12-26T21:31:52.598880+00:00"
+    },
+    {
+      "host": "79.137.196.223",
+      "port": 14443,
+      "secret": "ee9e28cf588967add684c5e759fea036d47777772e636c6f7564666c6172652e636f6d",
+      "link": "tg://proxy?server=79.137.196.223&port=14443&secret=ee9e28cf588967add684c5e759fea036d47777772e636c6f7564666c6172652e636f6d",
+      "ping_ms": 102.9,
+      "fake_tls": true,
+      "source": "gh:proxies.json",
+      "last_checked": "2026-12-26T21:31:52.598876+00:00"
     },
     {
       "host": "191.44.113.201",
@@ -251,16 +251,6 @@
     },
     {
       "host": "79.137.196.223",
-      "port": 15443,
-      "secret": "ee5d739d0cab70b86961816e3a9c27d4c17777772e636c6f7564666c6172652e636f6d",
-      "link": "tg://proxy?server=79.137.196.223&port=15443&secret=ee5d739d0cab70b86961816e3a9c27d4c17777772e636c6f7564666c6172652e636f6d",
-      "ping_ms": 105.3,
-      "fake_tls": true,
-      "source": "gh:proxies.json",
-      "last_checked": "2026-12-26T21:31:52.601244+00:00"
-    },
-    {
-      "host": "79.137.196.223",
       "port": 10443,
       "secret": "ee63fccdeb9951e5f99d66d274148278b97777772e636c6f7564666c6172652e636f6d",
       "link": "tg://proxy?server=79.137.196.223&port=10443&secret=ee63fccdeb9951e5f99d66d274148278b97777772e636c6f7564666c6172652e636f6d",
@@ -268,6 +258,16 @@
       "fake_tls": true,
       "source": "gh:proxies.json",
       "last_checked": "2026-12-26T21:31:52.601248+00:00"
+    },
+    {
+      "host": "79.137.196.223",
+      "port": 15443,
+      "secret": "ee5d739d0cab70b86961816e3a9c27d4c17777772e636c6f7564666c6172652e636f6d",
+      "link": "tg://proxy?server=79.137.196.223&port=15443&secret=ee5d739d0cab70b86961816e3a9c27d4c17777772e636c6f7564666c6172652e636f6d",
+      "ping_ms": 105.3,
+      "fake_tls": true,
+      "source": "gh:proxies.json",
+      "last_checked": "2026-12-26T21:31:52.601244+00:00"
     },
     {
       "host": "79.137.196.223",
@@ -298,6 +298,26 @@
       "fake_tls": true,
       "source": "tg:ProxyMTProto",
       "last_checked": "2026-12-26T21:31:52.616403+00:00"
+    },
+    {
+      "host": "boost.fastprx.top",
+      "port": 443,
+      "secret": "ee5099fb539ecaf232c0f374bfcefd0265626f6f73742e666173747072782e746f70",
+      "link": "tg://proxy?server=boost.fastprx.top&port=443&secret=ee5099fb539ecaf232c0f374bfcefd0265626f6f73742e666173747072782e746f70",
+      "ping_ms": 123.8,
+      "fake_tls": true,
+      "source": "tg:ProxyMTProto",
+      "last_checked": "2026-12-27T04:53:50.956260+00:00"
+    },
+    {
+      "host": "top.fastprx.top",
+      "port": 443,
+      "secret": "ee2eaa3efe26957df17447871a78aa19b0786170692e6f7a6f6e2e7275",
+      "link": "tg://proxy?server=top.fastprx.top&port=443&secret=ee2eaa3efe26957df17447871a78aa19b0786170692e6f7a6f6e2e7275",
+      "ping_ms": 124.4,
+      "fake_tls": true,
+      "source": "tg:ProxyMTProto",
+      "last_checked": "2026-12-27T04:53:50.956792+00:00"
     },
     {
       "host": "mist.tarvenlogic.com",
@@ -438,16 +458,6 @@
       "fake_tls": true,
       "source": "tg:ProxyMTProto",
       "last_checked": "2026-12-26T21:31:52.647797+00:00"
-    },
-    {
-      "host": "top.fastprx.top",
-      "port": 443,
-      "secret": "ee2eaa3efe26957df17447871a78aa19b0786170692e6f7a6f6e2e7275",
-      "link": "tg://proxy?server=top.fastprx.top&port=443&secret=ee2eaa3efe26957df17447871a78aa19b0786170692e6f7a6f6e2e7275",
-      "ping_ms": 152.1,
-      "fake_tls": true,
-      "source": "tg:ProxyMTProto",
-      "last_checked": "2026-12-25T22:35:55.842269+00:00"
     },
     {
       "host": "forestpine.heronglade.space",
@@ -808,6 +818,16 @@
       "fake_tls": true,
       "source": "gh:proxies.json",
       "last_checked": "2026-12-26T12:39:34.549819+00:00"
+    },
+    {
+      "host": "ultraproxy.shop",
+      "port": 443,
+      "secret": "eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275",
+      "link": "tg://proxy?server=ultraproxy.shop&port=443&secret=eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275",
+      "ping_ms": 206.0,
+      "fake_tls": true,
+      "source": "tg:ProxyMTProto",
+      "last_checked": "2026-12-26T05:06:34.160697+00:00"
     },
     {
       "host": "xxxxxxxxxxxxxx.top",
@@ -1278,16 +1298,6 @@
       "fake_tls": true,
       "source": "gh:proxies.json",
       "last_checked": "2026-12-26T12:39:34.906018+00:00"
-    },
-    {
-      "host": "boost.fastprx.top",
-      "port": 443,
-      "secret": "ee5099fb539ecaf232c0f374bfcefd0265626f6f73742e666173747072782e746f70",
-      "link": "tg://proxy?server=boost.fastprx.top&port=443&secret=ee5099fb539ecaf232c0f374bfcefd0265626f6f73742e666173747072782e746f70",
-      "ping_ms": 331.5,
-      "fake_tls": true,
-      "source": "tg:ProxyMTProto",
-      "last_checked": "2026-12-25T22:35:56.021665+00:00"
     },
     {
       "host": "apex.telehelp.top",
